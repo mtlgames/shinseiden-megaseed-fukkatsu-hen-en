@@ -45,5 +45,5 @@ to a byte string). Disassembly; not yet opened in the emulator.
 | 0x44 | 800464C0: test lists | 19 14 13 1E 17 |
 
 The log is a ring of 0x5A entries of 12 bytes at 800BF4A8, index at 800A0172. Which button each byte stands for is not
-worked out; a debug script can instead force the result of 80065FBC. The main state switch is in 8001FEEC (state at
-800A0258, 11 states, table 8001247C): the way in for phase 2.
+worked out; a debug script can instead force the result of 80065FBC. Phase 2 did not need them: it writes the main
+loop's step index (8001FEEC, table of steps at 80012034), see [saves.md](saves.md).

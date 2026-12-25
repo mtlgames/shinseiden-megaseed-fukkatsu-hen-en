@@ -1,0 +1,14 @@
+# Cold boot, Load (one down, then circle), slot 1: a card from tools/debug/save.py lands on its step.
+2000 -
+6 start
+200 -
+6 down
+45 -
+6 circle
+900 -
+6 circle
+200 -
+6 up
+45 -
+6 circle
+1500 -

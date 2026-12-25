@@ -11,7 +11,7 @@ Set first:
 - Build:    `python -X utf8 tools/build.py` -> `build/megaseed_en.cue` + `.bin` (checks the dump against `rom.sha1` first; `--identity`: pack without edits and compare with the dump; changed files go in `edits()`, never into `work/disc/tree`)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$SKILL/scripts/emu.py" build/megaseed_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (original disc: `python -X utf8 tools/doctor_check.py`)
-- Warp:     written in phase 2 (scenes will be in `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 tools/debug/try_warp.py 100 [--rom build/megaseed_en.cue]` (step list: `tools/debug/scenes.tsv`; never ask the user to play to a scene). Any string: `tools/debug/view.py MEGA05_1:0-9`. Edited save: `tools/debug/save.py`. All of it: `tools/debug/check_debug.py`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
 
