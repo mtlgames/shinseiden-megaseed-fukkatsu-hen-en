@@ -758,8 +758,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} ・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_1:0076",

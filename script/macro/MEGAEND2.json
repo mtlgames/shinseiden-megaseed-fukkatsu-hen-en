@@ -198,8 +198,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0020",
@@ -278,8 +278,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0028",

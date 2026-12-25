@@ -1,0 +1,185 @@
+# The text drawn as pictures (tools/gfx_en.py). Tabs between the columns. "@NAME": the English in docs/speakers.tsv.
+# The staff's names were read from the pictures; the usual reading is used where the kanji allow several.
+# file	part	style	English	Japanese
+DATA/SYS/LOGO.TIM	tim	credit	SUNRISE	サンライズ
+DATA/SYS/LOGO0.TIM	tim	credit0	SUNRISE	サンライズ
+DATA/SYS/LUPPART.CHR	0	tags	Yuki | Sei | Zeg | Yui	ユウキ | セイ | ゼグ | ユイ
+DATA/PICTURE/2/END.CHR	0	end	The | End	終
+DATA/SYS/TITLE/ST_01.CHR	0	card	Heir to the Gene	遺伝子の継承者
+DATA/SYS/TITLE/ST_02.CHR	0	card	The Lone Warrior	孤独な戦士
+DATA/SYS/TITLE/ST_03.CHR	0	card	Secret Organization GENE	秘密組織ジーン
+DATA/SYS/TITLE/ST_04.CHR	0	card	Breth-O, the Machine God	魔神ブレスオー
+DATA/SYS/TITLE/ST_05.CHR	0	card	The Fall of Branch 3	第三支部崩壊
+DATA/SYS/TITLE/ST_06.CHR	0	card	Reunion and Parting	再会と別れ
+DATA/SYS/TITLE/ST_07.CHR	0	card	The Fateful Choice	運命の選択
+DATA/SYS/TITLE/ST_08.CHR	0	card	Awakening: The Ultimate Form	覚醒、究極形態
+DATA/SYS/TITLE/ST_09.CHR	0	card	The Truth Revealed	明かされた真実
+DATA/SYS/TITLE/ST_10.CHR	0	card	The Created Ones	造られしモノ
+DATA/SYS/TITLE/ST_11.CHR	0	card	Guardian of the Moon	月の守護者
+DATA/SYS/TITLE/ST_12.CHR	0	card	Time Limit	限界時間
+DATA/SYS/TITLE/ST_13.CHR	0	card	The Quatrain of Fate	運命の四行詩
+DATA/SYS/TITLE/ST_14.CHR	0	card	When a Star Falls	星が堕ちる時
+DATA/SYS/TITLE/ST_18.CHR	0	card	Awakening: The Ultimate Form	覚醒、究極形態
+DATA/SYS/TITLE/ST_19.CHR	0	card	Lost Bonds	失われた絆
+DATA/SYS/TITLE/ST_20.CHR	0	card	The Value of Life	生命の価値
+DATA/SYS/TITLE/ST_21.CHR	0	card	Destruction Program Activated	破壊プログラム起動
+DATA/SYS/TITLE/ST_22.CHR	0	card	Assault on the Enemy Base	敵基地、強襲
+DATA/SYS/TITLE/ST_23.CHR	0	card	The Threat of Meysarth	メイザースの脅威
+DATA/ANIME/Y/YOKOKU02.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU02.ANI	#6	preview	The Lone Warrior	孤独な戦士
+DATA/ANIME/Y/YOKOKU03.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU03.ANI	#6	preview	Secret Organization GENE	秘密組織ジーン
+DATA/ANIME/Y/YOKOKU04.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU04.ANI	#6	preview	Breth-O, the Machine God	魔神ブレスオー
+DATA/ANIME/Y/YOKOKU05.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU05.ANI	#6	preview	The Fall of Branch 3	第三支部崩壊
+DATA/ANIME/Y/YOKOKU06.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU06.ANI	#6	preview	Reunion and Parting	再会と別れ
+DATA/ANIME/Y/YOKOKU07.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU07.ANI	#6	preview	The Fateful Choice	運命の選択
+DATA/ANIME/Y/YOKOKU08.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU08.ANI	#6	preview	Awakening: The Ultimate Form	覚醒、究極形態
+DATA/ANIME/Y/YOKOKU09.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU09.ANI	#6	preview	The Truth Revealed	明かされた真実
+DATA/ANIME/Y/YOKOKU10.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU10.ANI	#6	preview	The Created Ones	造られしモノ
+DATA/ANIME/Y/YOKOKU11.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU11.ANI	#6	preview	Guardian of the Moon	月の守護者
+DATA/ANIME/Y/YOKOKU12.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU12.ANI	#6	preview	Time Limit	限界時間
+DATA/ANIME/Y/YOKOKU13.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU13.ANI	#6	preview	The Quatrain of Fate	運命の四行詩
+DATA/ANIME/Y/YOKOKU14.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU14.ANI	#6	preview	When a Star Falls	星が堕ちる時
+DATA/ANIME/Y/YOKOKU18.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU18.ANI	#6	preview	Awakening: The Ultimate Form	覚醒、究極形態
+DATA/ANIME/Y/YOKOKU19.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU19.ANI	#6	preview	Lost Bonds	失われた絆
+DATA/ANIME/Y/YOKOKU20.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU20.ANI	#6	preview	The Value of Life	生命の価値
+DATA/ANIME/Y/YOKOKU21.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU21.ANI	#6	preview	Destruction Program Activated	破壊プログラム起動
+DATA/ANIME/Y/YOKOKU22.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU22.ANI	#6	preview	Assault on the Enemy Base	敵基地、強襲
+DATA/ANIME/Y/YOKOKU23.ANI	#1	next	Next Episode	次回予告
+DATA/ANIME/Y/YOKOKU23.ANI	#6	preview	The Threat of Meysarth	メイザースの脅威
+DATA/SYS/ROLL.DAT	2bc	roll	[Cast]	【キャスト】
+DATA/SYS/ROLL.DAT	668	roll	@ユウキ	ユウキ
+DATA/SYS/ROLL.DAT	7a0	roll	Mitsuo Iwata	岩田　光央
+DATA/SYS/ROLL.DAT	a20	roll	@セイ	セイ
+DATA/SYS/ROLL.DAT	af8	roll	Atsushi Kisaichi	私市　淳
+DATA/SYS/ROLL.DAT	d2c	roll	@ミユ	ミユ
+DATA/SYS/ROLL.DAT	dec	roll	Akemi Okamura	岡村　明美
+DATA/SYS/ROLL.DAT	1090	roll	@ルマ	ルマ
+DATA/SYS/ROLL.DAT	1174	roll	Miki Inoue	井上　美樹
+DATA/SYS/ROLL.DAT	1418	roll	@マリィ	マリィ
+DATA/SYS/ROLL.DAT	1538	roll	Atsuko Tanaka	田中　敦子
+DATA/SYS/ROLL.DAT	17dc	roll	@ゼグ	ゼグ
+DATA/SYS/ROLL.DAT	18cc	roll	Koji Ishii	石井　康嗣
+DATA/SYS/ROLL.DAT	1b70	roll	@ユイ	ユイ
+DATA/SYS/ROLL.DAT	1c48	roll	Naoko Nakamura	中村　尚子
+DATA/SYS/ROLL.DAT	1eec	roll	@エディ	エディ
+DATA/SYS/ROLL.DAT	2024	roll	Aya Sakaguchi	坂口　あや
+DATA/SYS/ROLL.DAT	2280	roll	@ブレスオー	ブレスオー
+DATA/SYS/ROLL.DAT	2484	roll	Kazuya Ichijo	一条　和矢
+DATA/SYS/ROLL.DAT	2728	roll	@リグナ	リグナ
+DATA/SYS/ROLL.DAT	2874	roll	Urara Takano	高乃　麗
+DATA/SYS/ROLL.DAT	2aa8	roll	@キカン	キカン
+DATA/SYS/ROLL.DAT	2be0	roll	Yukimasa Kishino	岸野　幸正
+DATA/SYS/ROLL.DAT	2e84	roll	@ミン	ミン
+DATA/SYS/ROLL.DAT	2f44	roll	Akira Ishida	石田　彰
+DATA/SYS/ROLL.DAT	3178	roll	@アルマ	アルマ
+DATA/SYS/ROLL.DAT	32b0	roll	Miki Inoue	井上　美樹
+DATA/SYS/ROLL.DAT	3554	roll	@メイザース	メイザース
+DATA/SYS/ROLL.DAT	371c	roll	Sayuri	紗　ゆり
+DATA/SYS/ROLL.DAT	391c	roll	Narration	ナレーション
+DATA/SYS/ROLL.DAT	3b44	roll	Kenichi Sakaguchi	坂口　賢一
+DATA/SYS/ROLL.DAT	3eb0	roll	Planning	企画
+DATA/SYS/ROLL.DAT	3fb0	roll	Sunrise Inc.	（株）サンライズ
+DATA/SYS/ROLL.DAT	4334	roll	Original Story	原案
+DATA/SYS/ROLL.DAT	4440	roll	Hajime Yatate	矢立　肇
+DATA/SYS/ROLL.DAT	4674	roll	Series Composition	構成
+DATA/SYS/ROLL.DAT	4780	roll	Hideki Sonoda	園田　英樹
+DATA/SYS/ROLL.DAT	4a00	roll	Original Character Concepts	キャラクター原案
+DATA/SYS/ROLL.DAT	4d58	roll	Kazuhiko Shimamoto	島本　和彦
+DATA/SYS/ROLL.DAT	4fe0	roll	Character Design	キャラクターデザイン
+DATA/SYS/ROLL.DAT	5370	roll	Akira Kikuchi	菊地　晃
+DATA/SYS/ROLL.DAT	55a4	roll	Creature Design	クリーチャーデザイン
+DATA/SYS/ROLL.DAT	5934	roll	Kazutaka Miyatake	宮武　一貴
+DATA/SYS/ROLL.DAT	5bd8	roll	Mechanical Design	メカデザイン
+DATA/SYS/ROLL.DAT	5e00	roll	Kazutaka Miyatake	宮武　一貴
+DATA/SYS/ROLL.DAT	6108	roll	Megaseed Production Committee	メガシード制作委員会
+DATA/SYS/ROLL.DAT	6524	roll	Koichi Inoue (Sunrise)	井上　幸一（サンライズ）
+DATA/SYS/ROLL.DAT	69cc	roll	Shigeru Morita (Studio Nue)	森田　繁（スタジオぬえ）
+DATA/SYS/ROLL.DAT	6e74	roll	Naoko Yamada (Sunrise)	山田　奈央子（サンライズ）
+DATA/SYS/ROLL.DAT	7370	roll	Yasuhiro Zenzai (Kodansha)	善財　康裕（講談社）
+DATA/SYS/ROLL.DAT	7754	roll	Nobunori Tsukada (Sunrise)	塚田　延式（サンライズ）
+DATA/SYS/ROLL.DAT	7bfc	roll	Takanobu Terada (Banpresto)	寺田　貴信（バンプレスト）
+DATA/SYS/ROLL.DAT	815c	roll	Cooperation	協力
+DATA/SYS/ROLL.DAT	825c	roll	Studio Nue Co., Ltd.	（株）スタジオぬえ
+DATA/SYS/ROLL.DAT	85d0	roll	Kodansha Ltd., Haoh Magazine Editorial Department	（株）講談社　覇王マガジン編集部
+DATA/SYS/ROLL.DAT	8c64	roll	Producers	プロデューサー
+DATA/SYS/ROLL.DAT	8f1c	roll	Koichi Inoue	井上　幸一
+DATA/SYS/ROLL.DAT	915c	roll	Takanobu Terada	寺田　貴信
+DATA/SYS/ROLL.DAT	9400	roll	Sound Director	音響監督
+DATA/SYS/ROLL.DAT	95d0	roll	Koichi Chiba	千葉　耕市
+DATA/SYS/ROLL.DAT	9874	roll	Sound Production	音響制作
+DATA/SYS/ROLL.DAT	9a7c	roll	Keiko Senda (Cruise)	千田　啓子（クルーズ）
+DATA/SYS/ROLL.DAT	9f18	roll	Recording	録音
+DATA/SYS/ROLL.DAT	a024	roll	Seion Studio	整音スタジオ
+DATA/SYS/ROLL.DAT	a3e4	roll	[Production Staff]	【制作スタッフ】
+DATA/SYS/ROLL.DAT	a870	roll	Producer	プロデューサー
+DATA/SYS/ROLL.DAT	ab28	roll	Takanobu Terada	寺田　貴信
+DATA/SYS/ROLL.DAT	adcc	roll	Assistant Producer	アシスタントプロデューサー
+DATA/SYS/ROLL.DAT	b2a8	roll	Soichiro Morizumi	森住　惣一郎
+DATA/SYS/ROLL.DAT	b5a0	roll	Production Producer	制作プロデューサー
+DATA/SYS/ROLL.DAT	b968	roll	Norihide Kashiwada	柏田　規秀
+DATA/SYS/ROLL.DAT	bc0c	roll	Director	ディレクター
+DATA/SYS/ROLL.DAT	be34	roll	Yasuo Takagi	高木　恭男
+DATA/SYS/ROLL.DAT	c0bc	roll	Game Design	ゲームデザイン
+DATA/SYS/ROLL.DAT	c374	roll	Fumio Shimoyama	下山　文雄
+DATA/SYS/ROLL.DAT	c590	roll	Naotomo Sakiyama	咲山　尚智
+DATA/SYS/ROLL.DAT	c834	roll	Programmers	プログラマー
+DATA/SYS/ROLL.DAT	caa0	roll	Takao Ishizawa	石沢　孝男
+DATA/SYS/ROLL.DAT	ccc4	roll	Yasuhide Kosusuki	小薄　康秀
+DATA/SYS/ROLL.DAT	cf04	roll	Kumiko Yamamoto	山本　久美子
+DATA/SYS/ROLL.DAT	d1fc	roll	Graphic Designers	グラフィックデザイナー
+DATA/SYS/ROLL.DAT	d620	roll	Hisayoshi Tomita	冨田　久義
+DATA/SYS/ROLL.DAT	d844	roll	Masayuki Yoshiki	吉木　正行
+DATA/SYS/ROLL.DAT	da84	roll	Tetsuo Matsuoka	松岡　哲生
+DATA/SYS/ROLL.DAT	dcc4	roll	Yuko Saito	さいとう　ゆうこ
+DATA/SYS/ROLL.DAT	df94	roll	Hajime Kamikura	上倉　元
+DATA/SYS/ROLL.DAT	e148	roll	Hisa Setsuzaki	せつざき　ひさ
+DATA/SYS/ROLL.DAT	e400	roll	Puyuhiko Koizumi	小泉　ぷゆ彦
+DATA/SYS/ROLL.DAT	e66c	roll	Maki Nakamura	中村　真姫
+DATA/SYS/ROLL.DAT	e8ac	roll	Tama-chan	タマちゃん
+DATA/SYS/ROLL.DAT	eab0	roll	Kenji Kawasawa	川沢　健司
+DATA/SYS/ROLL.DAT	ecb4	roll	Shin Hiyama	樋山　神
+DATA/SYS/ROLL.DAT	ee84	roll	Mitsukuni Yoshida	吉田　光邦
+DATA/SYS/ROLL.DAT	f0a0	roll	Hideaki Iwami	岩見　英明
+DATA/SYS/ROLL.DAT	f2bc	roll	Yuji Ushijima	牛島　勇二
+DATA/SYS/ROLL.DAT	f560	roll	Sound	サウンド
+DATA/SYS/ROLL.DAT	f6f8	roll	Moriji Fujiwara	藤原　モリヂ
+DATA/SYS/ROLL.DAT	f98c	roll	Kei Kobayashi	小林　けい
+DATA/SYS/ROLL.DAT	fba8	roll	Satoko Koshiyama	腰山　聡子
+DATA/SYS/ROLL.DAT	fe28	roll	Movie Director	ムービーディレクター
+DATA/SYS/ROLL.DAT	10200	roll	Kazuo Tsukada	塚田　一男
+DATA/SYS/ROLL.DAT	10488	roll	Design Cooperation	デザイン協力
+DATA/SYS/ROLL.DAT	106d8	roll	Layup Co., Ltd.	（株）レイアップ
+DATA/SYS/ROLL.DAT	10a5c	roll	Special Thanks	スペシャルサンクス
+DATA/SYS/ROLL.DAT	10d8c	roll	Masanori Yoshihara	吉原　正訓
+DATA/SYS/ROLL.DAT	10fcc	roll	Takashi Kitaru	木樽　孝
+DATA/SYS/ROLL.DAT	1119c	roll	Akiyuki Kaji	梶　秋幸
+DATA/SYS/ROLL.DAT	1136c	roll	Shigeyuki Shinbo	新保　茂行
+DATA/SYS/ROLL.DAT	115ac	roll	Kazunori Ota	太田　和紀
+DATA/SYS/ROLL.DAT	117c8	roll	Takeji Sakano	坂野　岳二
+DATA/SYS/ROLL.DAT	11a08	roll	Tomoya Ichimura	市村　友也
+DATA/SYS/ROLL.DAT	11c24	roll	Jun Kikuchi	菊地　淳
+DATA/SYS/ROLL.DAT	11df4	roll	Masashi Oguro	小黒　正志
+DATA/SYS/ROLL.DAT	12010	roll	Tatsuya Onishi	大西　竜也
+DATA/SYS/ROLL.DAT	1237c	roll	Game Development	ゲーム制作
+DATA/SYS/ROLL.DAT	125a0	roll	Nippon Media Programming Co., Ltd.	日本メディアプログラミング株式会社
+DATA/SYS/ROLL.DAT	12cc0	roll	Planning and Production	企画・プロデュース
+DATA/SYS/ROLL.DAT	13030	roll	Banpresto Co., Ltd.	株式会社バンプレスト
+DATA/SYS/ROLL.DAT	13534	roll	(C) SUNRISE	©サンライズ
+DATA/SYS/ROLL.DAT	138bc	roll	(C) BANPRESTO 1997	©BANPRESTO 1997

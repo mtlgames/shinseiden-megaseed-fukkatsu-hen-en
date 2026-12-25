@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0005",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0015",
@@ -298,8 +298,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0030",

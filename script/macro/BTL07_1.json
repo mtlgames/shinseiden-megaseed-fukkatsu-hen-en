@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} !{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_1:0022",

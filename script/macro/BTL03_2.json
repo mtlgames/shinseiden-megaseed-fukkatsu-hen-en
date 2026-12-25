@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0022",
@@ -418,8 +418,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} !{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0042",

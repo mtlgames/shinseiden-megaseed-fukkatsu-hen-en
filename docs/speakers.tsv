@@ -1,0 +1,57 @@
+# Speaker label in the script (Japanese)	English label. Read by tools/story.py; who hides behind a label: docs/synopsis.md
+ユウキ	Yuki
+ユイ	Yui
+マリィ	Marie
+セイ	Sei
+ゼグ	Zeg
+ミユ	Miyu
+エディ	Eddy
+ルマ	Ruma
+リィ	Lee
+ミン	Min
+リグナ	Ligna
+キカン	Kikan
+アルマ	Alma
+メイザース	Meysarth
+ブレスオー	Breth-O
+ブレスオーＮｏ４６	Breth-O No. 46
+ブレスオーＮｏ５３１	Breth-O No. 531
+ヴァリオラ	Variola
+クロイツフェルト	Kreuzfeld
+ミクソーマ	Miksoma
+ラクロス	Lakross
+アルボ	Arbo
+ハンターン	Hantern
+キャサヌール	Casanule
+サイトメガロ	Cytomegalo
+レオ	Leo
+エンジェル	Angel
+ランドベクター	Land Vector
+シーベクター	Sea Vector
+ミューソルジャー	Mu-Soldier
+バイオファイター	Biofighter
+もう一人のバイオファイター	Another Biofighter
+偽バイオファイター	Fake Biofighter
+ロボット	Robot
+怪物	Monster
+戦闘員	Soldier
+男	Man
+女の子	Girl
+走ってきた少女	Girl Running Up
+警官	Policeman
+怪しい声	Suspicious Voice
+研究員	Researcher
+オペレーター	Operator
+スタッフ	Staff
+ジーン隊員	GENE Member
+ジーン警備兵	GENE Guard
+アナウンス	Announcement
+通信	Radio
+一同	Everyone
+ゼグ＆ユイ	Zeg & Yui
+ゼグ、ユイ	Zeg, Yui
+？？？	???
+# Boxes the original labels with the wrong name (it says Yuki, Miyu, Alma)
+BTL14_2:0040	Meysarth
+MEGA11B3:0136	Yui
+MEGA13B4:0038	Ruma

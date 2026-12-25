@@ -408,8 +408,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ルマ{color:0F}{nl} ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Ruma{color:0F}{nl} !{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0041",

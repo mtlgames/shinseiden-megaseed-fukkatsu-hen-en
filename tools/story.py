@@ -70,6 +70,8 @@ def speakers():
 def cut(entry):
     """(head, body, tail) of a dialogue line's Japanese; other text is all body."""
     jp = entry["jp"]
+    if entry["id"] == "BTL07_1:0037":   # the one name the developers left without its colour codes
+        jp = jp.replace("ブレスオー{nl}", "{color:0E}ブレスオー{color:0F}{nl}", 1)
     if entry.get("box") != "dialogue":
         m = re.search(r"\{end\}$", jp)
         return "", jp[:m.start()] if m else jp, m[0] if m else ""
@@ -85,7 +87,7 @@ def wrap(entry, body):
     head, _, tail = cut(entry)
     m = HEAD.match(head)
     if m[1]:
-        name = speakers().get(m[1])
+        name = speakers().get(entry["id"]) or speakers().get(m[1])
         if name is None:
             raise SystemExit(f"{entry['id']}: no English for the speaker {m[1]!r} in {SPEAKERS.name}")
         head = head[:m.start(1)] + name + head[m.end(1):]

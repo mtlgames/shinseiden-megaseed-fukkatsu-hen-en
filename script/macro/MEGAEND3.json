@@ -288,8 +288,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}セイ{color:0F}{nl} ・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Sei{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0029",
@@ -598,8 +598,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0060",
@@ -608,8 +608,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0061",
@@ -628,8 +628,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0063",
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0064",
@@ -658,8 +658,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0066",
@@ -668,8 +668,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0067",
@@ -678,8 +678,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0068",
@@ -788,8 +788,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}エディ{color:0F}{nl} ・・・・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Eddy{color:0F}{nl} ...{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0079",
@@ -868,8 +868,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ・・・・・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} ...{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0087",

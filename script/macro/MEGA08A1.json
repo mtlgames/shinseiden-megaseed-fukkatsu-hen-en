@@ -798,8 +798,8 @@
    "speaker": "バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}バイオファイター{color:0F}{nl} ・・・・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Biofighter{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A1:0080",
@@ -858,8 +858,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A1:0086",

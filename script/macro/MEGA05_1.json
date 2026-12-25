@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0002",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0005",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0007",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0012",

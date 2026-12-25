@@ -428,8 +428,8 @@
    "speaker": "一同",
    "box": "dialogue",
    "jp": "{color:0E}一同{color:0F}{nl} ・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Everyone{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B4:0043",
@@ -528,8 +528,8 @@
    "speaker": "一同",
    "box": "dialogue",
    "jp": "{color:0E}一同{color:0F}{nl} ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Everyone{color:0F}{nl} !{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B4:0053",
@@ -578,8 +578,8 @@
    "speaker": "一同",
    "box": "dialogue",
    "jp": "{color:0E}一同{color:0F}{nl} ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Everyone{color:0F}{nl} !{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B4:0058",
@@ -648,8 +648,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B4:0065",

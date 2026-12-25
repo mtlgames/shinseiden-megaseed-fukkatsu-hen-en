@@ -95,17 +95,19 @@ class Page:
         self.x = self.indent = 0
         self.gap = False    # the last thing drawn on this line is a space, in this string or the one before
         self.fresh = True   # the game ignores the first line break after a clear
-        self.unread = 1     # rows since the last wait, this one included
+        self.unread = 1     # rows with words since the last wait, this one included
+        self.words = False  # this row holds more than dots
 
     def newline(self, out, code):
         if self.fresh:
             self.fresh = False
         else:
-            if self.unread >= self.rows:
+            if self.unread >= self.rows and self.words:
                 out.append("{pause}")
                 self.paused += 1
                 self.unread = 1
-            self.unread += 1
+            self.unread += self.words   # a row of dots is a silence that scrolls by, as in the original
+        self.words = False
         out.append(code)
         self.x = self.indent if code == "{br}" else 0
         if code == "{nl}":
@@ -143,6 +145,7 @@ class Page:
                     self.newline(out, "{br}")
                 out.append(word)
                 self.x += wide
+                self.words = self.words or bool(word.strip("."))
                 self.fresh = self.gap = False
             else:
                 self.gap = self.gap and name in INLINE

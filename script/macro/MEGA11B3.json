@@ -78,8 +78,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} ・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B3:0008",
@@ -588,8 +588,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B3:0059",
@@ -778,8 +778,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B3:0078",

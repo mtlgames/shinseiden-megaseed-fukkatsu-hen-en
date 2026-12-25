@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0017",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0024",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0033",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0036",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0039",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0043",
@@ -468,8 +468,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0047",
@@ -498,8 +498,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0050",
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0053",
@@ -538,8 +538,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0054",
@@ -548,8 +548,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A4:0055",
@@ -918,8 +918,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} !{page}{end}",
+   "status": "done"
   }
  ]
 }

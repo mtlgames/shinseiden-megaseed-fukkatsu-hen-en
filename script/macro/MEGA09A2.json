@@ -138,8 +138,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0014",
@@ -168,8 +168,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0017",
@@ -198,8 +198,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0020",
@@ -218,8 +218,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0022",
@@ -448,8 +448,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0045",
@@ -498,8 +498,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} !{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0050",
@@ -508,8 +508,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0051",
@@ -598,8 +598,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0060",

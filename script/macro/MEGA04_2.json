@@ -38,8 +38,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} ・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0004",
@@ -88,8 +88,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} !{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0009",

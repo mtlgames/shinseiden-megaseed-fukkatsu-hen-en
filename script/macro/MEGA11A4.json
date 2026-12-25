@@ -98,8 +98,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}　・{br}　・{br}　・{pause}{br}　・{br}　・{br}　・{br}　・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent} .{br} .{br} .{pause}{br} .{br} .{br} .{br} .{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0010",
@@ -218,8 +218,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0022",

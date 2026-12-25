@@ -237,6 +237,9 @@ def page_problems(keys, new):
             continue    # a letter the font lacks: reported by problems()
         for numbers, _, over in laid:
             ids = [entry_key(entries[n]) for n in numbers]
+            waits = re.split(r"\{(?:pause|page|clear)\}", "".join(entries[n]["jp"] for n in numbers))
+            if max(w.count("{br}") for w in waits) > insert.entext.DIALOGUE_ROWS:
+                continue    # the original scrolls this box by itself too (Eddy's scan in the first chapter)
             if over and asked & set(ids) and entries[numbers[0]]["box"] == "dialogue":
                 out.append(f"{ids[0]}{'..' + ids[-1].split(':')[1] if len(ids) > 1 else ''}: the box is {over} row(s) too long")
     return out
@@ -605,7 +608,7 @@ def chapters(synopsis, out):
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
-    lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
+    lost = [k for k, e in index().items() if e.get("jp") and k not in placed and not e.get("box", "").startswith("debug_")]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
     if stray:

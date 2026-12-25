@@ -1048,8 +1048,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}　・{br}　・{br}　・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent} .{br} .{br} .{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A3:0105",
@@ -1268,8 +1268,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}　・{br}　・{br}　・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent} .{br} .{br} .{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A3:0127",
@@ -1278,8 +1278,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}　・{br}　・{br}　・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent} .{br} .{br} .{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A3:0128",
@@ -1338,8 +1338,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A3:0134",
@@ -1458,8 +1458,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}　・{br}　・{br}　・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent} .{br} .{br} .{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A3:0146",
@@ -1498,8 +1498,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}　・{br}　・{br}　・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent} .{br} .{br} .{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A3:0150",
@@ -1528,8 +1528,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}　・{br}　・{br}　・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent} .{br} .{br} .{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A3:0153",
@@ -1708,8 +1708,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A3:0171",
@@ -1758,8 +1758,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A3:0176",

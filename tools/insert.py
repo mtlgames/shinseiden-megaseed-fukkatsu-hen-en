@@ -21,6 +21,7 @@ sys.path.append(str(ROOT / "tools"))
 import entext
 import flow
 import font
+import gfx_en
 import marker
 import msb
 
@@ -347,4 +348,6 @@ def files(mode, name):
         if new != (TREE / disc_path).read_bytes():
             out[disc_path] = new
     print(f"scripts: {len(out) - 2} changed, the longest {grown} bytes")
+    if mode == "en":
+        out.update(gfx_en.files())
     return out

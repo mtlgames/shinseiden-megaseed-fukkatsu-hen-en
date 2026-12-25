@@ -298,8 +298,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} ・・・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0030",
@@ -408,8 +408,8 @@
    "speaker": "警官",
    "box": "dialogue",
    "jp": "{color:0E}警官{color:0F}{nl} ・・・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Policeman{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0041",
@@ -468,8 +468,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} ・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0047",
@@ -488,8 +488,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} ・・・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0049",
@@ -818,8 +818,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} ・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0082",

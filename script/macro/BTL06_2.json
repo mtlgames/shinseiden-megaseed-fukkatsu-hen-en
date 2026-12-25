@@ -228,8 +228,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} ...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL06_2:0023",

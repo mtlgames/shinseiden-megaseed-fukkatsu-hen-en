@@ -308,8 +308,8 @@
    "speaker": "一同",
    "box": "dialogue",
    "jp": "{color:0E}一同{color:0F}{nl} {indent}　・{br}　・{br}　・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Everyone{color:0F}{nl} {indent} .{br} .{br} .{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A1:0031",
@@ -618,8 +618,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} !{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A1:0062",

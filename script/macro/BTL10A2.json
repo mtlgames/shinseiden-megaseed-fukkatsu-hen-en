@@ -168,8 +168,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} !{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0017",

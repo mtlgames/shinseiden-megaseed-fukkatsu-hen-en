@@ -14,8 +14,15 @@ pictures that look right. Our packing is about 3% larger than the original's.
 
 ## Survey: Japanese drawn as graphics
 Method: every exported picture and map tileset viewed on contact sheets, plus the attract movie and New Game's opening in
-the emulator every 100 frames. WALK, ATTACK, EVENT, FACE and the battle ANIME files hold no text. All rows are to be
-redrawn in English.
+the emulator every 100 frames. WALK, ATTACK, EVENT, FACE and the battle ANIME files hold no text.
+
+**State:** every row is redrawn by `tools/gfx_en.py` from `gfx/text.tsv` (tested in `tests/test_gfx_en.py`), except the
+logo itself (`LOGO.TIM`, `LOGO0.TIM`, `LOGO_S.CHR`, the movies): kept Japanese, because it has no official English version
+(`docs/decisions.md` D5). On the two title pictures the company name サンライズ is redrawn as "SUNRISE". Seen in the game from
+a cold boot: a card, "Next Episode", the title, the staff roll. Not yet: the preview's title, name tags, "The End".
+
+- `ANI` files: a table of part offsets at 0x258; parts start on 0x200 steps + 0x24, so a redrawn part must fit its slot.
+- `ROLL.DAT`: a table of 175 offsets, then one CHAR per line; the game centres each line by its picture's width.
 
 | Where | Japanese | Notes |
 |---|---|---|
