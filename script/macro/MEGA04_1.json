@@ -88,7 +88,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} Ｂ２１・・・{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} B21...{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} B21... {end}",
    "status": "done"
   },
   {
@@ -118,7 +118,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 知っていた・・・{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} They knew...?{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} They knew...? {end}",
    "status": "done"
   },
   {
@@ -238,7 +238,7 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} そんな・・・{end}",
-   "en": "{color:0E}Yui{color:0F}{nl} No...{end}",
+   "en": "{color:0E}Yui{color:0F}{nl} No... {end}",
    "status": "done"
   },
   {
@@ -338,7 +338,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ああ、もうすぐだ{page}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} Yes. Any moment now.{page}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} Yes. It will be ready soon.{page}{end}",
    "status": "done"
   },
   {

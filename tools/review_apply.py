@@ -1,10 +1,12 @@
-"""Apply reviews I have read: every finding of the reports goes into script/, and docs/review/batches.tsv gets the count.
+"""Apply reviews I have read: every finding of the reports goes into script/.
 
-    python -X utf8 tools/review_apply.py b010 b011 [--own FILE]     work/review/bNNN.md
-    python -X utf8 tools/review_apply.py --story NAME ... [--own FILE]   work/qa/story/reports/NAME.md, and the verdict
+    python -X utf8 tools/review_apply.py b010 b011 [--own FILE]     work/review/bNNN.md; docs/review/batches.tsv gets the count
+    python -X utf8 tools/review_apply.py --story NAME ... [--own FILE]   work/qa/story/reports/NAME.md
 
 --own FILE: id<TAB>English<TAB>reason rows that replace the reviewer's wording. English "-" keeps the line as it is; the
-reason then goes into docs/review/answers.md. Nothing is written when batches.py finds a problem in any line.
+reason then goes into docs/review/answers.md, or for a Minor point into docs/polish.md as waived. The Minor lines applied
+are ticked there. Nothing is written when batches.py finds a problem in any line.
+--story passes nothing: the changed chapters need a new review (tools/review.py story), whose verdict counts.
 """
 import argparse
 import subprocess
@@ -15,10 +17,22 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import batches
 import review
+import story as tale
 
 LOG = ROOT / "docs/review/batches.tsv"
-ANSWERS = ROOT / "docs/review/answers.md"
 SERIOUS = ("critical", "important")
+
+
+def tick(done):
+    """done = {id: reason it was waived, or "" when applied}: ticks those lines of the polish list."""
+    path = ROOT / review.POLISH
+    out = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        m = review.ISSUE.match(line.replace("- [ ] ", "- ", 1)) if line.startswith("- [ ] ") else None
+        if m and m[1] in done:
+            line = line.replace("- [ ]", "- [x]", 1) + (f" (waived: {done[m[1]]})" if done[m[1]] else "")
+        out.append(line)
+    path.write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
 
 
 def main():
@@ -32,22 +46,29 @@ def main():
         for line in a.own.read_text(encoding="utf-8").splitlines():
             ident, en, *why = line.split("\t")
             own[ident] = en, why[0] if why else ""
-    fixes, answers, counts = {}, [], {}
+            if en == "-" and not own[ident][1]:
+                raise SystemExit(f"{ident}: keeping the line needs a reason")
+    fixes, answers, counts, minor = {}, [], {}, {}
     for name in a.names:
         path = review.STORY / f"reports/{name}.md" if a.story else ROOT / f"work/review/{name}.md"
         text = path.read_text(encoding="utf-8")
         serious = {i for i, _, _ in review.issues(text, SERIOUS)}
         kept = set()
         for ident, why, en in review.issues(text, (*SERIOUS, "minor")):
-            mine, reason = own.pop(ident, (en, ""))
+            mine, reason = own.get(ident, (en, ""))
             if mine != "-":
                 fixes[ident] = mine
-                continue
-            if ident in serious:
+            elif ident in serious:
                 kept.add(ident)
                 answers.append(f"- {name} {ident}: {why} -> kept: {reason}")
+            if ident not in serious:
+                minor[ident] = reason if mine == "-" else ""
         counts[name] = len(serious), len(serious) - len(kept), len(kept)
     fixes.update({ident: en for ident, (en, _) in own.items() if en != "-"})     # lines I found myself
+    lines = batches.index()
+    for ident, en in fixes.items():     # a report and an --own file lose the space that keeps two strings apart
+        if ident in lines and tale.unwrap(lines[ident], lines[ident]["en"]).endswith(" ") and not en.endswith(" "):
+            fixes[ident] = en + " "
     out = ROOT / "work/fix" / f"fix_{a.names[0]}.tsv"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("".join(f"{k}\t{v}\n" for k, v in fixes.items()), encoding="utf-8", newline="\n")
@@ -57,16 +78,10 @@ def main():
         if run.returncode:
             return run.returncode
     if answers:
-        with ANSWERS.open("a", encoding="utf-8", newline="\n") as f:
+        with review.ANSWERS.open("a", encoding="utf-8", newline="\n") as f:
             f.write("\n".join(answers) + "\n")
-    if a.story:
-        folder = review.STORY / "verdicts"
-        folder.mkdir(parents=True, exist_ok=True)
-        for name, (found, fixed, kept) in counts.items():
-            word = "fixed" if fixed else "ok"
-            (folder / f"{name}.tsv").write_text(f"{name}\t{word}\t{found} findings, {fixed} fixed, {kept} answered\n",
-                                                encoding="utf-8", newline="\n")
-    else:
+    tick(minor)
+    if not a.story:
         rows = [r for r in batches.read_tsv(LOG) if r[0] not in counts]
         rows += [[name, *map(str, c)] for name, c in counts.items()]
         rows.sort(key=lambda r: (not r[0].startswith("#"), r[0]))

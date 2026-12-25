@@ -398,7 +398,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "このまま黙ってやられはしない！{page}{end}",
-   "en": "but I won't just stand by and be beaten!{page}{end}",
+   "en": "but I won't just let myself be beaten!{page}{end}",
    "status": "done"
   },
   {
@@ -478,7 +478,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いったいアルマって・・・{page}{end}",
-   "en": "What the hell is this Alma...?{page}{end}",
+   "en": "Just what is this Alma...?{page}{end}",
    "status": "done"
   },
   {

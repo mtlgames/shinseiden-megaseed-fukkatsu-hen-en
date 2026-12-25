@@ -98,7 +98,7 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}あっ・・・はい{br}{end}",
-   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Oh... Okay.{br}{end}",
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Oh... Yes.{br}{end}",
    "status": "done"
   },
   {
@@ -408,7 +408,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイターを人為的に造り出す為の{end}",
-   "en": "in order to create Biofighters artificially.{end}",
+   "en": "in order to create Biofighters artificially. {end}",
    "status": "done"
   },
   {
@@ -608,7 +608,7 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ああ、なんとかな・・・{pause}{end}",
-   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yes, just about...{pause}{end}",
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yes, just about... {pause}{end}",
    "status": "done"
   },
   {
@@ -1258,7 +1258,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}ジーン特殊部隊出動{br}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}GENE Special Unit, move out.{br}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}GENE Special Unit, move out!{br}{end}",
    "status": "done"
   },
   {
@@ -1438,7 +1438,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}同じ・・・{pause}{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}As a fellow...{pause}{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}We're both...{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -1448,7 +1448,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そう、同じ仲間として出来ることは{br}{end}",
-   "en": "Yeah, as a fellow comrade, what I can do{br}{end}",
+   "en": "Yeah, as his comrade, what I can do{br}{end}",
    "status": "done"
   },
   {

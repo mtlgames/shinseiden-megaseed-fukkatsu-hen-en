@@ -18,7 +18,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・{end}",
-   "en": "...{end}",
+   "en": "... {end}",
    "status": "done"
   },
   {
@@ -48,7 +48,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・{end}",
-   "en": "...{end}",
+   "en": "... {end}",
    "status": "done"
   },
   {
@@ -78,7 +78,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "現在・・{end}",
-   "en": "Currently...{end}",
+   "en": "Currently... {end}",
    "status": "done"
   },
   {
@@ -88,7 +88,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "敵から・・{end}",
-   "en": "we're being...{end}",
+   "en": "we're being... {end}",
    "status": "done"
   },
   {
@@ -98,7 +98,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "を・・{end}",
-   "en": "by the enemy...{end}",
+   "en": "by the enemy... {end}",
    "status": "done"
   },
   {

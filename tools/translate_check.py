@@ -5,7 +5,8 @@
 1. tools/batches.py lint: every line has English (or a reason in script/keep_jp.txt) and breaks no rule
 2. tools/width_gate.py: every line fits its box in pixels
 3. docs/review/batches.tsv: every batch was reviewed, and each Critical or Important finding was fixed or answered
-4. the story pass: every chapter's text, as it is now, has an ok or fixed verdict
+4. the story pass: a reviewer passed every chapter's text as it is now, the spoken lines of script/voice.tsv included, and
+   no line of docs/polish.md is open
 5. tests/test_gfx_en.py: every picture of the survey (docs/re/graphics.md) is drawn
 """
 import subprocess
@@ -16,10 +17,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import batches
+import review
 from skill import SCRIPTS
 
 LOG = ROOT / "docs/review/batches.tsv"      # batch, findings, fixed, answered (each answer is in docs/review/answers.md)
-STORY = "work/qa/story"
 
 
 def run(*cmd):
@@ -38,12 +39,9 @@ def reviews():
 
 def story():
     """The chapter files are written again first: a line edited since its review changes its file, and the gate sees it."""
-    for cmd in (("tools/batches.py", "chapters", "--out", f"{STORY}/chapters"),
-                (f"{SCRIPTS}/qa_gate.py", "init", f"{STORY}/manifest.tsv", f"{STORY}/chapters", "--glob", "*.txt")):
-        code, text = run(*cmd)
-        if code:
-            return code, text
-    return run(f"{SCRIPTS}/qa_gate.py", "check", f"{STORY}/manifest.tsv", f"{STORY}/verdicts")
+    if error := review.refresh():
+        return 1, error
+    return run(f"{SCRIPTS}/qa_gate.py", "check", review.MANIFEST, review.VERDICTS, "--polish", review.POLISH)
 
 
 def main():

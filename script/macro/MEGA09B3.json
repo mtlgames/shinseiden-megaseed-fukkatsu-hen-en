@@ -288,7 +288,7 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} そ、それは・・・{page}{end}",
-   "en": "{color:0E}Yui{color:0F}{nl} Th-That's because...{page}{end}",
+   "en": "{color:0E}Yui{color:0F}{nl} T-That's because...{page}{end}",
    "status": "done"
   },
   {
@@ -318,7 +318,7 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}う、うるさいわね、怒ってなんかないわよ{br}{end}",
-   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sh-Shut up! I'm not angry or anything.{br}{end}",
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}S-Shut up! I'm not angry or anything.{br}{end}",
    "status": "done"
   },
   {

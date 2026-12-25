@@ -388,7 +388,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あそこは・・・・公園{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}That's where... the park is...{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}That's where... the park is... {end}",
    "status": "done"
   },
   {
@@ -408,7 +408,7 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}あ、待って！{end}",
-   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Oh, wait!{end}",
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Oh, wait! {end}",
    "status": "done"
   },
   {
@@ -468,7 +468,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "大丈夫か！{page}{end}",
-   "en": "Are you okay!?{page}{end}",
+   "en": " Are you okay!?{page}{end}",
    "status": "done"
   },
   {
@@ -728,7 +728,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・{wait:1C00}・{wait:1900}・{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}.{wait:1C00}.{wait:1900}.{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}.{wait:1C00}.{wait:1900}. {end}",
    "status": "done"
   },
   {
@@ -828,7 +828,7 @@
    "speaker": "戦闘員",
    "box": "dialogue",
    "jp": "{color:0E}戦闘員{color:0F}{nl} ヴァリオラ様{end}",
-   "en": "{color:0E}Soldier{color:0F}{nl} Variola-sama,{end}",
+   "en": "{color:0E}Soldier{color:0F}{nl} Variola-sama, {end}",
    "status": "done"
   },
   {
@@ -878,7 +878,7 @@
    "speaker": "ロボット",
    "box": "dialogue",
    "jp": "{color:0E}ロボット{color:0F}{nl} {indent}危険！{end}",
-   "en": "{color:0E}Robot{color:0F}{nl} {indent}DANGER!{end}",
+   "en": "{color:0E}Robot{color:0F}{nl} {indent}DANGER! {end}",
    "status": "done"
   },
   {
@@ -1138,7 +1138,7 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} しかし{end}",
-   "en": "{color:0E}Land Vector{color:0F}{nl} But{end}",
+   "en": "{color:0E}Land Vector{color:0F}{nl} But {end}",
    "status": "done"
   },
   {
@@ -1198,7 +1198,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・お兄ちゃん！{page}{end}",
-   "en": "Onii-chan!{page}{end}",
+   "en": " Onii-chan!{page}{end}",
    "status": "done"
   },
   {
@@ -1248,7 +1248,7 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}しかし、メガシードによって{br}{end}",
-   "en": "{color:0E}Land Vector{color:0F}{nl} {indent}But I thought the Megaseed{br}{end}",
+   "en": "{color:0E}Land Vector{color:0F}{nl} {indent}But with the Megaseed, I thought{br}{end}",
    "status": "done"
   },
   {
@@ -1258,7 +1258,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "生き延びた者は居ないのでは！{page}{end}",
-   "en": "never let anyone survive!{page}{end}",
+   "en": "no one had ever survived!{page}{end}",
    "status": "done"
   },
   {
@@ -1378,7 +1378,7 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}そ{end}",
-   "en": "{color:0E}Variola{color:0F}{nl} {indent}T-This{end}",
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}T-This {end}",
    "status": "done"
   },
   {
@@ -1628,7 +1628,7 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ヴァリオラ{color:0F}{nl} {indent}こいつ、まだ完全に発動してない{page}{end}",
-   "en": "{clear}{color:0E}Variola{color:0F}{nl} {indent}It hasn't fully activated in him yet.{page}{end}",
+   "en": "{clear}{color:0E}Variola{color:0F}{nl} {indent}The Megaseed hasn't fully activated in him yet.{page}{end}",
    "status": "done"
   },
   {

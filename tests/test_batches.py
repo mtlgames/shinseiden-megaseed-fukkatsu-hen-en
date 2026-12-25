@@ -110,6 +110,16 @@ def test_a_box_that_is_too_long_is_reported():
     assert not batches.page_problems(keys, short)
 
 
+def test_strings_that_share_a_line_need_a_space():
+    glued = batches.entext.glued
+    assert glued(["But", "this is it.{br}{end}"]) == [0]
+    assert glued(["But{end}", " this is it.{br}{end}"]) == []
+    assert glued(["But {end}", "this is it.{br}{end}"]) == []
+    assert glued(["But{br}{end}", "this is it.{br}{end}"]) == []
+    assert glued(["Wait{end}", "...{br}{end}"]) == []
+    assert glued(["Wait{pause}{end}", "...what?{br}{end}"]) == [0]
+
+
 def test_every_script_has_a_place_in_the_story():
     names = {p.stem for p in (ROOT / "script/macro").glob("*.json")}
     assert set(story.places()) == names

@@ -68,7 +68,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 良かった、生きている・・・{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Thank god, she's alive...{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} Thank God, she's alive...{page}{end}",
    "status": "done"
   },
   {
@@ -158,7 +158,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "下等な人間どもは私を見て叫ぶ・・・{br}{end}",
-   "en": "When you lowly humans see me, you scream...{br}{end}",
+   "en": "Lowly humans see me and scream...{br}{end}",
    "status": "done"
   },
   {
@@ -168,7 +168,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "悪魔とね{page}{end}",
-   "en": "'Demon.'{page}{end}",
+   "en": "\"Demon.\"{page}{end}",
    "status": "done"
   },
   {

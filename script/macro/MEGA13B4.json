@@ -58,7 +58,7 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} ・・・お{end}",
-   "en": "{color:0E}Ruma{color:0F}{nl} ...O...{end}",
+   "en": "{color:0E}Ruma{color:0F}{nl} ...O... {end}",
    "status": "done"
   },
   {
@@ -68,7 +68,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・お兄{end}",
-   "en": "Onii...{end}",
+   "en": "Onii... {end}",
    "status": "done"
   },
   {
@@ -88,7 +88,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ！{pause}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ruma!{pause}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ruma! {pause}{end}",
    "status": "done"
   },
   {
@@ -108,7 +108,7 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}・・・今の{end}",
-   "en": "{color:0E}Ruma{color:0F}{nl} {indent}...While...{end}",
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}...While... {end}",
    "status": "done"
   },
   {
@@ -118,7 +118,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・うちに・・・{end}",
-   "en": "you still can...{end}",
+   "en": "you still can... {end}",
    "status": "done"
   },
   {
@@ -138,7 +138,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "私を・・・{end}",
-   "en": "and...{end}",
+   "en": "and... {end}",
    "status": "done"
   },
   {
@@ -178,7 +178,7 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}・・・なに言ってるの{end}",
-   "en": "{color:0E}Ruma{color:0F}{nl} {indent}...What are you saying?{end}",
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}...What are you saying? {end}",
    "status": "done"
   },
   {
@@ -268,7 +268,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・し{end}",
-   "en": "...and do{end}",
+   "en": "... and do {end}",
    "status": "done"
   },
   {
@@ -288,7 +288,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつ・・{end}",
-   "en": "She's...{end}",
+   "en": "She's... {end}",
    "status": "done"
   },
   {
@@ -408,7 +408,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お兄ちゃんを・・・{pause}よろしくお願いし・・{page}{end}",
-   "en": "Onii-chan...{pause} Please take care of...{page}{end}",
+   "en": "Please take care of...{pause} Onii-chan...{page}{end}",
    "status": "done"
   },
   {

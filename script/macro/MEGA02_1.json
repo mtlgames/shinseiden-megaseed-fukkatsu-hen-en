@@ -118,7 +118,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あ、あいつなら出かけて・・いないよ・・{page}{end}",
-   "en": "Sh-She went out... She's not here.{page}{end}",
+   "en": "S-She went out... She's not here.{page}{end}",
    "status": "done"
   },
   {
@@ -318,7 +318,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "く{wait:1700}、来るなっ！{end}",
-   "en": "S{wait:1700}-Stay back!{end}",
+   "en": "S{wait:1700}-Stay back! {end}",
    "status": "done"
   },
   {
@@ -428,7 +428,7 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}おい！{pause}{end}",
-   "en": "{color:0E}Man{color:0F}{nl} {indent}Hey!{pause}{end}",
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Hey! {pause}{end}",
    "status": "done"
   },
   {
@@ -858,7 +858,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こ、こいつこんな奴等連れて来て！{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Th-This thing brought these guys with it!{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} T-This thing brought these guys with it!{page}{end}",
    "status": "done"
   },
   {

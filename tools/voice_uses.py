@@ -32,12 +32,12 @@ def number(path, channel):
 
 
 def table():
-    """[(file, channel, start, end, Japanese, English)] of script/voice.tsv."""
-    out = []
-    for line in (ROOT / "script/voice.tsv").read_text(encoding="utf-8").splitlines():
-        if line and not line.startswith("#"):
-            f, ch, a, b, jp, en = line.split("\t")
-            out.append((f, int(ch), float(a), float(b), jp, en))
+    """[(file, channel, start, end, Japanese, English)] of script/voice.tsv (columns: docs/re/subtitles.md)."""
+    head, *lines = (ROOT / "script/voice.tsv").read_text(encoding="utf-8").splitlines()
+    names, out = head.split("\t"), []
+    for line in lines:
+        r = dict(zip(names, line.split("\t"), strict=True))
+        out.append((r["file"], int(r["channel"]), float(r["start"]), float(r["end"]), r["jp"], r["en"]))
     return out
 
 

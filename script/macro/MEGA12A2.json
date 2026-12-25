@@ -8,7 +8,7 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}システム・・・エラー！{end}",
-   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}SYSTEM... ERROR!{end}",
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}SYSTEM... ERROR! {end}",
    "status": "done"
   },
   {

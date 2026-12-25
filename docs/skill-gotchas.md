@@ -20,3 +20,7 @@ One line each: the skill's reference file it belongs in, then the fact.
 - `platform-ps1.md` §FMV: faster-whisper on Windows needs `site-packages/nvidia/{cublas,cudnn}/bin` on PATH, else `cublas64_12.dll is not found`; and `cmd | tail` hides that failure behind exit code 0.
 - `pipeline.md` §Width gate: "longest name + longest type" can fail on a pair that never occurs; read the pairs from the game's unit table (`tools/width_gate.py`).
 - `translation.md` §Review: `batches.py check` counts a page's rows; a page the original scrolls by itself (dots, a robot's scan) must be let through, and rows of dots must not get an added pause.
+- `translation.md` §Voiced FMV: the review agent `antigravity:gemini-4-neon-high` hears `.wav` files it is pointed to; asked without the transcript for one row per phrase, it found words Whisper large-v3 had dropped and its times match the silences in the sound (`tools/listen.py`).
+- `translation.md` §Voiced FMV: Whisper writes "ご視聴ありがとうございました" over the silence after a clip; compare two models before believing a last line.
+- `translation.md` §Review: a string that clears the window before its text shares its page with the next string, not the one before; grouped wrongly, glued words between the two went unseen (`tools/flow.py`).
+- `qa_gate.py`: `MANIFEST.ok` keeps the hashes of every chapter that ever had an ok, so a verdict written by hand passes that text for good; `init --new-round` clears it.

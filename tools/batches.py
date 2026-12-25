@@ -208,6 +208,8 @@ def width(line, entry):
 def width_problems(entry, en):
     """Over the box's width (the build breaks the lines of the WRAPPED boxes), or over a buffer of the program."""
     group, out = entry.get("box"), []
+    if group == "subtitle" and (wrong := insert.subs.problem(en)):
+        out.append(wrong)
     if group not in entext.WRAPPED and group in boxes():
         if (px := max(width(line, entry) for line in lines(en))) > boxes()[group]:
             out.append(f"{px} px, the box holds {boxes()[group]}")
@@ -221,9 +223,13 @@ def width_problems(entry, en):
     return out
 
 
+# Strings whose word goes on in the next one: dying Ruma's "ch" + "a" + "n", a letter at a time
+SPLIT_WORDS = {"MEGA13A4:0011", "MEGA13A4:0012"}
+
+
 def page_problems(keys, new):
-    """Boxes whose English takes more rows than the box shows at once. keys: the lines asked about; new: {key: English}
-    not in script/ yet."""
+    """Boxes whose English takes more rows than the box shows at once, and strings that run into the next one with no
+    space. keys: the lines asked about; new: {key: English} not in script/ yet."""
     out, asked = [], set(keys)
     if not (insert.TREE / "DATA").is_dir():
         return out
@@ -235,8 +241,11 @@ def page_problems(keys, new):
             laid = insert.lay_pages(path.stem, {n: t for n, t in texts.items() if t})
         except ValueError:
             continue    # a letter the font lacks: reported by problems()
-        for numbers, _, over in laid:
+        for numbers, shown, over in laid:
             ids = [entry_key(entries[n]) for n in numbers]
+            for k in entext.glued(shown):
+                if ids[k] not in SPLIT_WORDS and asked & set(ids[k:k + 2]):
+                    out.append(f"{ids[k]}: runs into the string after it on the same line: end it with a space")
             waits = re.split(r"\{(?:pause|page|clear)\}", "".join(entries[n]["jp"] for n in numbers))
             if max(w.count("{br}") for w in waits) > insert.entext.DIALOGUE_ROWS:
                 continue    # the original scrolls this box by itself too (Eddy's scan in the first chapter)
@@ -250,7 +259,8 @@ def story(synopsis):
     by_name = {path.stem: entries for path, _, entries in docs()}
     out = [(f"chapter {c}", [e for n in names for e in by_name[n]]) for c, names in tale.order()]
     return out + [("menus and battle", [e for path, _, es in docs() if path.parent.name == "slps" for e in es
-                                        if not e["box"].startswith("debug_")])]
+                                        if not e["box"].startswith("debug_")]),
+                  ("spoken lines", by_name["voice"])]    # script/voice.tsv: the subtitles
 
 
 TABLES = []  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable

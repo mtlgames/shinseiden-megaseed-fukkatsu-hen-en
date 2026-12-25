@@ -1,7 +1,7 @@
 -- A shot of every subtitle, a little after it appears, and a log line when it appears and leaves:
 --   try_warp.py 13 --rom build/megaseed_en.cue --lua tools/debug/subs.lua
 -- SubVars of asm/subs.asm: +00 running, +04 voice, +08 its start, +0C cue, +14 visible, +1C movie.
-local VARS, CLOCK = 0x800D0C50, 0x800A0250
+local VARS, CLOCK = 0x800D1050, 0x800A0250     -- VARS: SUB_START in tools/insert.py
 local mem = PCSX.getMemPtr()
 local function peek32(a)
   local p = bit.band(a, 0x1FFFFF)

@@ -188,7 +188,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ウガァァァァァァ！{end}",
-   "en": "Grrraaah!{end}",
+   "en": "Gwaaaaah!{end}",
    "status": "done"
   },
   {
@@ -248,7 +248,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この借りは必ずかえすからね{page}{end}",
-   "en": "I will pay you back for it, without fail.{page}{end}",
+   "en": "I will pay back this debt, without fail.{page}{end}",
    "status": "done"
   },
   {

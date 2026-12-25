@@ -71,11 +71,17 @@ def walk(data):
             elif i.op == RETURN and depth:
                 return
             elif i.op == msb.TEXT:
-                for code, _ in split_codes(i.body):
+                parts = split_codes(i.body)
+                for code, _ in parts:
                     if code and code[0] == 6:
                         state["win"] = code[1]
+                clears = [n for n, (code, _) in enumerate(parts) if code and code[0] in (4, 5)]
+                drawn = next((n for n, (code, _) in enumerate(parts) if code is None), len(parts))
+                if any(n < drawn for n in clears) and drawn < len(parts):
+                    state["page"] += 1      # it clears the window first: its text shares a page with what follows
+                    clears = [n for n in clears if n > drawn]
                 found.setdefault(number[k], (state["win"], state["page"]))
-                if any(code and code[0] in (4, 5) for code, _ in split_codes(i.body)):
+                if clears:
                     state["page"] += 1
             k += 1
 

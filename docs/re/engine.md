@@ -43,10 +43,10 @@ The measured width of each text group: `docs/boxes.tsv`. Two limits don't show i
 
 ## Memory
 
-- The program grows by 16 KB at its end (800CD950..800D1950): engine code, then the strings that outgrew their place.
+- The program grows by 17 KB at its end (800CD950..800D1D50): engine code, then the strings that outgrew their place.
   The marker text uses 6.4 of the 14.3 KB for strings.
-- The heap started there. It now starts 16 KB later and ends 16 KB later: the game kept 64 KB free for the stack (8001FBEC)
-  and that is now 48 KB. Deepest stack over all 297 scenes: 8,880 bytes (`tools/debug/heap.py`). Not measured: attack animations and the
+- The heap started there. It now starts 17 KB later and ends 17 KB later: the game kept 64 KB free for the stack (8001FBEC)
+  and that is now 47 KB. Deepest stack over all 297 scenes: 8,880 bytes (`tools/debug/heap.py`). Not measured: attack animations and the
   ending's movies.
 - Keep the heap's size as it was. Battles fill it: the original has 732 bytes left in battle 29 (step 185). With a heap
   16 KB smaller, battle 34 was down to 912 bytes.

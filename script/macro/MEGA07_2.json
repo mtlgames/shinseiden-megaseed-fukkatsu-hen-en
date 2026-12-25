@@ -208,7 +208,7 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 連れてかれたって・・・{page}{end}",
-   "en": "{color:0E}Zeg{color:0F}{nl} What do you mean, took him...?{page}{end}",
+   "en": "{color:0E}Zeg{color:0F}{nl} Wait, took who...?{page}{end}",
    "status": "done"
   },
   {
@@ -828,7 +828,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 何だって・・・じゃ、じゃあユイは・・・{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} What...? Th-Then Yui is...{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} What...? T-Then Yui is...{page}{end}",
    "status": "done"
   },
   {
@@ -968,7 +968,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}敵になるぐらいなら死を選べって言うのか{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}So we're supposed to choose death over becoming the enemy!?{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}So he's supposed to choose death over becoming the enemy!?{page}{end}",
    "status": "done"
   },
   {

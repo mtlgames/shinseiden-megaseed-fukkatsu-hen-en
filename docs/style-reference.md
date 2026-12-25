@@ -24,6 +24,8 @@
 | Alma | わたし, お前達, ～だ | Regal, no contractions, "Fool!"; when Ruma breaks through, switch to Ruma's voice |
 | Meysarth | 我, 汝, ～がよい | Scripture-like: "I", never "we" or "thou"; no contractions, inverted or absolute sentences |
 | Operators, staff | です/ます | Radio brevity: "Commander,", facts first |
+| Narrator (opening movie, previews; only spoken) | plain だ, noun endings, ～か | Dramatic television voice: present tense, short full sentences, no slang; every preview ends on "Next episode: <title>." and a question to the player as "you" |
+| Announcement, news (only spoken) | ～ください, です/ます | Formal and complete; alarms in short calls |
 
 ## Machine speech (Eddy, Breth-O)
 - **ALL CAPS, plain ASCII, no contractions, no articles where the sense survives.** Caps mean "machine voice" and nothing

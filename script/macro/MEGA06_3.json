@@ -88,7 +88,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・俺は・・・ルマを・・・{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} ...I... I was... Ruma...{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} ...I... I just... Ruma...{page}{end}",
    "status": "done"
   },
   {
@@ -348,7 +348,7 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 行くって、お前！{page}{end}",
-   "en": "{color:0E}Zeg{color:0F}{nl} Going? You can't be serious!{page}{end}",
+   "en": "{color:0E}Zeg{color:0F}{nl} Going? You don't mean you're...!{page}{end}",
    "status": "done"
   },
   {
@@ -718,7 +718,7 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ま、そういうことね{page}{end}",
-   "en": "{color:0E}Yui{color:0F}{nl} Well, that's about the size of it.{page}{end}",
+   "en": "{color:0E}Yui{color:0F}{nl} Well, pretty much.{page}{end}",
    "status": "done"
   },
   {
@@ -768,7 +768,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 安心しろ、麻酔が効いてきたはずだ{page}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} Rest easy. The anesthetic must have taken effect.{page}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} Rest easy. The tranquilizer must have taken effect.{page}{end}",
    "status": "done"
   },
   {

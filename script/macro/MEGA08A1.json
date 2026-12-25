@@ -518,7 +518,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今まで奴ら絡みの事件は{br}{end}",
-   "en": "Whenever they've been behind an incident before,{br}{end}",
+   "en": "Whenever Bydonor was behind an incident before,{br}{end}",
    "status": "done"
   },
   {
@@ -588,7 +588,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "別だがな・・・{page}{end}",
-   "en": "had acted without orders...{page}{end}",
+   "en": "had acted on their own...{page}{end}",
    "status": "done"
   },
   {
@@ -688,7 +688,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴らに操られる俺は何なんだ？{page}{end}",
-   "en": "seeing as they can control me?{page}{end}",
+   "en": "when they can control me?{page}{end}",
    "status": "done"
   },
   {

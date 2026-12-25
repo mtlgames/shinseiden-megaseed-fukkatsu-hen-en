@@ -1,4 +1,66 @@
 # Polish list
 
-Left for phase 7 or later; the reviews' minor points were applied in phase 6.
+Minor points of the story reviews: `tools/review.py story` adds them, `tools/review_apply.py --story` ticks them.
 
+- [x] MEGA04_3:0001 | Kikan uses "pulling" here instead of his usual "pullin'" | That'll do. We're pullin' out.
+- [x] BTL04_2:0008 | Kikan uses "them" instead of "'em" alongside "takin'" and "ya" | Right, takin' 'em down is the only thing ya exist for.
+- [x] MEGA03_1:0108 | drops Eddy right after introducing both | Well... they're all yours.
+- [x] MEGA01_1:0045 | missing trailing space before 0046, joins as "Ruma!Are" | Ruma!
+- [x] MEGA01_1:0118 | missing trailing space before 0119, joins as "...Onii-chan!" | O-Onii-chan...
+- [x] BTL01_2:0019 | two-letter stutter breaks single-letter stutter rule | t-this is the end...
+- [x] MEGA06_2:0004 | "even a Biofighter" misses さすがの contrast | It seems even the mighty Biofighter
+- [x] MEGA06_3:0034 | repeats "serious" right before Zeg's 0040 | Going? You don't mean...!
+- [x] MEGA06_3:0071 | idiom sounds too old-fashioned for Yui | Well, pretty much.
+- [x] MEGA05_1:0009 | missing trailing space before next string | by the enemy...
+- [x] MEGA08A1:0068 | casual "seeing as" softens Sei's tense question to Marie | when they can control me?
+- [x] MEGA09A4:0018 | beast roar used for dying scream | Gwaaaaah!
+- [x] MEGA10A3:0101 | "totally" sounds too casual for a desperate plea | I'm completely against it!
+- [x] MEGA11A2:0034 | Literal "This one" for こいつ clashes with Ligna's phrasing elsewhere | Him!? How!?
+- [x] MEGA11A4:0015 | Abrupt tense shift after past-tense "controlled humanity" | controlled humanity. So why would they do that?
+- [x] BTL13A1:0014 | awkward Japanese clause order across line break | This body has the same DNA as a Biofighter.
+- [x] BTL13A1:0015 | completes reordered sentence from BTL13A1:0014 | Therefore, it can fuse with me.
+- [x] MEGA13A2:0038 | too hostile for Yuki's quiet, stunned reaction | Eddy... just what are you...?
+- [x] MEGA13A2:0039 | Japanese clause order makes "I AM A ROBOT..." a redundant afterthought | I AM A ROBOT BUILT AS A CONTAINER
+- [x] MEGA13A2:0040 | completes reordered sentence from MEGA13A2:0039 |  TO KEEP THE MEGASEED SAFE...
+- [x] MEGA08B1:0012 | Pair with 0013 to avoid awkward "of him, Sei..." collision | If the enemy ever makes use of Sei,
+- [x] MEGA08B1:0013 | Pair with 0012 to remove colliding name after pronoun | I'm the one who has to...
+- [x] MEGA08B1:0017 | Added "Look," feels too brisk for Yui's quiet resignation | ...Maybe you can't
+- [x] MEGA08B2:0020 | Third-person "Yuki" clashes with "you'll see" in next line | That's right, we can't keep leaning on you.
+- [x] MEGAEND1:0117 | Awkward cutoff mid-phrase | Hey, what is...!
+- [x] BTL09B2:0031 | avoidable male pronoun for Dr. Min | Be careful... Min is...
+- [x] MEGA09B3:0028 | two-letter stutter breaks first-letter rule | T-That's because...
+- [x] MEGA09B3:0031 | two-letter stutter breaks first-letter rule | S-Shut up! I'm not angry or anything.
+- [x] BTL12B2:0016 | single quotes used instead of double quotes | "Demon."
+- [x] MEGA13B4:0043 | Slightly colloquial idiom for Meysarth's scripture-like voice | ...You, who are a servant of God. (waived: ともあろうものが is a reproach to someone who falls short of the title; "And you call yourself" says that)
+- [x] MEGA10B3:0143 | sets up redundant "fellow comrade" | We're both...{pause}
+- [x] MEGA10B3:0144 | redundant "fellow comrade" | Yeah, as his comrade, what I can do
+- [x] BTL08A2:0047 | repeats "what the hell" from 0044 on a quiet trailing line | Just what is this Alma...?
+- [x] MEGA06_3:0008 | Awkward broken phrasing before fainting | ...I... I just... Ruma...
+- [x] MEGA06_3:0076 | Breaks lexical echo with tranquilizer gun (MEGA06_3:0049) | Rest easy. The tranquilizer must have taken effect.
+- [x] MEGA04_1:0033 | contradicts "Yes" right after "Is it finished!?" | Yes. It will be ready soon.
+- [x] MEGA07_2:0020 | "took him" undercuts Zeg's surprise at Sei's name in 0023 | Wait, took who...?
+- [x] MEGA07_2:0096 | "we're" misaligns Yuki with GENE and leaves "him" in 0098 without an antecedent | So he's supposed to choose death over becoming the enemy!?
+- [x] MEGA01_1:0162 | unclear "It" antecedent for Megaseed | The Megaseed hasn't fully activated in him yet.
+- [x] MEGA12B5:0038 | "That's right" has no prior statement from Miyu | Yeah, Miyu.
+- [x] BTL08B2:0046 | slightly stiff for Yuki's voice | You're saying... Megaseed...? (waived: だと repeats a word just heard in disbelief; "Did you say" is that, and "You're saying" is no closer)
+- [x] MEGA10B3:0009 | slightly casual for Miyu's polite register to GENE | Oh... Yes.
+- [x] MEGA10B3:0125 | missing exclamation mark from glossary callout | GENE Special Unit, move out!
+- [x] MEGA09B2:0017 | repeats "simply" from MEGA09B2:0013 and stacks Min's ticks | Hmph, Sei-kun has become one of us, darling.
+- [x] Y0004:06 | pulls "trap" early from Y0004:07 | But to test a weapon made to fight Biofighters,
+- [x] Y0004:07 | drops "trap" where the Japanese speaks it | it is a trap to lure Yuki out.
+- [x] T2518:01 | leaves appositive noun phrase unattached to "In hell" | In my home...
+- [x] T2518:02 | capitalizes mid-phrase appositive after T2518:01 | in hell...
+- [x] MEGA07_1:0054 | Awkward phrasing splits "real Biofighter" | Min-sama said he is not (waived: "said this Biofighter is not a real one!" reads as one natural sentence across the two rows)
+- [x] MEGA07_1:0055 | Continuation of split "real Biofighter" | a real Biofighter! (waived: "said this Biofighter is not a real one!" reads as one natural sentence across the two rows)
+- [x] MEGA09A2:0008 | "that story" sounds detached for Marie's own briefing | Marie, what you said about the Machinery Mark
+- [x] MEGA09A4:0007 | "Bear it?" clashes with "Bear what!?" right after "the gene" | Bear? Bear what!? (waived: Yuki repeats Kikan's word before the question, as 耐えられる、何を does)
+- [x] MEGA09B1:0055 | missing object "them" makes "We were fighting" ambiguous | We're fighting them, and they were after you, right?
+- [x] MEGA08A1:0051 | "they" reads as the police, not Bydonor | Whenever Bydonor was behind an incident before,
+- [x] MEGA12B1:0006 | "Let's see" misreads 確か and "that thing" is awkward for Alma | If I remember right... Alma... Maybe it sent the data to them.
+- [x] MEGA12B5:0038 | "Yeah, Miyu." sounds like answering a question mid-monologue | That's right, Miyu.
+- [x] MEGA09A4:0024 | "for it" has no clear antecedent after "Remember this" | I will pay back this debt, without fail.
+- [x] BTL12B2:0015 | turns general statement about ancient humans into second-person address | Lowly humans see me and scream...
+- [x] MEGA08A1:0058 | slight friction with Marie's recon orders (0062, 0097) | had acted on their own...
+- [x] BTL08A2:0039 | unidiomatic "stand by and be beaten" | but I won't just let myself be beaten!
+- [x] BTL12B1:0011 | Calm question mark flattens countdown panic | Why!? Somebody stop iiiiit!
+- [x] BTL12B2:0006 | Lowercase "god" right before "my God" | Thank God, she's alive...

@@ -1,160 +1,226 @@
-# Narration that is only spoken: the opening movie and the preview before each chapter. For subtitles.
-# file	channel	start	end	Japanese (by ear: tools/voices.py, tools/transcribe.py)	English
-# The other channels of MEGA_Y00 (13-15) and MEGA_Y01 (7-15) repeat "When a Star Falls". MOPA.STR and MOPB.STR hold no speech.
-STR/OPF.STR	1	0.00	4.14	地球	Earth.
-STR/OPF.STR	1	4.14	9.34	それは暗黒の空間に浮かぶオアシス	An oasis afloat in the darkness of space.
-STR/OPF.STR	1	11.34	20.42	地上には生命が満ちあふれ、21世紀を目前に控えた人類は平和な時を過ごしていた	Life filled its surface, and mankind, on the eve of the 21st century, was living in peace.
-STR/OPF.STR	1	20.42	25.92	だが、君たちは知っているだろうか	But do you know...
-STR/OPF.STR	1	26.66	30.30	この地球が一度死んでしまったことを	that this Earth has already died once?
-STR/OPF.STR	1	30.30	37.40	我々人類を含めた全生命体が仮初めの生き物であり	That all living things, we humans among them, are only stand-ins...
-STR/OPF.STR	1	37.40	41.92	作られし生命、偽りの命だということを	created life, false life?
-STR/OPF.STR	1	42.94	47.92	人類はまだこの真実を知らない	Mankind does not yet know this truth.
-STR/OPF.STR	1	48.44	54.58	そう、奴らが活動を開始するまでは	Not until they begin to move.
-STR/OPF.STR	1	55.92	61.84	人類の存亡をかけた戦いが今始まる	The battle for mankind's survival begins now.
-XA/MEGA_Y00.IXA	0	0.00	7.40	獣の顔をした化け物が現れたという情報を聞いたユウキは、単身現場を訪れる。	Hearing that a monster with the face of a beast has appeared, Yuki goes to the scene alone.
-XA/MEGA_Y00.IXA	0	8.30	13.94	だが、あの謎のロボットエディが再び現れ、ユウキは戦闘へと巻き込まれていく。	But Eddy, that mysterious robot, appears again, and Yuki is drawn into battle.
-XA/MEGA_Y00.IXA	0	14.90	19.88	しかし、変身したユウキの攻撃は通用しない。苦戦するユウキ。	Even transformed, Yuki's attacks have no effect. He is hard pressed.
-XA/MEGA_Y00.IXA	0	20.72	24.50	絶体絶命のユウキの前に、もう一人のバイオファイターが現れる。	With all hope gone, another Biofighter appears before him.
-XA/MEGA_Y00.IXA	0	24.50	27.72	果たして敵か味方か	Is he friend or foe?
-XA/MEGA_Y00.IXA	0	27.72	30.12	そしてユウキの運命は	And what fate awaits Yuki?
-XA/MEGA_Y00.IXA	0	30.12	32.98	次回 孤独な戦士	Next episode: The Lone Warrior.
-XA/MEGA_Y00.IXA	0	32.98	36.44	君はルマを取り戻すことができるか	Can you get Ruma back?
-XA/MEGA_Y00.IXA	1	0.00	7.22	戦闘で傷つき、意識を失ったユウキが運び込まれたのはジーン本部であった	Wounded in battle and unconscious, Yuki has been carried to GENE Headquarters.
-XA/MEGA_Y00.IXA	1	7.22	13.54	ジーンとはバイドナーに対抗するため作られた超国家間組織	GENE is a supranational organization founded to fight Bydonor.
-XA/MEGA_Y00.IXA	1	13.54	19.04	そこには世界各国から様々な分野のエキスパートが集められていた	Experts in every field have been gathered there from all over the world.
-XA/MEGA_Y00.IXA	1	19.86	27.30	意識が回復したユウキはジーン女性司令官マリィから人類の敵バイドナーの存在を知らされる	When he wakes, GENE's commander, a woman named Marie, tells him of Bydonor, the enemy of mankind.
-XA/MEGA_Y00.IXA	1	27.30	30.52	一体バイオファイターとは	Just what is a Biofighter?
-XA/MEGA_Y00.IXA	1	30.52	34.68	次々と明らかになる真実の前にユウキは	As truth after truth comes to light, what will Yuki do?
-XA/MEGA_Y00.IXA	1	34.68	38.28	次回秘密組織ジーン	Next episode: Secret Organization GENE.
-XA/MEGA_Y00.IXA	1	38.28	42.00	君はルマを取り戻すことができるか	Can you get Ruma back?
-XA/MEGA_Y00.IXA	2	0.00	7.84	宇宙から謎の物体が飛来、正体は小型宇宙船のカプセルであった。	A mysterious object falls from space: the capsule of a small spaceship.
-XA/MEGA_Y00.IXA	2	8.96	13.62	カプセルからバイドナー反応が検出され、破壊を試みるジーンメンバー。	A Bydonor reading is detected inside, and the GENE members try to destroy it.
-XA/MEGA_Y00.IXA	2	14.38	16.82	その前に、またも立ちはだかるバイドナー。	Once again, Bydonor stands in their way.
-XA/MEGA_Y00.IXA	2	18.02	20.78	メンバーの努力も虚しく、その扉が開く。	Despite all their efforts, its hatch opens.
-XA/MEGA_Y00.IXA	2	21.64	24.92	カプセルの中から出現する謎の存在は?	What is the mysterious being that emerges from the capsule?
-XA/MEGA_Y00.IXA	2	24.92	30.32	そしてバイドナーすら攻撃するこの者の正体とは	And who is this, who attacks even Bydonor?
-XA/MEGA_Y00.IXA	2	30.32	33.58	次回 魔神ブレスオー	Next episode: Breth-O, the Machine God.
-XA/MEGA_Y00.IXA	2	33.58	37.00	君は立ち向かうことができるか	Can you stand against him?
-XA/MEGA_Y00.IXA	3	0.00	4.94	ジーン第3支部ワトソンから緊急通信が入る。	An emergency call comes in from Watson, GENE's Branch 3.
-XA/MEGA_Y00.IXA	3	5.68	9.72	だが、バイドナーからの攻撃で通信は途絶えてしまう。	But a Bydonor attack cuts the transmission off.
-XA/MEGA_Y00.IXA	3	10.74	18.16	ルマの手がかりが一向につかめず焦るユウキは、単独で行動を起こすが、それは次の惨劇を生んだ。	Desperate, without a single clue to Ruma, Yuki acts on his own, and brings about the next tragedy.
-XA/MEGA_Y00.IXA	3	19.38	25.48	現場に現れたミューソルジャーにユウキの攻撃は通用せず、次々と破壊されていくジーン施設。	His attacks have no effect on the Mu-Soldier that appears there, and GENE's facilities fall one by one.
-XA/MEGA_Y00.IXA	3	26.34	28.76	果たして、打つ手はあるのか?	Is there anything he can do?
-XA/MEGA_Y00.IXA	3	30.00	33.00	次回、第三支部崩壊。	Next episode: The Fall of Branch 3.
-XA/MEGA_Y00.IXA	3	33.00	36.30	君は次の惨劇を止めることができるか。	Can you stop the next tragedy?
-XA/MEGA_Y00.IXA	4	0.00	5.82	ジーン情報部によりバイドナー基地の情報がもたらされた	GENE's intelligence division brings word of a Bydonor base.
-XA/MEGA_Y00.IXA	4	5.82	9.90	その中に含まれるルマの手がかりに喜ぶユウキ	Yuki is overjoyed: it includes a clue to Ruma.
-XA/MEGA_Y00.IXA	4	9.90	16.02	しかし前回の事件のこともあり、マリィはユウキに自重するように促す	But after what happened last time, Marie urges him to hold back.
-XA/MEGA_Y00.IXA	4	16.02	19.96	ユウキは一人バイドナー基地へと潜入する	Yuki slips into the Bydonor base alone.
-XA/MEGA_Y00.IXA	4	19.96	22.84	そこにはルマが監禁されていた	Ruma is being held there.
-XA/MEGA_Y00.IXA	4	22.84	30.06	だがそれは対バイオファイターの兵器を試すため、ユウキをおびき出す罠であった	But it is a trap to lure Yuki out and test a weapon made to fight Biofighters.
-XA/MEGA_Y00.IXA	4	30.06	33.56	絶体絶命のユウキとルマ	Yuki and Ruma have nowhere to run.
-XA/MEGA_Y00.IXA	4	33.56	37.28	次回 再会と別れ	Next episode: Reunion and Parting.
-XA/MEGA_Y00.IXA	4	37.28	40.82	君はルマを助けることができるか	Can you save Ruma?
-XA/MEGA_Y00.IXA	5	0.00	4.34	パトロール中のセイとユイがバイドナーに遭遇	On patrol, Sei and Yui run into Bydonor.
-XA/MEGA_Y00.IXA	5	4.34	9.62	都市に供給する水源のダムにバイドナーはある実験を行おうとしていた	Bydonor is about to run an experiment at the dam that supplies the city's water.
-XA/MEGA_Y00.IXA	5	9.62	12.20	全力で阻止を図るセイとユイ	Sei and Yui do all they can to stop it.
-XA/MEGA_Y00.IXA	5	12.20	17.86	ユウキ、ゼグも応援に駆けつけ、敵バイドナーの実験装置を排除していく	Yuki and Zeg rush to help, and they clear away the enemy's test devices.
-XA/MEGA_Y00.IXA	5	17.86	23.26	だが、ユウキたちバイオファイターの前にブレスオーが立ちはだかった	But then Breth-O blocks the Biofighters' path.
-XA/MEGA_Y00.IXA	5	24.02	29.40	バイドナー、ブレスオー、そして実験装置 次々と危機が迫る	Bydonor, Breth-O and the test devices: one danger follows another.
-XA/MEGA_Y00.IXA	5	29.40	32.58	次回 運命の選択	Next episode: The Fateful Choice.
-XA/MEGA_Y00.IXA	5	32.58	36.42	君はこの危機を乗り越えることができるか	Can you overcome this crisis?
-XA/MEGA_Y00.IXA	6	0.00	9.72	街に連続殺人事件が多発。バイドナーの仕業だと思われたが、なんとユウキが犯人として目撃された。	A string of murders strikes the city. Bydonor is suspected, but the killer witnesses saw was Yuki.
-XA/MEGA_Y00.IXA	6	10.60	18.52	事実ユウキは最近自室には戻っていない。彼もセイ同様、奴らに操られているのではと思案するメンバーたち。	In fact, Yuki has not been back to his room lately. The others wonder: is he controlled by them, as Sei was?
-XA/MEGA_Y00.IXA	6	19.08	23.74	そんな彼らの前にバイオファイターのユウキが現れ、攻撃を仕掛けてきた。	Then Yuki appears before them as a Biofighter, and attacks.
-XA/MEGA_Y00.IXA	6	23.74	27.80	次回 覚醒、究極形態	Next episode: Awakening: The Ultimate Form.
-XA/MEGA_Y00.IXA	6	27.80	31.74	君は君自身を超えることができるか	Can you surpass yourself?
-XA/MEGA_Y00.IXA	7	0.00	9.58	バイドナーに囚われていた研究員を保護したジーンメンバーたちは、その男の語る全人類に関する驚愕の事実に戸惑う。	The GENE members rescue a researcher held by Bydonor. The shocking truth he tells about all mankind leaves them at a loss.
-XA/MEGA_Y00.IXA	7	10.62	16.68	そんなユウキたちを追い詰めるかのように、バイドナーはついにジーン本部へと攻撃を開始した。	As if to corner them, Bydonor at last launches its attack on GENE Headquarters.
-XA/MEGA_Y00.IXA	7	18.32	24.08	炎に包まれ崩れゆく本部の中、三軍将の一人キカンとの対決が始まる。	In the burning, crumbling headquarters, the showdown with Kikan, one of the Three Generals, begins.
-XA/MEGA_Y00.IXA	7	25.22	27.62	次回、明かされた真実。	Next episode: The Truth Revealed.
-XA/MEGA_Y00.IXA	7	27.62	31.58	君は真実を受け止めることができるか	Can you accept the truth?
-XA/MEGA_Y00.IXA	8	0.00	6.46	ユウキたちメンバーの努力も虚しく、ジーン本部は崩壊してしまった。	Despite all their efforts, GENE Headquarters has fallen.
-XA/MEGA_Y00.IXA	8	7.50	11.28	必死の捜索も虚しく、マリィ、そしてミユは見つからない。	They search desperately, but Marie and Miyu are nowhere to be found.
-XA/MEGA_Y00.IXA	8	12.68	17.52	体勢を立て直す暇もなく、三軍将の一人ミンが攻撃を仕掛けてきた。	With no time to regroup, they are attacked by Min, one of the Three Generals.
-XA/MEGA_Y00.IXA	8	18.40	22.22	再び戦闘に入るユウキたちに、リグナはセイを狂わせる。	As Yuki and the others go into battle again, Ligna drives Sei mad.
-XA/MEGA_Y00.IXA	8	23.20	28.82	なぜ、同じバイオファイターのユウキではなく、セイのみバイドナーに操られるのか。	Why does Bydonor control only Sei, and not Yuki, who is a Biofighter too?
-XA/MEGA_Y00.IXA	8	28.82	33.70	ユウキたちジーンメンバーはセイを倒さなくてはならないのか	Must Yuki and the GENE members defeat Sei?
-XA/MEGA_Y00.IXA	8	33.70	36.60	次回 造られしモノ	Next episode: The Created Ones.
-XA/MEGA_Y00.IXA	8	36.60	40.52	君は運命を超えることができるか	Can you rise above fate?
-XA/MEGA_Y00.IXA	9	0.00	5.26	ついに、三軍将最後の一人、リグナが動き出した。	At last Ligna, the last of the Three Generals, makes her move.
-XA/MEGA_Y00.IXA	9	6.12	13.46	強大な力を解放し、かつて倒したミューソルジャーを蘇らせたリグナは、メガシード抹殺を実行に移す。	Unleashing her great power, she revives Mu-Soldiers they once defeated and sets out to destroy the Megaseed.
-XA/MEGA_Y00.IXA	9	14.36	18.62	傷つき、倒れるユウキを助け、自らを犠牲にするセイ。	Yuki falls, wounded, and Sei sacrifices himself to save him.
-XA/MEGA_Y00.IXA	9	19.36	24.26	悲しみと絶望の中、ユウキはリグナに戦いを挑む。	In grief and despair, Yuki challenges Ligna.
-XA/MEGA_Y00.IXA	9	25.04	27.18	次回、月の守護者。	Next episode: Guardian of the Moon.
-XA/MEGA_Y00.IXA	9	27.18	31.34	君は悲しみを乗り越えることができるか	Can you overcome your grief?
-XA/MEGA_Y00.IXA	10	0.00	7.38	三軍将はすべて倒れた。だが、再びジーン本部は攻撃を受ける。	The Three Generals have all fallen. But GENE Headquarters comes under attack again.
-XA/MEGA_Y00.IXA	10	8.66	16.20	ブレスオーは本部のメインコンピュータを乗っ取ると、ユウキたちバイオファイターを閉じ込め、メガシード抹殺のプログラムを開始した。	Breth-O takes over the main computer, locks the Biofighters in, and starts a program to destroy the Megaseed.
-XA/MEGA_Y00.IXA	10	17.48	21.04	ユウキたちジーンメンバーに爆破のカウントダウンが始まる。	For Yuki and the GENE members, the countdown to the explosion begins.
-XA/MEGA_Y00.IXA	10	23.12	25.60	次回、限界時間。	Next episode: Time Limit.
-XA/MEGA_Y00.IXA	10	25.60	29.46	君は本部破壊を止めることができるか。	Can you stop the destruction of Headquarters?
-XA/MEGA_Y00.IXA	11	0.00	4.16	最後の決戦の時が来た	The time of the final battle has come.
-XA/MEGA_Y00.IXA	11	4.16	10.88	全ての謎と真実を求め、バイドナー本部へと乗り込むユウキたちジーンメンバー	Seeking the truth behind every mystery, Yuki and the GENE members storm Bydonor's headquarters.
-XA/MEGA_Y00.IXA	11	10.88	14.28	ついにルマとの再会を果たすユウキ	At last, Yuki is reunited with Ruma.
-XA/MEGA_Y00.IXA	11	14.28	19.76	だが、そこに待ち受けていたのは残酷な現実であった	But what awaits him there is cruel reality.
-XA/MEGA_Y00.IXA	11	21.80	24.16	次回、運命の四行詩	Next episode: The Quatrain of Fate.
-XA/MEGA_Y00.IXA	11	24.16	28.10	君はルマを取り戻すことができるか	Can you get Ruma back?
-XA/MEGA_Y00.IXA	12	0.00	4.96	長きにわたる戦いに終止符が打たれる	The long battle comes to its end.
-XA/MEGA_Y00.IXA	12	4.96	12.68	メイザースと人類、いや全生命の運命を賭けた戦いが今始まる	The fight that will decide the fate of Meysarth and mankind, no, of all life, begins now.
-XA/MEGA_Y00.IXA	12	12.68	16.42	次回、星が堕ちる時	Next episode: When a Star Falls.
-XA/MEGA_Y00.IXA	12	16.42	20.22	君は星に明日を見る	In the stars, you will see tomorrow.
-XA/MEGA_Y01.IXA	0	0.00	3.82	街に連続殺人事件が多発	A string of murders strikes the city.
-XA/MEGA_Y01.IXA	0	3.82	8.26	バイドナーの仕業だと思われたが、犯人はセイであった	Bydonor is suspected, but the killer is Sei.
-XA/MEGA_Y01.IXA	0	8.26	13.18	そう、彼はバイドナーに操られていたのだ	Yes: Bydonor has been controlling him.
-XA/MEGA_Y01.IXA	0	13.18	18.68	魔神の刻印に操られし者は、何人であっても抹殺すべし	"Any who are controlled by the Mark of the Machine God must be destroyed, whoever they may be."
-XA/MEGA_Y01.IXA	0	19.78	23.64	事態を重く見たジーン本部は、セイの抹殺を決定する	Taking a grave view, GENE Headquarters decides that Sei must be destroyed.
-XA/MEGA_Y01.IXA	0	23.64	28.26	ユウキたちジーンメンバーは、セイを倒さなければならないのか	Must Yuki and the GENE members defeat Sei?
-XA/MEGA_Y01.IXA	0	28.26	32.70	次回 覚醒、究極形態	Next episode: Awakening: The Ultimate Form.
-XA/MEGA_Y01.IXA	0	32.70	36.52	君はセイを倒すことができるか	Can you defeat Sei?
-XA/MEGA_Y01.IXA	1	0.00	5.70	バイドナーに操られていたセイを取り戻すジーンメンバー	The GENE members win back Sei, whom Bydonor had been controlling.
-XA/MEGA_Y01.IXA	1	5.70	11.58	彼からバイドナー基地の場所を聞き出したユウキはルマ救出に向かう	Learning from him where the Bydonor base is, Yuki sets out to rescue Ruma.
-XA/MEGA_Y01.IXA	1	11.58	16.08	だがそこに本部が攻撃されているとの緊急連絡が入った	But then an emergency call comes in: Headquarters is under attack.
-XA/MEGA_Y01.IXA	1	16.08	21.54	すべてはユウキたちメンバーをおびき出すバイドナーの罠だったのだ	It was all a Bydonor trap to lure Yuki and the others away.
-XA/MEGA_Y01.IXA	1	22.98	25.20	次回 失われた絆	Next episode: Lost Bonds.
-XA/MEGA_Y01.IXA	1	25.20	29.96	君は信じる心を取り戻すことができるか	Can you learn to trust again?
-XA/MEGA_Y01.IXA	2	0.00	6.20	ユウキたちメンバーの努力も虚しく、ジーン本部は崩壊してしまった	Despite all their efforts, GENE Headquarters has fallen.
-XA/MEGA_Y01.IXA	2	6.20	11.08	必死の捜索も虚しく、行方知れずとなるマリィとミユ	They search desperately, but Marie and Miyu are missing.
-XA/MEGA_Y01.IXA	2	11.08	17.38	体勢を立て直す暇もなく、三軍将の一人キカンが攻撃を仕掛けてきた	With no time to regroup, they are attacked by Kikan, one of the Three Generals.
-XA/MEGA_Y01.IXA	2	17.38	21.08	再び戦闘に入るユウキたちに襲いかかるセイ	As Yuki and the others go into battle again, Sei turns on them.
-XA/MEGA_Y01.IXA	2	21.08	25.24	なぜ彼のみがバイドナーに操られるのか	Why does Bydonor control him alone?
-XA/MEGA_Y01.IXA	2	25.88	29.64	ユウキたちジーンメンバーはセイを倒さなくてはならないのか	Must Yuki and the GENE members defeat Sei?
-XA/MEGA_Y01.IXA	2	29.64	32.92	次回 生命の価値	Next episode: The Value of Life.
-XA/MEGA_Y01.IXA	2	32.92	36.68	君は運命を超えることができるか	Can you rise above fate?
-XA/MEGA_Y01.IXA	3	0.00	4.22	再び敵の攻撃を受けるジーン本部	GENE Headquarters comes under enemy attack again.
-XA/MEGA_Y01.IXA	3	4.22	12.94	ブレスオーは本部のメインコンピューターを乗っ取ると、ユウキたちバイオファイターを閉じ込め、メガシード抹殺のプログラムを開始する	Breth-O takes over the main computer, locks the Biofighters in, and starts a program to destroy the Megaseed.
-XA/MEGA_Y01.IXA	3	12.94	15.58	本部爆破まで約2時間	About two hours until Headquarters explodes.
-XA/MEGA_Y01.IXA	3	15.58	19.60	次回、破壊プログラム起動	Next episode: Destruction Program Activated.
-XA/MEGA_Y01.IXA	3	19.60	23.60	君は本部破壊を止めることができるか	Can you stop the destruction of Headquarters?
-XA/MEGA_Y01.IXA	4	0.00	8.18	メインコンピュータに残されたブレスオーのデータを解析し、結果判明する敵基地の所在。	Analysis of the data Breth-O left in the main computer reveals where the enemy base is.
-XA/MEGA_Y01.IXA	4	9.28	15.78	ついに妹ルマとの再会を果たすユウキに、三軍将最後の一人、リグナが襲いかかる。	Yuki is reunited with his sister Ruma at last, only for Ligna, the last of the Three Generals, to attack.
-XA/MEGA_Y01.IXA	4	17.76	19.84	次回、敵基地、強襲。	Next episode: Assault on the Enemy Base.
-XA/MEGA_Y01.IXA	4	21.04	24.00	君はルマを取り戻すことができるか。	Can you get Ruma back?
-XA/MEGA_Y01.IXA	5	0.00	6.46	ルマを救出し喜ぶユウキたちの前に新たな敵が出現する	Ruma is saved, but amid their joy a new enemy appears.
-XA/MEGA_Y01.IXA	5	6.46	11.52	世界の守護者を名乗りその圧倒的力で襲い来るアルマ	Calling herself the guardian of the world, Alma attacks with overwhelming power.
-XA/MEGA_Y01.IXA	5	11.52	15.04	次回メイザースの脅威	Next episode: The Threat of Meysarth.
-XA/MEGA_Y01.IXA	5	15.04	18.66	君は魔神を倒すことができるか	Can you defeat the Machine God?
-XA/MEGA_Y01.IXA	6	0.00	4.96	長きにわたる戦いに終止符が打たれる	The long battle comes to its end.
-XA/MEGA_Y01.IXA	6	4.96	12.68	メイザースと人類、いや全生命の運命を賭けた戦いが今始まる	The fight that will decide the fate of Meysarth and mankind, no, of all life, begins now.
-XA/MEGA_Y01.IXA	6	12.68	16.42	次回、星が堕ちる時	Next episode: When a Star Falls.
-XA/MEGA_Y01.IXA	6	16.42	20.22	君は星に明日を見る	In the stars, you will see tomorrow.
-# Lines in the XA2 files that no text on screen repeats. Where the game plays each one is still to be found; some may be unused.
-XA2/MEGA_T24.IXA	6	0.00	5.76	もっと強くおなりなさい。そうすればまた会えるわ。	Grow stronger, darling. Then we shall meet again.
-XA2/MEGA_T25.IXA	3	0.00	7.82	本物に負けるだと?何が違うというのだ?	I lose to the real one!? What is so different about him!?
-XA2/MEGA_T25.IXA	6	0.00	7.48	自爆スイッチが入りました。作業員並びに関係者は、直ちに2分以内に脱出してください。	The self-destruct has been activated. All workers and personnel must evacuate within two minutes.
-XA2/MEGA_T25.IXA	7	0.00	7.46	自爆スイッチが入りました。作業員並びに関係者は、直ちに1分以内に脱出してください。	The self-destruct has been activated. All workers and personnel must evacuate within one minute.
-XA2/MEGA_T25.IXA	8	0.00	7.84	自爆スイッチが入りました。作業員並びに関係者は直ちに3分以内に脱出してください。	The self-destruct has been activated. All workers and personnel must evacuate within three minutes.
-XA2/MEGA_T25.IXA	14	0.00	9.16	無駄だ。お前たちに明日はない。最後の審判は下された。	It is useless. There is no tomorrow for you. The Last Judgment has been passed.
-XA2/MEGA_T25.IXA	18	0.00	9.50	私の故郷、地獄で待っていてあげる。	I shall wait for you in hell, my home.
-XA2/MEGA_T25.IXA	22	0.00	10.32	敵侵入、敵侵入、戦闘ベクターは至急敵を排除されたし。繰り返す	Enemy intrusion! Enemy intrusion! Combat Vectors, eliminate the enemy at once! I repeat...
-XA2/MEGA_T26.IXA	1	0.00	11.16	我を阻む者は、すべて消滅すべし。	All who stand in my way must perish.
-XA2/MEGA_T26.IXA	4	0.00	2.86	自爆システム作動カウントダウン	Self-destruct system activated. Beginning countdown.
-XA2/MEGA_T27.IXA	1	0.00	14.00	愚かな貴様たち、未来を捨てるのか。	You fools. Would you throw away the future?
-XA2/MEGA_T28.IXA	0	0.00	6.06	最近多発している連続殺人事件の現場付近で、我々スタッフが撮影した映像です。	Our crew shot this footage near the scene of one of the recent serial murders.
-XA2/MEGA_T28.IXA	0	6.76	13.80	画面に映っているものの正体は何者なのでしょうか。果たして事件との関連があるのでしょうか。	Who or what is the figure on the screen? And is it connected with the murders?
-XA2/MEGA_T28.IXA	0	14.60	19.06	警視庁ではこの問題については見解を発表していません	The Metropolitan Police have not commented on the matter.
-XA2/MEGA_T28.IXA	0	19.06	24.06	今後我々はこの謎の正体について調べていきたいと思います	We will continue to look into the truth behind this mystery.
-XA2/MEGA_T28.IXA	0	24.06	26.00	では次のニュースです	And now, in other news...
-XA2/MEGA_T25.IXA	17	0.00	10.24	リグナ様、今夜は月夜。ここは我々が。リグナ様はお引きを。	Ligna-sama, the moon is out tonight. Leave this to us, and withdraw.
-XA2/MEGA_T28.IXA	1	0.00	23.54	ば、ばかな。まあよい。ふん。見せてもらおう。お前たちが選択した未来をな。	I-Impossible... Very well. Hmph. Show me, then, the future you have chosen.
-XA2/MEGA_T28.IXA	3	0.00	17.00	なぜ、我は、地球の守護、お前たち人類より遥か昔に、	Why...? I am the guardian of the Earth, since long before you humans...
-XA2/MEGA_T28.IXA	3	17.00	32.32	貴様たちは自らの手で滅びの道を選択したのだ	With your own hands, you have chosen the path to ruin.
+id	file	channel	start	end	speaker	box	jp	en
+OPF:01	STR/OPF.STR	1	3.18	4.34	Narrator	subtitle	地球	Earth.
+OPF:02	STR/OPF.STR	1	5.40	9.60	Narrator	subtitle	それは暗黒の空間に浮かぶオアシス	An oasis afloat in the darkness of space.
+OPF:03	STR/OPF.STR	1	11.24	14.16	Narrator	subtitle	地上には生命が満ちあふれ、	Life filled its surface,
+OPF:04	STR/OPF.STR	1	14.16	20.72	Narrator	subtitle	21世紀を目前に控えた人類は平和な時を過ごしていた	and mankind, on the eve of the 21st century, was living in peace.
+OPF:05	STR/OPF.STR	1	22.74	26.18	Narrator	subtitle	だが、君たちは知っているだろうか	But do you know...
+OPF:06	STR/OPF.STR	1	26.46	30.52	Narrator	subtitle	この地球が一度死んでしまったことを	that this Earth has already died once?
+OPF:07	STR/OPF.STR	1	32.50	37.64	Narrator	subtitle	我々人類を含めた全生命体が仮初めの生き物であり	That all living things, we humans among them, are only fleeting creatures...
+OPF:08	STR/OPF.STR	1	37.76	42.48	Narrator	subtitle	造られし生命、偽りの命だということを	created life, false life?
+OPF:09	STR/OPF.STR	1	44.42	48.36	Narrator	subtitle	人類はまだこの真実を知らない	Mankind does not yet know this truth.
+OPF:10	STR/OPF.STR	1	49.30	54.86	Narrator	subtitle	そう、奴らが活動を開始するまでは	Not until they begin to move.
+OPF:11	STR/OPF.STR	1	56.68	62.08	Narrator	subtitle	人類の存亡をかけた戦いが今、始まる	The battle for mankind's survival begins now.
+Y0000:01	XA/MEGA_Y00.IXA	0	1.52	5.40	Narrator	subtitle	獣の顔をした化け物が現れたという情報を聞いたユウキは、	Yuki hears that a monster with the face of a beast has appeared
+Y0000:02	XA/MEGA_Y00.IXA	0	5.40	7.72	Narrator	subtitle	単身現場を訪れる。	and goes to the scene alone.
+Y0000:03	XA/MEGA_Y00.IXA	0	8.06	11.52	Narrator	subtitle	だが、あの謎のロボット、エディが再び現れ、	But Eddy, that mysterious robot, appears again,
+Y0000:04	XA/MEGA_Y00.IXA	0	11.52	14.24	Narrator	subtitle	ユウキは戦闘へと巻き込まれていく。	and Yuki is drawn into battle.
+Y0000:05	XA/MEGA_Y00.IXA	0	14.70	18.44	Narrator	subtitle	しかし、変身したユウキの攻撃は通用しない。	Even transformed, Yuki's attacks have no effect.
+Y0000:06	XA/MEGA_Y00.IXA	0	18.54	20.24	Narrator	subtitle	苦戦するユウキ。	Yuki is hard pressed.
+Y0000:07	XA/MEGA_Y00.IXA	0	20.52	24.82	Narrator	subtitle	絶体絶命のユウキの前に、もう一人のバイオファイターが現れる。	With all hope gone, another Biofighter appears before Yuki.
+Y0000:08	XA/MEGA_Y00.IXA	0	25.34	27.96	Narrator	subtitle	果たして敵か味方か。	Is he friend or foe?
+Y0000:09	XA/MEGA_Y00.IXA	0	28.14	30.28	Narrator	subtitle	そして、ユウキの運命は。	And what fate awaits Yuki?
+Y0000:10	XA/MEGA_Y00.IXA	0	30.88	33.32	Narrator	subtitle	次回、孤独な戦士。	Next episode: The Lone Warrior.
+Y0000:11	XA/MEGA_Y00.IXA	0	33.40	36.68	Narrator	subtitle	君はルマを取り戻すことができるか。	Can you get Ruma back?
+Y0001:01	XA/MEGA_Y00.IXA	1	1.40	7.36	Narrator	subtitle	戦闘で傷つき、意識を失ったユウキが運び込まれたのは、ジーン本部であった。	Wounded in battle and unconscious, Yuki has been carried to GENE Headquarters.
+Y0001:02	XA/MEGA_Y00.IXA	1	8.20	13.82	Narrator	subtitle	ジーンとは、バイドナーに対抗するため作られた超国家間組織。	GENE is a supranational organization founded to fight Bydonor.
+Y0001:03	XA/MEGA_Y00.IXA	1	13.96	19.32	Narrator	subtitle	そこには世界各国から様々な分野のエキスパートが集められていた。	Experts in every field have been gathered there from all over the world.
+Y0001:04	XA/MEGA_Y00.IXA	1	19.78	24.30	Narrator	subtitle	意識が回復したユウキは、ジーン女性司令官マリィから、	When Yuki wakes, GENE's female commander, Marie,
+Y0001:05	XA/MEGA_Y00.IXA	1	24.55	27.60	Narrator	subtitle	人類の敵、バイドナーの存在を知らされる。	tells him of Bydonor, the enemy of mankind.
+Y0001:06	XA/MEGA_Y00.IXA	1	27.86	30.74	Narrator	subtitle	一体、バイオファイターとは。	Just what is a Biofighter?
+Y0001:07	XA/MEGA_Y00.IXA	1	31.32	34.96	Narrator	subtitle	次々と明らかになる真実の前に、ユウキは。	As truth after truth comes to light, what will Yuki do?
+Y0001:08	XA/MEGA_Y00.IXA	1	35.80	38.48	Narrator	subtitle	次回、秘密組織ジーン。	Next episode: Secret Organization GENE.
+Y0001:09	XA/MEGA_Y00.IXA	1	38.84	42.24	Narrator	subtitle	君はルマを取り戻すことができるか。	Can you get Ruma back?
+Y0002:01	XA/MEGA_Y00.IXA	2	1.84	4.14	Narrator	subtitle	宇宙から謎の物体が飛来。	A mysterious object falls from space.
+Y0002:02	XA/MEGA_Y00.IXA	2	4.26	8.12	Narrator	subtitle	正体は、小型宇宙船のカプセルであった。	It is the capsule of a small spaceship.
+Y0002:03	XA/MEGA_Y00.IXA	2	8.70	11.32	Narrator	subtitle	カプセルからバイドナー反応が検出され、	A Bydonor reading is detected from the capsule,
+Y0002:04	XA/MEGA_Y00.IXA	2	11.32	13.78	Narrator	subtitle	破壊を試みるジーンメンバー。	and the GENE members try to destroy it.
+Y0002:05	XA/MEGA_Y00.IXA	2	14.16	17.06	Narrator	subtitle	その前に、またも立ちはだかるバイドナー。	Once again, Bydonor stands in their way.
+Y0002:06	XA/MEGA_Y00.IXA	2	17.76	21.10	Narrator	subtitle	メンバーの努力も虚しく、その扉が開く。	Despite all their efforts, its hatch opens.
+Y0002:07	XA/MEGA_Y00.IXA	2	21.64	25.18	Narrator	subtitle	カプセルの中から出現する謎の存在は。	What is the mysterious being that emerges from the capsule?
+Y0002:08	XA/MEGA_Y00.IXA	2	25.50	30.44	Narrator	subtitle	そして、バイドナーすら攻撃するこの者の正体とは。	And who or what is this being that attacks even Bydonor?
+Y0002:09	XA/MEGA_Y00.IXA	2	30.74	33.52	Narrator	subtitle	次回、魔神ブレスオー。	Next episode: Breth-O, the Machine God.
+Y0002:10	XA/MEGA_Y00.IXA	2	34.06	37.22	Narrator	subtitle	君は立ち向かうことができるか。	Can you stand against it?
+Y0003:01	XA/MEGA_Y00.IXA	3	1.48	5.28	Narrator	subtitle	ジーン第3支部ワトソンから緊急通信が入る。	An emergency call comes in from Watson, GENE's Branch 3.
+Y0003:02	XA/MEGA_Y00.IXA	3	5.42	10.00	Narrator	subtitle	だが、バイドナーからの攻撃で通信は途絶えてしまう。	But a Bydonor attack cuts the transmission off.
+Y0003:03	XA/MEGA_Y00.IXA	3	10.42	13.50	Narrator	subtitle	ルマの手がかりが一向につかめず焦るユウキは、	Without a single clue to Ruma, Yuki grows desperate
+Y0003:04	XA/MEGA_Y00.IXA	3	13.50	18.50	Narrator	subtitle	単独で行動を起こすが、それは次の惨劇を生んだ。	and acts on his own, bringing about the next tragedy.
+Y0003:05	XA/MEGA_Y00.IXA	3	19.10	22.94	Narrator	subtitle	現場に現れたミューソルジャーにユウキの攻撃は通用せず、	Yuki's attacks have no effect on the Mu-Soldier that appears there,
+Y0003:06	XA/MEGA_Y00.IXA	3	22.94	25.80	Narrator	subtitle	次々と破壊されていくジーン施設。	and GENE's facilities fall one by one.
+Y0003:07	XA/MEGA_Y00.IXA	3	26.30	29.02	Narrator	subtitle	果たして、打つ手はあるのか。	Is there anything he can do?
+Y0003:08	XA/MEGA_Y00.IXA	3	30.00	32.40	Narrator	subtitle	次回、第三支部崩壊。	Next episode: The Fall of Branch 3.
+Y0003:09	XA/MEGA_Y00.IXA	3	32.50	36.58	Narrator	subtitle	君は次の惨劇を止めることができるか。	Can you stop the next tragedy?
+Y0004:01	XA/MEGA_Y00.IXA	4	1.92	6.10	Narrator	subtitle	ジーン情報部によりバイドナー基地の情報がもたらされた。	GENE's intelligence division brings word of a Bydonor base.
+Y0004:02	XA/MEGA_Y00.IXA	4	6.42	10.14	Narrator	subtitle	その中に含まれるルマの手がかりに喜ぶユウキ。	Yuki is overjoyed: it includes a clue to Ruma.
+Y0004:03	XA/MEGA_Y00.IXA	4	10.62	16.34	Narrator	subtitle	しかし、前回の事件のこともあり、マリィはユウキに自重するように促す。	But after what happened last time, Marie urges Yuki to hold back.
+Y0004:04	XA/MEGA_Y00.IXA	4	16.60	20.24	Narrator	subtitle	ユウキは一人、バイドナー基地へと潜入する。	Yuki slips into the Bydonor base alone.
+Y0004:05	XA/MEGA_Y00.IXA	4	20.26	23.14	Narrator	subtitle	そこにはルマが監禁されていた。	Ruma is being held there.
+Y0004:06	XA/MEGA_Y00.IXA	4	23.82	27.66	Narrator	subtitle	だが、それは対バイオファイターの兵器を試すため、	But they want to test a weapon made to fight Biofighters:
+Y0004:07	XA/MEGA_Y00.IXA	4	28.18	30.30	Narrator	subtitle	ユウキをおびき出す罠であった。	it is a trap to lure Yuki out.
+Y0004:08	XA/MEGA_Y00.IXA	4	31.34	33.84	Narrator	subtitle	絶体絶命のユウキとルマ。	Yuki and Ruma have nowhere to run.
+Y0004:09	XA/MEGA_Y00.IXA	4	34.58	37.54	Narrator	subtitle	次回、再会と別れ。	Next episode: Reunion and Parting.
+Y0004:10	XA/MEGA_Y00.IXA	4	37.72	41.06	Narrator	subtitle	君はルマを助けることができるか。	Can you save Ruma?
+Y0005:01	XA/MEGA_Y00.IXA	5	1.16	4.64	Narrator	subtitle	パトロール中のセイとユイがバイドナーに遭遇。	On patrol, Sei and Yui run into Bydonor.
+Y0005:02	XA/MEGA_Y00.IXA	5	4.84	9.92	Narrator	subtitle	都市に供給する水源のダムに、バイドナーはある実験を行おうとしていた。	Bydonor is about to run an experiment at the dam that supplies the city's water.
+Y0005:03	XA/MEGA_Y00.IXA	5	10.06	12.52	Narrator	subtitle	全力で阻止を図るセイとユイ。	Sei and Yui do all they can to stop it.
+Y0005:04	XA/MEGA_Y00.IXA	5	12.88	15.00	Narrator	subtitle	ユウキ、ゼグも応援に駆けつけ、	Yuki and Zeg rush to help,
+Y0005:05	XA/MEGA_Y00.IXA	5	15.00	18.14	Narrator	subtitle	敵バイドナーの実験装置を排除していく。	and they clear away Bydonor's test devices.
+Y0005:06	XA/MEGA_Y00.IXA	5	18.60	23.52	Narrator	subtitle	だが、ユウキたちバイオファイターの前にブレスオーが立ちはだかった。	But then Breth-O stands before Yuki and his fellow Biofighter.
+Y0005:07	XA/MEGA_Y00.IXA	5	23.98	27.70	Narrator	subtitle	バイドナー、ブレスオー、そして実験装置。	Bydonor, Breth-O and the test devices:
+Y0005:08	XA/MEGA_Y00.IXA	5	27.76	29.64	Narrator	subtitle	次々と危機が迫る。	one danger follows another.
+Y0005:09	XA/MEGA_Y00.IXA	5	30.28	32.90	Narrator	subtitle	次回、運命の選択。	Next episode: The Fateful Choice.
+Y0005:10	XA/MEGA_Y00.IXA	5	33.00	36.66	Narrator	subtitle	君はこの危機を乗り越えることができるか。	Can you overcome this crisis?
+Y0006:01	XA/MEGA_Y00.IXA	6	1.86	4.64	Narrator	subtitle	街に連続殺人事件が多発。	A string of murders strikes the city.
+Y0006:02	XA/MEGA_Y00.IXA	6	4.84	7.04	Narrator	subtitle	バイドナーの仕業だと思われたが、	Bydonor is blamed at first,
+Y0006:03	XA/MEGA_Y00.IXA	6	7.10	10.04	Narrator	subtitle	なんとユウキが犯人として目撃された。	but shockingly, Yuki is spotted as the killer.
+Y0006:04	XA/MEGA_Y00.IXA	6	10.26	13.74	Narrator	subtitle	事実、ユウキは最近自室には戻っていない。	In fact, Yuki has not been back to his room lately.
+Y0006:05	XA/MEGA_Y00.IXA	6	14.00	18.88	Narrator	subtitle	彼もセイ同様、奴らに操られているのではと思案するメンバーたち。	The others wonder: is he controlled by them, as Sei was?
+Y0006:06	XA/MEGA_Y00.IXA	6	19.06	24.04	Narrator	subtitle	そんな彼らの前にバイオファイターのユウキが現れ、攻撃を仕掛けてきた。	Then Yuki appears before them as a Biofighter, and attacks.
+Y0006:07	XA/MEGA_Y00.IXA	6	24.56	28.08	Narrator	subtitle	次回、覚醒、究極形態。	Next episode: Awakening: The Ultimate Form.
+Y0006:08	XA/MEGA_Y00.IXA	6	28.26	31.98	Narrator	subtitle	君は君自身を超えることができるか。	Can you surpass yourself?
+Y0007:01	XA/MEGA_Y00.IXA	7	1.06	4.78	Narrator	subtitle	バイドナーに囚われていた研究員を保護したジーンメンバーたちは、	The GENE members rescue a researcher held by Bydonor.
+Y0007:02	XA/MEGA_Y00.IXA	7	4.78	9.86	Narrator	subtitle	その男の語る全人類に関する驚愕の事実に戸惑う。	The shocking truth he tells about all mankind leaves them at a loss.
+Y0007:03	XA/MEGA_Y00.IXA	7	10.46	12.70	Narrator	subtitle	そんなユウキたちを追い詰めるかのように、	As if to corner Yuki and the others,
+Y0007:04	XA/MEGA_Y00.IXA	7	12.70	16.98	Narrator	subtitle	バイドナーはついにジーン本部へと攻撃を開始した。	Bydonor at last launches its attack on GENE Headquarters.
+Y0007:05	XA/MEGA_Y00.IXA	7	18.16	21.02	Narrator	subtitle	炎に包まれ崩れゆく本部の中、	In the burning, crumbling headquarters,
+Y0007:06	XA/MEGA_Y00.IXA	7	21.04	24.36	Narrator	subtitle	三軍将の一人、キカンとの対決が始まる。	the showdown with Kikan, one of the Three Generals, begins.
+Y0007:07	XA/MEGA_Y00.IXA	7	25.16	27.90	Narrator	subtitle	次回、明かされた真実。	Next episode: The Truth Revealed.
+Y0007:08	XA/MEGA_Y00.IXA	7	28.20	31.86	Narrator	subtitle	君は真実を受け止めることができるか。	Can you accept the truth?
+Y0008:01	XA/MEGA_Y00.IXA	8	1.82	6.70	Narrator	subtitle	ユウキたちメンバーの努力も虚しく、ジーン本部は崩壊してしまった。	Despite all that Yuki and the others did, GENE Headquarters has fallen.
+Y0008:02	XA/MEGA_Y00.IXA	8	7.20	11.60	Narrator	subtitle	必死の捜索も虚しく、マリィ、そしてミユは見つからない。	They search desperately, but Marie and Miyu are nowhere to be found.
+Y0008:03	XA/MEGA_Y00.IXA	8	12.38	14.46	Narrator	subtitle	体勢を立て直す暇もなく、	With no time to regroup,
+Y0008:04	XA/MEGA_Y00.IXA	8	14.46	17.84	Narrator	subtitle	三軍将の一人、ミンが攻撃を仕掛けてきた。	they are attacked by Min, one of the Three Generals.
+Y0008:05	XA/MEGA_Y00.IXA	8	18.14	22.52	Narrator	subtitle	再び戦闘に入るユウキたちに、リグナはセイを狂わせる。	As Yuki and the others go into battle again, Ligna drives Sei mad.
+Y0008:06	XA/MEGA_Y00.IXA	8	23.14	26.14	Narrator	subtitle	なぜ、同じバイオファイターのユウキではなく、	Why not Yuki, who is a Biofighter too?
+Y0008:07	XA/MEGA_Y00.IXA	8	26.14	29.12	Narrator	subtitle	セイのみバイドナーに操られるのか。	Why does Bydonor control only Sei?
+Y0008:08	XA/MEGA_Y00.IXA	8	30.12	33.84	Narrator	subtitle	ユウキたちジーンメンバーはセイを倒さなくてはならないのか。	Must Yuki and the GENE members defeat Sei?
+Y0008:09	XA/MEGA_Y00.IXA	8	34.46	36.60	Narrator	subtitle	次回、造られしモノ。	Next episode: The Created Ones.
+Y0008:10	XA/MEGA_Y00.IXA	8	37.16	40.78	Narrator	subtitle	君は運命を超えることができるか。	Can you rise above fate?
+Y0009:01	XA/MEGA_Y00.IXA	9	1.18	5.58	Narrator	subtitle	ついに、三軍将最後の一人、リグナが動き出した。	At last Ligna, the last of the Three Generals, makes her move.
+Y0009:02	XA/MEGA_Y00.IXA	9	5.80	10.66	Narrator	subtitle	強大な力を解放し、かつて倒したミューソルジャーを蘇らせたリグナは、	Ligna unleashes her great power, revives once-defeated Mu-Soldiers,
+Y0009:03	XA/MEGA_Y00.IXA	9	10.66	13.74	Narrator	subtitle	メガシード抹殺を実行に移す。	and sets out to destroy the Megaseed.
+Y0009:04	XA/MEGA_Y00.IXA	9	14.10	18.92	Narrator	subtitle	傷つき、倒れるユウキを助け、自らを犠牲にするセイ。	Yuki falls, wounded, and Sei sacrifices himself to save him.
+Y0009:05	XA/MEGA_Y00.IXA	9	19.30	24.44	Narrator	subtitle	悲しみと絶望の中、ユウキはリグナに戦いを挑む。	In grief and despair, Yuki challenges Ligna.
+Y0009:06	XA/MEGA_Y00.IXA	9	24.94	27.48	Narrator	subtitle	次回、月の守護者。	Next episode: Guardian of the Moon.
+Y0009:07	XA/MEGA_Y00.IXA	9	27.78	31.58	Narrator	subtitle	君は悲しみを乗り越えることができるか。	Can you overcome your grief?
+Y0010:01	XA/MEGA_Y00.IXA	10	1.82	3.92	Narrator	subtitle	三軍将はすべて倒れた。	The Three Generals have all fallen.
+Y0010:02	XA/MEGA_Y00.IXA	10	4.10	7.70	Narrator	subtitle	だが、再びジーン本部は攻撃を受ける。	But GENE Headquarters comes under attack again.
+Y0010:03	XA/MEGA_Y00.IXA	10	8.44	11.40	Narrator	subtitle	ブレスオーは本部のメインコンピュータを乗っ取ると、	Breth-O takes over Headquarters' main computer,
+Y0010:04	XA/MEGA_Y00.IXA	10	11.40	13.50	Narrator	subtitle	ユウキたちバイオファイターを閉じ込め、	locks in Yuki and his fellow Biofighter,
+Y0010:05	XA/MEGA_Y00.IXA	10	13.50	16.52	Narrator	subtitle	メガシード抹殺のプログラムを開始した。	and starts a program to destroy the Megaseed.
+Y0010:06	XA/MEGA_Y00.IXA	10	17.30	21.34	Narrator	subtitle	ユウキたちジーンメンバーに爆破のカウントダウンが始まる。	For Yuki and the GENE members, the countdown to the explosion begins.
+Y0010:07	XA/MEGA_Y00.IXA	10	23.08	25.22	Narrator	subtitle	次回、限界時間。	Next episode: Time Limit.
+Y0010:08	XA/MEGA_Y00.IXA	10	25.98	29.74	Narrator	subtitle	君は本部破壊を止めることができるか。	Can you stop the destruction of Headquarters?
+Y0011:01	XA/MEGA_Y00.IXA	11	2.30	4.48	Narrator	subtitle	最後の決戦の時が来た。	The time of the final battle has come.
+Y0011:02	XA/MEGA_Y00.IXA	11	4.74	6.92	Narrator	subtitle	全ての謎と真実を求め、	Seeking the truth behind every mystery,
+Y0011:03	XA/MEGA_Y00.IXA	11	6.92	10.62	Narrator	subtitle	バイドナー本部へと乗り込むユウキたちジーンメンバー。	Yuki and the GENE members storm Bydonor's headquarters.
+Y0011:04	XA/MEGA_Y00.IXA	11	11.34	14.52	Narrator	subtitle	ついにルマとの再会を果たすユウキ。	At last, Yuki is reunited with Ruma.
+Y0011:05	XA/MEGA_Y00.IXA	11	15.02	20.02	Narrator	subtitle	だが、そこに待ち受けていたのは残酷な現実であった。	But what awaits him there is cruel reality.
+Y0011:06	XA/MEGA_Y00.IXA	11	21.72	24.52	Narrator	subtitle	次回、運命の四行詩。	Next episode: The Quatrain of Fate.
+Y0011:07	XA/MEGA_Y00.IXA	11	25.00	28.36	Narrator	subtitle	君はルマを取り戻すことができるか。	Can you get Ruma back?
+Y0012:01	XA/MEGA_Y00.IXA	12	1.62	5.24	Narrator	subtitle	長きにわたる戦いに終止符が打たれる。	The long battle comes to its end.
+Y0012:02	XA/MEGA_Y00.IXA	12	5.74	7.40	Narrator	subtitle	メイザースと人類、	Meysarth against mankind...
+Y0012:03	XA/MEGA_Y00.IXA	12	7.40	12.78	Narrator	subtitle	いや、全生命の運命を賭けた戦いが今始まる。	no, the battle for the fate of all life begins now.
+Y0012:04	XA/MEGA_Y00.IXA	12	13.74	16.66	Narrator	subtitle	次回、星が堕ちる時。	Next episode: When a Star Falls.
+Y0012:05	XA/MEGA_Y00.IXA	12	17.36	20.50	Narrator	subtitle	君は星に明日を見る。	In the stars, you will see tomorrow.
+Y0100:01	XA/MEGA_Y01.IXA	0	1.24	4.14	Narrator	subtitle	街に連続殺人事件が多発。	A string of murders strikes the city.
+Y0100:02	XA/MEGA_Y01.IXA	0	4.52	8.50	Narrator	subtitle	バイドナーの仕業だと思われたが、犯人はセイであった。	Bydonor is thought to be behind it, but the killer is Sei.
+Y0100:03	XA/MEGA_Y01.IXA	0	9.06	12.92	Narrator	subtitle	そう、彼はバイドナーに操られていたのだ。	Yes: Bydonor has been controlling him.
+Y0100:04	XA/MEGA_Y01.IXA	0	13.50	16.40	Narrator	subtitle	魔神の刻印に操られし者は、	"Any who are controlled by the Mark of the Machine God
+Y0100:05	XA/MEGA_Y01.IXA	0	16.40	19.10	Narrator	subtitle	何人であっても抹殺すべし。	must be destroyed, whoever they may be."
+Y0100:06	XA/MEGA_Y01.IXA	0	19.74	23.90	Narrator	subtitle	事態を重く見たジーン本部は、セイの抹殺を決定する。	Taking a grave view, GENE Headquarters decides that Sei must be destroyed.
+Y0100:07	XA/MEGA_Y01.IXA	0	24.36	28.54	Narrator	subtitle	ユウキたちジーンメンバーは、セイを倒さなければならないのか。	Must Yuki and the GENE members defeat Sei?
+Y0100:08	XA/MEGA_Y01.IXA	0	29.16	32.96	Narrator	subtitle	次回、覚醒、究極形態。	Next episode: Awakening: The Ultimate Form.
+Y0100:09	XA/MEGA_Y01.IXA	0	33.30	36.78	Narrator	subtitle	君はセイを倒すことができるか。	Can you defeat Sei?
+Y0101:01	XA/MEGA_Y01.IXA	1	1.70	5.54	Narrator	subtitle	バイドナーに操られていたセイを取り戻すジーンメンバー。	The GENE members win back Sei, whom Bydonor had been controlling.
+Y0101:02	XA/MEGA_Y01.IXA	1	5.98	9.08	Narrator	subtitle	彼からバイドナー基地の場所を聞き出したユウキは、	Yuki learns from Sei where the Bydonor base is
+Y0101:03	XA/MEGA_Y01.IXA	1	9.08	11.20	Narrator	subtitle	ルマ救出に向かう。	and sets out to rescue Ruma.
+Y0101:04	XA/MEGA_Y01.IXA	1	11.64	16.36	Narrator	subtitle	だがそこに、本部が攻撃されているとの緊急連絡が入った。	But then an emergency call comes in: Headquarters is under attack.
+Y0101:05	XA/MEGA_Y01.IXA	1	16.74	21.84	Narrator	subtitle	すべてはユウキたちメンバーをおびき出すバイドナーの罠だったのだ。	It was all a Bydonor trap to lure Yuki and the others away.
+Y0101:06	XA/MEGA_Y01.IXA	1	22.94	25.66	Narrator	subtitle	次回、失われた絆。	Next episode: Lost Bonds.
+Y0101:07	XA/MEGA_Y01.IXA	1	26.38	30.22	Narrator	subtitle	君は信じる心を取り戻すことができるか。	Can you learn to trust again?
+Y0102:01	XA/MEGA_Y01.IXA	2	1.48	6.40	Narrator	subtitle	ユウキたちメンバーの努力も虚しく、ジーン本部は崩壊してしまった。	Despite all that Yuki and the others did, GENE Headquarters has fallen.
+Y0102:02	XA/MEGA_Y01.IXA	2	6.74	11.34	Narrator	subtitle	必死の捜索も虚しく、行方知れずとなるマリィとミユ。	They search desperately, but Marie and Miyu are missing.
+Y0102:03	XA/MEGA_Y01.IXA	2	11.86	13.96	Narrator	subtitle	体勢を立て直す暇もなく、	With no time to regroup,
+Y0102:04	XA/MEGA_Y01.IXA	2	13.96	17.68	Narrator	subtitle	三軍将の一人、キカンが攻撃を仕掛けてきた。	they are attacked by Kikan, one of the Three Generals.
+Y0102:05	XA/MEGA_Y01.IXA	2	17.82	21.36	Narrator	subtitle	再び戦闘に入るユウキたちに襲いかかるセイ。	As Yuki and the others go into battle again, Sei attacks them.
+Y0102:06	XA/MEGA_Y01.IXA	2	21.80	25.54	Narrator	subtitle	なぜ彼のみがバイドナーに操られるのか。	Why does Bydonor control him alone?
+Y0102:07	XA/MEGA_Y01.IXA	2	25.88	29.92	Narrator	subtitle	ユウキたちジーンメンバーはセイを倒さなくてはならないのか。	Must Yuki and the GENE members defeat Sei?
+Y0102:08	XA/MEGA_Y01.IXA	2	30.54	33.24	Narrator	subtitle	次回、生命の価値。	Next episode: The Value of Life.
+Y0102:09	XA/MEGA_Y01.IXA	2	33.34	36.94	Narrator	subtitle	君は運命を超えることができるか。	Can you rise above fate?
+Y0103:01	XA/MEGA_Y01.IXA	3	1.48	4.50	Narrator	subtitle	再び敵の攻撃を受けるジーン本部。	GENE Headquarters comes under enemy attack again.
+Y0103:02	XA/MEGA_Y01.IXA	3	4.84	8.16	Narrator	subtitle	ブレスオーは本部のメインコンピューターを乗っ取ると、	Breth-O takes over Headquarters' main computer,
+Y0103:03	XA/MEGA_Y01.IXA	3	8.16	10.20	Narrator	subtitle	ユウキたちバイオファイターを閉じ込め、	locks in Biofighter Yuki and the others,
+Y0103:04	XA/MEGA_Y01.IXA	3	10.20	13.22	Narrator	subtitle	メガシード抹殺のプログラムを開始する。	and starts a program to destroy the Megaseed.
+Y0103:05	XA/MEGA_Y01.IXA	3	13.66	15.86	Narrator	subtitle	本部爆破まで約2時間。	About two hours until Headquarters explodes.
+Y0103:06	XA/MEGA_Y01.IXA	3	17.10	19.90	Narrator	subtitle	次回、破壊プログラム起動。	Next episode: Destruction Program Activated.
+Y0103:07	XA/MEGA_Y01.IXA	3	20.24	23.84	Narrator	subtitle	君は本部破壊を止めることができるか。	Can you stop the destruction of Headquarters?
+Y0104:01	XA/MEGA_Y01.IXA	4	2.00	5.58	Narrator	subtitle	メインコンピュータに残されたブレスオーのデータを解析し、	Analysis of the data Breth-O left in the main computer
+Y0104:02	XA/MEGA_Y01.IXA	4	5.58	8.48	Narrator	subtitle	結果判明する敵基地の所在。	reveals where the enemy base is.
+Y0104:03	XA/MEGA_Y01.IXA	4	8.98	12.32	Narrator	subtitle	ついに妹ルマとの再会を果たすユウキに、	At last, Yuki is reunited with his sister Ruma,
+Y0104:04	XA/MEGA_Y01.IXA	4	12.32	16.06	Narrator	subtitle	三軍将最後の一人、リグナが襲いかかる。	only for Ligna, the last of the Three Generals, to attack.
+Y0104:05	XA/MEGA_Y01.IXA	4	17.52	20.16	Narrator	subtitle	次回、敵基地、強襲。	Next episode: Assault on the Enemy Base.
+Y0104:06	XA/MEGA_Y01.IXA	4	20.94	24.26	Narrator	subtitle	君はルマを取り戻すことができるか。	Can you get Ruma back?
+Y0105:01	XA/MEGA_Y01.IXA	5	1.58	6.72	Narrator	subtitle	ルマを救出し喜ぶユウキたちの前に、新たな敵が出現する。	Yuki and the others rejoice at Ruma's rescue, but a new enemy appears.
+Y0105:02	XA/MEGA_Y01.IXA	5	7.08	11.76	Narrator	subtitle	世界の守護者を名乗り、その圧倒的力で襲い来るアルマ。	Calling herself the guardian of the world, Alma attacks with overwhelming power.
+Y0105:03	XA/MEGA_Y01.IXA	5	12.56	15.38	Narrator	subtitle	次回、メイザースの脅威。	Next episode: The Threat of Meysarth.
+Y0105:04	XA/MEGA_Y01.IXA	5	15.54	18.94	Narrator	subtitle	君は魔神を倒すことができるか。	Can you defeat the Machine God?
+Y0106:01	XA/MEGA_Y01.IXA	6	1.62	5.24	Narrator	subtitle	長きにわたる戦いに終止符が打たれる。	The long battle comes to its end.
+Y0106:02	XA/MEGA_Y01.IXA	6	5.74	7.40	Narrator	subtitle	メイザースと人類、	Meysarth against mankind...
+Y0106:03	XA/MEGA_Y01.IXA	6	7.40	12.78	Narrator	subtitle	いや、全生命の運命を賭けた戦いが今始まる。	no, the battle for the fate of all life begins now.
+Y0106:04	XA/MEGA_Y01.IXA	6	13.74	16.66	Narrator	subtitle	次回、星が堕ちる時。	Next episode: When a Star Falls.
+Y0106:05	XA/MEGA_Y01.IXA	6	17.36	20.50	Narrator	subtitle	君は星に明日を見る。	In the stars, you will see tomorrow.
+T2406:01	XA2/MEGA_T24.IXA	6	0.00	2.50	Dr. Min	subtitle	もっと強くおなりなさい。	Grow stronger, darling.
+T2406:02	XA2/MEGA_T24.IXA	6	3.10	6.10	Dr. Min	subtitle	そうすれば、また会えるわ。	Then we shall meet again.
+T2503:01	XA2/MEGA_T25.IXA	3	1.05	4.40	Casanule	subtitle	本物に負けるだと？	Beaten by the real one!?
+T2503:02	XA2/MEGA_T25.IXA	3	5.05	9.00	Casanule	subtitle	何が違うというのだ！	What is so different about him!?
+T2506:01	XA2/MEGA_T25.IXA	6	0.00	1.86	Announcement	subtitle	自爆スイッチが入りました。	The self-destruct has been activated.
+T2506:02	XA2/MEGA_T25.IXA	6	2.20	7.66	Announcement	subtitle	作業員並びに関係者は、直ちに2分以内に脱出してください。	All workers and personnel must evacuate within two minutes.
+T2507:01	XA2/MEGA_T25.IXA	7	0.00	1.86	Announcement	subtitle	自爆スイッチが入りました。	The self-destruct has been activated.
+T2507:02	XA2/MEGA_T25.IXA	7	2.26	7.66	Announcement	subtitle	作業員並びに関係者は、直ちに1分以内に脱出してください。	All workers and personnel must evacuate within one minute.
+T2508:01	XA2/MEGA_T25.IXA	8	0.00	1.96	Announcement	subtitle	自爆スイッチが入りました。	The self-destruct has been activated.
+T2508:02	XA2/MEGA_T25.IXA	8	2.52	8.06	Announcement	subtitle	作業員並びに関係者は、直ちに3分以内に脱出してください。	All workers and personnel must evacuate within three minutes.
+T2517:01	XA2/MEGA_T25.IXA	17	0.00	1.70	Hantern	subtitle	リグナ様、	Ligna-sama,
+T2517:02	XA2/MEGA_T25.IXA	17	2.15	4.30	Hantern	subtitle	今夜は月夜。	the moon is out tonight.
+T2517:03	XA2/MEGA_T25.IXA	17	5.10	7.30	Hantern	subtitle	ここは我々が。	Leave this place to us.
+T2517:04	XA2/MEGA_T25.IXA	17	8.40	10.90	Hantern	subtitle	リグナ様はお引きを。	Please withdraw, Ligna-sama.
+T2518:01	XA2/MEGA_T25.IXA	18	0.00	2.20	Ligna	subtitle	私の故郷、	In my home...
+T2518:02	XA2/MEGA_T25.IXA	18	3.75	5.90	Ligna	subtitle	地獄で	in hell...
+T2518:03	XA2/MEGA_T25.IXA	18	5.95	10.60	Ligna	subtitle	待っていてあげる。	I shall be waiting for you.
+T2522:01	XA2/MEGA_T25.IXA	22	0.00	2.05	Announcement	subtitle	敵侵入、敵侵入、	Intruder alert! Intruder alert!
+T2522:02	XA2/MEGA_T25.IXA	22	2.05	4.95	Announcement	subtitle	戦闘ベクターは至急敵を排除されたし。	Combat Vectors, eliminate the enemy at once!
+T2522:03	XA2/MEGA_T25.IXA	22	4.95	5.95	Announcement	subtitle	繰り返す。	I repeat!
+T2522:04	XA2/MEGA_T25.IXA	22	5.95	7.80	Announcement	subtitle	敵侵入、敵侵入、	Intruder alert! Intruder alert!
+T2522:05	XA2/MEGA_T25.IXA	22	7.80	11.20	Announcement	subtitle	戦闘ベクターは至急敵を排除されたし。	Combat Vectors, eliminate the enemy at once!
+T2604:01	XA2/MEGA_T26.IXA	4	0.00	3.35	Announcement	subtitle	自爆システム作動。カウントダウン。	Self-destruct system activated. Beginning countdown.
+T2604:02	XA2/MEGA_T26.IXA	4	3.35	4.35	Announcement	subtitle	10	10...
+T2604:03	XA2/MEGA_T26.IXA	4	4.35	5.40	Announcement	subtitle	9	9...
+T2604:04	XA2/MEGA_T26.IXA	4	5.40	6.45	Announcement	subtitle	8	8...
+T2604:05	XA2/MEGA_T26.IXA	4	6.45	7.50	Announcement	subtitle	7	7...
+T2604:06	XA2/MEGA_T26.IXA	4	7.50	8.55	Announcement	subtitle	6	6...
+T2604:07	XA2/MEGA_T26.IXA	4	8.55	9.60	Announcement	subtitle	5	5...
+T2604:08	XA2/MEGA_T26.IXA	4	9.60	10.70	Announcement	subtitle	4	4...
+T2604:09	XA2/MEGA_T26.IXA	4	10.70	11.80	Announcement	subtitle	3	3...
+T2604:10	XA2/MEGA_T26.IXA	4	11.80	12.90	Announcement	subtitle	2	2...
+T2604:11	XA2/MEGA_T26.IXA	4	12.90	14.45	Announcement	subtitle	1	1...
+T2701:01	XA2/MEGA_T27.IXA	1	0.00	5.60	Meysarth	subtitle	愚かな貴様たち、	You fools.
+T2701:02	XA2/MEGA_T27.IXA	1	7.45	10.50	Meysarth	subtitle	未来を	The future...
+T2701:03	XA2/MEGA_T27.IXA	1	10.70	15.30	Meysarth	subtitle	捨てるのか。	Would you throw it away?
+T2800:01	XA2/MEGA_T28.IXA	0	0.00	3.36	News anchor	subtitle	最近多発している連続殺人事件の現場付近で、	Near the scene of one of the recent serial murders,
+T2800:02	XA2/MEGA_T28.IXA	0	3.36	6.32	News anchor	subtitle	我々スタッフが撮影した映像です。	our crew shot this footage.
+T2800:03	XA2/MEGA_T28.IXA	0	6.40	10.58	News anchor	subtitle	画面に映っているものの正体は何者なのでしょうか。	Who or what is the figure on the screen?
+T2800:04	XA2/MEGA_T28.IXA	0	10.80	14.04	News anchor	subtitle	果たして事件との関連があるのでしょうか。	And is it connected with the murders?
+T2800:05	XA2/MEGA_T28.IXA	0	14.26	18.28	News anchor	subtitle	警視庁ではこの問題については見解を発表していません。	The Metropolitan Police have not commented on the matter.
+T2800:06	XA2/MEGA_T28.IXA	0	18.70	23.32	News anchor	subtitle	今後我々はこの謎の正体について調べていきたいと思います。	We will continue to look into the truth behind this mystery.
+T2800:07	XA2/MEGA_T28.IXA	0	23.76	25.42	News anchor	subtitle	では次のニュースです。	And now, in other news...
+T2801:01	XA2/MEGA_T28.IXA	1	0.00	4.30	Meysarth	subtitle	ば、ばかな。	I-Impossible...
+T2801:02	XA2/MEGA_T28.IXA	1	4.90	8.00	Meysarth	subtitle	まあよい。	Very well.
+T2801:03	XA2/MEGA_T28.IXA	1	8.10	9.90	Meysarth	subtitle	ふん。	Hmph.
+T2801:04	XA2/MEGA_T28.IXA	1	10.60	13.80	Meysarth	subtitle	見せてもらおう。	Show me, then,
+T2801:05	XA2/MEGA_T28.IXA	1	14.40	21.00	Meysarth	subtitle	お前たちが選択した	what you have chosen
+T2801:06	XA2/MEGA_T28.IXA	1	21.90	25.00	Meysarth	subtitle	未来をな。	for your future.
+T2803:01	XA2/MEGA_T28.IXA	3	0.00	2.50	Meysarth	subtitle	なぜ、	Why...?
+T2803:02	XA2/MEGA_T28.IXA	3	2.85	5.40	Meysarth	subtitle	我は、	I am...
+T2803:03	XA2/MEGA_T28.IXA	3	5.85	9.80	Meysarth	subtitle	地球の守護、	the guardian of the Earth...
+T2803:04	XA2/MEGA_T28.IXA	3	10.40	17.70	Meysarth	subtitle	お前たち人類より遥か昔に、	from an age long before you humans...
+T2803:05	XA2/MEGA_T28.IXA	3	18.30	25.40	Meysarth	subtitle	貴様たちは自らの手で	With your own hands,
+T2803:06	XA2/MEGA_T28.IXA	3	26.00	33.50	Meysarth	subtitle	滅びの道を選択したのだ。	you have chosen the path to ruin.

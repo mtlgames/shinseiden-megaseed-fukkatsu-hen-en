@@ -28,7 +28,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}とぼけないで{pause}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}Don't play dumb.{pause}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Don't play dumb. {pause}{end}",
    "status": "done"
   },
   {

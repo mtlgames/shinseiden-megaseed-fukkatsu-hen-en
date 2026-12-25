@@ -198,7 +198,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お・・・思うなよ・・・・{page}{end}",
-   "en": "th-this is the end...{page}{end}",
+   "en": "t-this is the end...{page}{end}",
    "status": "done"
   },
   {

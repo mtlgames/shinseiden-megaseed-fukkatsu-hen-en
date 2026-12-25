@@ -31,8 +31,8 @@ EXE_PATH = "SLPS_009.25"
 BASE = 0x8000F800           # RAM address of file offset 0
 EXT_START = 0x800CD950      # end of the program's memory: the heap began here
 POOL_START = 0x800CE000     # engine code before, moved strings after
-SUB_START = 0x800D0C50      # the strings end here: subtitle code and its picture (asm/subs.asm)
-EXT_END = 0x800D1950        # the heap begins here now
+SUB_START = 0x800D1050      # the strings end here: subtitle code and its picture (asm/subs.asm)
+EXT_END = 0x800D1D50        # the heap begins here now
 ARMIPS = ROOT / "tools/armips/armips.exe"
 # Strings the code copies word by word instead of pointing at: (offset, bytes it copies, the 00 included)
 INLINE = {0x08CC4: 13, 0x90410: 7, 0x90418: 7}

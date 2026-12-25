@@ -58,7 +58,7 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}くっ、さすがはメガシード{br}{end}",
-   "en": "{color:0E}Alma{color:0F}{nl} {indent}Ngh, as expected of Megaseed.{br}{end}",
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Ngh... So this is the power of the Megaseed.{br}{end}",
    "status": "done"
   },
   {
@@ -148,7 +148,7 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}この体はバイオファイターと同じ{br}{end}",
-   "en": "{color:0E}Alma{color:0F}{nl} {indent}This body shares with Biofighters{br}{end}",
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}This body has the same DNA as a Biofighter.{br}{end}",
    "status": "done"
   },
   {
@@ -158,7 +158,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ＤＮＡを持つ、ならばわたしと融合可能だ{page}{end}",
-   "en": "the same DNA. Therefore, it can fuse with me.{page}{end}",
+   "en": "Therefore, it can fuse with me.{page}{end}",
    "status": "done"
   },
   {

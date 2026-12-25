@@ -52,7 +52,7 @@ a cold boot: a card, "Next Episode", the title, the staff roll. Not yet: the pre
 | `ANIME/Y/YOKOKU02-14, 18-23.ANI` (19) | 次回予告 and the chapter title | the rest of the preview is English already |
 | `SYS/LUPPART.CHR` | ユウキ セイ ゼグ ユイ | level-up name tags |
 | `PICTURE/2/END.CHR` | 終 | |
-| `SYS/ROLL.DAT` | staff roll, about 185 pictures | cast and staff names; offset table first |
+| `SYS/ROLL.DAT` | staff roll, 175 offsets (120 text lines) | cast and staff names; offset table first |
 | `STR/OPF.STR`, `MOPA.STR` or `MOPB.STR` | 神聖伝メガシード 復活編 logo | inside the video, seen in both the attract movie and New Game's opening; which file holds which is not checked |
 
 Already English: `OVER.TIM`, `CONT.CHR`, BPMARK, SYSPART1/2, WIN_*.CHR.

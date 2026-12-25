@@ -8,6 +8,11 @@ judging what a review line by line can't see. Read-only: no edits, no git, no su
   line `## END - N entries`. Codes in braces are the game's. A box is split into up to 4 strings that the build joins, so
   a sentence may run through them. Battles (ids `BTL...`) end with one defeat quote per character, out of context. Two
   versions of a scene can stand one after the other (the synopsis says where): don't read them as one sequence.
+  "Spoken lines" is no chapter but the subtitles of the recorded speech, clip by clip: the opening movie (`OPF`), the
+  preview of each chapter (`Y00..`, `Y01..`) and single voiced lines (`T..`). There each string is one subtitle, at most 80
+  letters, shown while its Japanese is spoken: a sentence may run on into the next, and a replacement has to keep to its
+  own part of it. Check accuracy there too, and that each line fits its speaker.
+- A tool checks the spaces where two strings meet on one line, the codes and the widths: don't report those.
 - The synopsis, the voice table (style reference) and the glossary.
 
 ## Judge, across the whole chapter

@@ -88,7 +88,7 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}マリィ、マシンナリー・マークと{br}{end}",
-   "en": "{color:0E}Sei{color:0F}{nl} {indent}Marie, that story about the Machinery Mark{br}{end}",
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Marie, what you said about the Machinery Mark{br}{end}",
    "status": "done"
   },
   {
@@ -268,7 +268,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "確か・・・{pause}{end}",
-   "en": "Your name was...{pause}{end}",
+   "en": "Your name was... {pause}{end}",
    "status": "done"
   },
   {

@@ -9,6 +9,10 @@ spellings: judge translation quality. Your final message is the report; the cont
   Codes in braces are the game's: `{color:0E}Name{color:0F}` is the speaker's label, `{pause}` waits for a button,
   `{page}` ends a box. A box is often split into 2-4 strings, and one sentence may run through them: judge the box as a
   whole, never a string for being a fragment. The build joins the strings and breaks the lines.
+- Lines of `voice.tsv` are subtitles of recorded speech: the opening movie (`OPF`), the preview of each chapter (`Y00..`,
+  `Y01..`) and single voiced lines (`T..`). Each string is one subtitle, two rows and at most 80 letters, shown while its
+  Japanese is spoken (15 letters a second is comfortable). A sentence may run on into the next one; a replacement has to
+  keep to its own part of it.
 - The glossary, the voice table (style reference) and the synopsis.
 
 ## Judge

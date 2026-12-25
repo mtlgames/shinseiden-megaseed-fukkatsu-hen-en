@@ -388,7 +388,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} エディ・・・お前、一体{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Eddy... What the hell are you?{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} Eddy... just what are you...?{page}{end}",
    "status": "done"
   },
   {
@@ -398,7 +398,7 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}私ハ メガシード ヲ 保存スル イレモノ{end}",
-   "en": "{color:0E}Eddy{color:0F}{nl} {indent}TO KEEP THE MEGASEED SAFE, I WAS BUILT{end}",
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}I AM A ROBOT. I WAS BUILT TO KEEP THE MEGASEED{end}",
    "status": "done"
   },
   {
@@ -408,7 +408,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "トシテ 造ラレタ　ロボット・・・・{page}{end}",
-   "en": " AS ITS CONTAINER. I AM A ROBOT...{page}{end}",
+   "en": " SAFE, AS ITS CONTAINER...{page}{end}",
    "status": "done"
   },
   {

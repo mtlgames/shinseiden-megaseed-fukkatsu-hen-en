@@ -378,7 +378,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}どうした！{pause}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}What is it!?{pause}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}What is it!? {pause}{end}",
    "status": "done"
   },
   {

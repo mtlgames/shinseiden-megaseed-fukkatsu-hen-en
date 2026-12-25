@@ -1,6 +1,8 @@
 """The redrawn pictures: every surveyed one is drawn, nothing outside its text changes, the files still unpack."""
 import struct
+import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -8,9 +10,11 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
+import gfx
 import gfx_en
 import insert
 import lzss
+from skill import SCRIPTS
 
 pytestmark = pytest.mark.skipif(not (insert.TREE / "DATA").is_dir(), reason="needs the unpacked disc")
 
@@ -54,6 +58,40 @@ def test_only_the_text_changes(made):
         assert changed[y0:y1, x0:x1].any(), f"{path}: nothing drawn"
         changed[y0:y1, x0:x1] = False
         assert not changed.any(), f"{path}: a pixel outside the text changed"
+
+
+def images(path, part, style, data):
+    if style in gfx_en.CREDIT:
+        return gfx.tim(data)
+    if part[0] == "#":
+        raw = list(lzss.blocks(data))[int(part[1:])][1]
+        data = raw[raw.find(b"CHAR"):]
+    return gfx_en.Char(data).image()
+
+
+def test_the_cleared_boxes_hold_all_the_japanese(made, tmp_path):
+    """The skill's rectcover.py: no stroke of the original runs out of the box that is cleared, and no pixel outside the
+    box differs in the redrawn picture, the title pictures' credits included."""
+    tool = Path(SCRIPTS) / "rectcover.py"
+    if not tool.is_file():
+        pytest.skip("needs the skill's scripts")
+    boxes = {**gfx_en.STYLES, **gfx_en.CREDIT}
+
+    def one(job):
+        n, (path, part, style, _, _) = job
+        x0, y0, x1, y1 = boxes[style]["clear"]
+        for name, data in (("old", old(path)), ("new", made[path])):
+            images(path, part, style, data).convert("RGB").save(tmp_path / f"{n}_{name}.png")
+        run = subprocess.run([sys.executable, "-X", "utf8", str(tool), str(tmp_path / f"{n}_old.png"),
+                              f"{x0},{y0},{x1 - x0},{y1 - y0}", "--new", str(tmp_path / f"{n}_new.png")],
+                             stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8")
+        return "" if run.returncode == 0 else f"{path} {part}: {run.stdout}{run.stderr}"
+
+    jobs = [r for r in gfx_en.rows() if r[2] in boxes]
+    assert {r[2] for r in jobs} == set(boxes)
+    with ThreadPoolExecutor(6) as pool:
+        bad = [x for x in pool.map(one, enumerate(jobs)) if x]
+    assert not bad, "\n".join(bad)
 
 
 def test_previews_keep_their_other_parts(made):

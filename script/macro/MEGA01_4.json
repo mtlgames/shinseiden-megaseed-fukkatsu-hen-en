@@ -368,7 +368,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "本当に・・・・{pause}{end}",
-   "en": "Is it really...{pause}{end}",
+   "en": "Is it really... {pause}{end}",
    "status": "done"
   },
   {
@@ -388,7 +388,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ル{pause}・・・{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} ...Ru{pause}...{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Ru{pause}... {end}",
    "status": "done"
   },
   {

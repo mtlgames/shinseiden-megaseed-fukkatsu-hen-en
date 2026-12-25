@@ -163,6 +163,21 @@ class Page:
         return "".join(out)
 
 
+def glued(texts):
+    """[k]: texts[k] and the text after it draw on one line, a new word or sentence starts there and no space stands
+    between them ("But" + "this" comes out as "Butthis"). texts: one page as Page laid it out."""
+    out, before = [], None      # before: (number, its last thing drawn)
+    for k, text in enumerate(texts):
+        drawn = [raw if name is None else "\n" for name, raw in tokens(text)
+                 if name is None or name in ("nl", "br", "page", "clear")]
+        if not drawn:
+            continue
+        if before and not before[1].isspace() and re.match(r"\.*[\w\"']", "".join(drawn)):
+            out.append(before[0])
+        before = k, drawn[-1]
+    return out
+
+
 def conversions(text):
     """The printf conversions, in order: English must keep them."""
     return re.findall(r"%[-0-9.]*[a-zA-Z%]", text)

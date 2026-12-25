@@ -2,7 +2,7 @@
 
     python -X utf8 tools/subs.py        # every subtitle with its times, and the fastest ones
 
-A line too long for two rows is cut at a sentence, a comma or a word, and each part gets its share of the time.
+Each line of the table is one subtitle: a sentence too long for two rows is cut there, at a pause of the speaker.
 """
 import struct
 import sys
@@ -23,8 +23,7 @@ MIN_SECONDS = 1.0
 LETTERS_PER_SECOND = 15 # wanted; the voice sets the limit
 # First screen row of the text, by where it is spoken
 TOP = {"movie": 200, "preview": 178, "game": 24}
-# These have their words on screen already (MEGA12A4 and MEGA12B1, MEGA13A4)
-ON_SCREEN = {("XA2/MEGA_T25.IXA", 14), ("XA2/MEGA_T26.IXA", 1)}
+LETTERS = 80            # in one subtitle, both rows together
 
 
 def px(text):
@@ -42,45 +41,30 @@ def rows(text):
     return list(min(cuts, key=lambda c: max(map(px, c)))) if cuts else None
 
 
-def parts(text):
-    """The text as subtitles that fit: cut in two, near the middle, at the best kind of place."""
-    if rows(text):
-        return [text]
-    best = None
-    for k, ch in enumerate(text):
-        if ch != " ":
-            continue
-        kind = 0 if text[k - 1] in ".?!" else 1 if text[k - 1] in ",:;" else 2
-        share = min(k, len(text) - k) / len(text)
-        rank = (kind if share > 0.25 else 3, -share)
-        if best is None or rank < best[0]:
-            best = rank, k
-    k = best[1]
-    return parts(text[:k]) + parts(text[k + 1:])
+def problem(text):
+    """Why the text can't be one subtitle, or None. tools/batches.py asks for every line of script/voice.tsv."""
+    if len(text) > LETTERS or not rows(text):
+        return f"{len(text)} letters, a subtitle holds two rows of {WIDTH - 2 * LEFT} px and {LETTERS} letters: " \
+               "cut the line at a pause of the speaker"
+    return None
 
 
-def cues(start, end, text):
-    """[(first tick, end tick, rows)] of one spoken line."""
-    cut = parts(text)
-    total, at, out = sum(map(len, cut)), start, []
-    for p in cut:
-        till = at + (end - start) * len(p) / total
-        out.append((round(at * RATE), round(till * RATE), rows(p)))
-        at = till
-    return out
+def cue(start, end, text):
+    """(first tick, end tick, rows) of one line of script/voice.tsv."""
+    if wrong := problem(text):
+        raise SystemExit(f"{text!r}: {wrong}")
+    return round(start * RATE), round(end * RATE), rows(text)
 
 
 def tracks():
     """[(id, screen row, [(first tick, end tick, rows)])]."""
     found = {}
     for f, ch, start, end, _, en in voice_uses.table():
-        if (f, ch) in ON_SCREEN:
-            continue
         if f in MOVIES:
             key, place = MOVIE + MOVIES[f], "movie"
         else:
             key, place = voice_uses.number(f, ch), "preview" if "MEGA_Y" in f else "game"
-        found.setdefault(key, (TOP[place], []))[1].extend(cues(start, max(end, start + MIN_SECONDS), en))
+        found.setdefault(key, (TOP[place], []))[1].append(cue(start, max(end, start + MIN_SECONDS), en))
     return [(key, top, unhurried(sorted(c))) for key, (top, c) in found.items()]
 
 

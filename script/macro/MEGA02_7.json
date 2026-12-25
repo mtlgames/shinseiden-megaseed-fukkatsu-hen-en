@@ -58,7 +58,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "このままいけば・・・本物になる！{page}{end}",
-   "en": "At this rate... you'll become the real thing!{page}{end}",
+   "en": "At this rate... he'll become the real thing!{page}{end}",
    "status": "done"
   },
   {
@@ -188,7 +188,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 本部！何のだよ・・・・{pause}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Headquarters!? Whose...?{pause}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} Headquarters!? Whose...? {pause}{end}",
    "status": "done"
   },
   {

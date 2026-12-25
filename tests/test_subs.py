@@ -37,8 +37,6 @@ def read_back(data):
 def test_every_line_is_there_and_fits():
     tables = read_back(subs.build(BASE))
     for f, ch, start, *_, en in voice_uses.table():
-        if (f, ch) in subs.ON_SCREEN:
-            continue
         key = subs.MOVIE + subs.MOVIES[f] if f in subs.MOVIES else voice_uses.number(f, ch)
         said = " ".join(b" ".join(t for _, _, t in rows).decode() for _, _, rows in tables[key][1])
         assert en in said, (f, ch, start)

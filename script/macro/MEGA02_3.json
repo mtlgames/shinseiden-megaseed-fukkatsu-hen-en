@@ -28,7 +28,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こ・・こいつ！{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Th-This guy!{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} T-This guy!{page}{end}",
    "status": "done"
   },
   {
@@ -68,7 +68,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こ・・こいつ！{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Th-This guy!{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} T-This guy!{page}{end}",
    "status": "done"
   },
   {
