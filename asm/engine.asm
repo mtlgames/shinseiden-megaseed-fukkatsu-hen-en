@@ -85,6 +85,10 @@ memset      equ 0x80081D50
 .org 0x8005B214
     jal     TextCols
 
+.org 0x800447D4                     ; "From Start " row: pad to 18 chars so timestamps align with "Chapter %2d  Part %d"
+    j       PadFromStart
+.org 0x8005B4E0                     ; end of each menu row: extend selected row's red highlight
+    jal     MenuRowDone
 ; boxes that size themselves to a message
 .org 0x80033140                     ; victory and defeat conditions, centred
     jal     TextBox
@@ -479,6 +483,91 @@ TextCols:                           ; strlen for menu rows
     nop
     jr      ra
     addiu   sp,sp,0x18
+
+; After drawing a menu row (0x8005B4D8), if its color is 0x4F (selected: white on red),
+; fill the rest of the row in LINEBUF with color 4 so proportional text doesn't leave a gap.
+MenuRowDone:
+    addiu   sp,sp,-0x20
+    sw      ra,0x18(sp)
+    getwin  t0,t1
+    lbu     v0,0x1C(t0)
+    nop
+    li      v1,0x4F
+    bne     v0,v1,@@skip
+    nop
+    lbu     t1,W_COL(t0)
+    lbu     t2,W_SUB(t0)
+    lh      t4,W_PXW(t0)
+    sll     at,t1,1
+    addu    t1,t1,at
+    sll     t1,t1,1
+    addu    t1,t1,t2                ; start x in pixels
+    slt     v0,t1,t4
+    beqz    v0,@@skip
+    nop
+    lui     t3,hi(LINEBUF)
+    addiu   t3,t3,lo(LINEBUF)
+    sra     t5,t4,1                 ; bytes per row
+    li      t6,11                   ; rows (0..10, matching the glyph height)
+@@mrow:
+    move    t7,t1
+@@mpix:
+    srl     v0,t7,1
+    addu    v0,t3,v0
+    lbu     a0,(v0)
+    andi    v1,t7,1
+    beqz    v1,@@meven
+    nop
+    andi    a0,a0,0x0F
+    ori     a0,a0,0x40
+    b       @@mstore
+    nop
+@@meven:
+    andi    a0,a0,0xF0
+    ori     a0,a0,0x04
+@@mstore:
+    sb      a0,(v0)
+    addiu   t7,t7,1
+    bne     t7,t4,@@mpix
+    nop
+    addiu   t6,t6,-1
+    bnez    t6,@@mrow
+    addu    t3,t3,t5
+
+    lhu     v0,W_VX(t0)
+    lbu     v1,W_ROW(t0)
+    sh      v0,0x10(sp)
+    lhu     v0,W_VY(t0)
+    sll     v1,v1,4
+    addu    v0,v0,v1
+    addiu   v0,v0,1
+    sh      v0,0x12(sp)
+    sra     v0,t5,1                 ; halfwords wide
+    sh      v0,0x14(sp)
+    li      v0,11
+    sh      v0,0x16(sp)
+    lui     a1,hi(LINEBUF)
+    addiu   a1,a1,lo(LINEBUF)
+    jal     LoadImage
+    addiu   a0,sp,0x10
+@@skip:
+    lw      ra,0x18(sp)
+    addiu   sp,sp,0x20
+    j       0x800584D4
+    nop
+
+PadFromStart:
+    addiu   v1,s1,11
+    addiu   at,s1,18
+    li      v0,0x20
+@@pfs:
+    sb      v0,(v1)
+    addiu   v1,v1,1
+    bne     v1,at,@@pfs
+    nop
+    sb      zero,(v1)
+    j       0x800447D8
+    nop
 
 ; one byte per ASCII code from 20: first pixel column << 4 | width (tools/font.py)
 Widths:

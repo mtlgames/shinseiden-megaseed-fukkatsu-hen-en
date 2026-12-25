@@ -19,7 +19,9 @@ WIDE = 12   # a two-byte character
 
 # Redrawn letters, 11 rows. 5C was a yen sign and 7E an overline: neither is wanted in English.
 REDRAWN = {
+    0x22: ["#..#", "#..#", "#..#", "", "", "", "", "", "", "", ""],                        # " (straight quotes, was slanted closing quote)
     0x2E: ["", "", "", "", "", "", "", "", "", "##", ""],                              # . (was one pixel)
+    0x3A: ["", "", "", "", "", "..##", "", "", "..##", "", ""],                        # : (was rows 2 and 7, high above lowercase)
     0x5C: ["", "", "", "", "", "#######", "", "", "", "", ""],                         # em dash
 }
 # Digits all move the cursor by the same amount, so numbers don't jitter ("4" is wider than the rest).

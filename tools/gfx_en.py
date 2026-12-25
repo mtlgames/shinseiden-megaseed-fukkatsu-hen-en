@@ -225,7 +225,7 @@ def draw_tags(pic, names):
                     pic.px[top + dy, x] = next(v for v in near if v not in letters)
     for top, name in zip(TAG_ROWS, names, strict=True):
         bits = small(name)
-        left = TAG["right"] - bits.shape[1]
+        left = (TAG["left"] + TAG["right"] - bits.shape[1]) // 2
         if left < TAG["left"]:
             raise SystemExit(f"{name!r} is too long for its tag")
         for dy, dx, colour in ((1, 1, TAG["shadow"]), (0, 0, TAG["ink"])):

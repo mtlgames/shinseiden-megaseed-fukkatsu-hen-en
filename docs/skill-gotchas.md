@@ -24,3 +24,4 @@ One line each: the skill's reference file it belongs in, then the fact.
 - `translation.md` §Voiced FMV: Whisper writes "ご視聴ありがとうございました" over the silence after a clip; compare two models before believing a last line.
 - `translation.md` §Review: a string that clears the window before its text shares its page with the next string, not the one before; grouped wrongly, glued words between the two went unseen (`tools/flow.py`).
 - `qa_gate.py`: `MANIFEST.ok` keeps the hashes of every chapter that ever had an ok, so a verdict written by hand passes that text for good; `init --new-round` clears it.
+- `emulator-qa.md` §Debug tool: on PS1, writing a string-viewer chunk over ~4 KB at `0x8000D100` runs past `0x8000E000` into live BIOS/kernel memory and hangs silently inside `DrawString`; cap `CHUNK_BYTES <= 0x0C00` (3 KB) in `cover_all.lua`.

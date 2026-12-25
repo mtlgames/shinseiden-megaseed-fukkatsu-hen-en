@@ -249,6 +249,8 @@ class Exe:
 
 
 # Bytes of the buffer the game writes a formatted line into, by box (the 00 included): docs/re/engine.md
+# Save row labels stay fixed-width so "From Start" and "Chapter %2d  Part %d" timestamps align in columns
+FIXED_SAVE = {0x008CB8, 0x008CC4, 0x0903F8, 0x090400}
 BUFFERS = {"weapon_stat": 24, "status_panel": 16}
 SAVE_ROW = 40       # a save's row is put together from "chapter", "half", 4 spaces and hh:mm:ss, the list's title from two
 SAVE_PARTS = {"row": ([0x08CB8], [0x903F8, 0x90400], 12), "title": ([0x90410, 0x90418], [0x08CD4], 0)}
@@ -292,7 +294,7 @@ def build_exe(mode, name):
             text = marker.exe_text(e, INLINE.get(off)) if mode == "marker" else e["en"]
             if text and e["box"] in entext.WRAPPED:
                 text = entext.Page(*entext.WRAPPED[e["box"]]).add(text)
-            raw = entext.encode(text) if text else None
+            raw = entext.encode(text, prop=(mode != "en" or off not in FIXED_SAVE)) if text else None
             if raw and longest(text, raw) > BUFFERS.get(e["box"], 1 << 16):
                 raise SystemExit(f"{e['id']}: {longest(text, raw)} bytes once the numbers are in, "
                                  f"the game's buffer holds {BUFFERS[e['box']]}")

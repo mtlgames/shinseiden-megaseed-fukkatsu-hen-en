@@ -1,0 +1,270 @@
+# Strings intentionally not shown by the runtime coverage sweep (textcover.py).
+SLPS:0x007808	punctuation/blank/untranslated original placeholder (en empty)
+SLPS:0x006C3C	punctuation/blank/untranslated original placeholder (en empty)
+SLPS:0x006C48	punctuation/blank/untranslated original placeholder (en empty)
+SLPS:0x006C54	punctuation/blank/untranslated original placeholder (en empty)
+SLPS:0x006C60	punctuation/blank/untranslated original placeholder (en empty)
+SLPS:0x006C6C	punctuation/blank/untranslated original placeholder (en empty)
+SLPS:0x006C78	punctuation/blank/untranslated original placeholder (en empty)
+SLPS:0x006C94	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x006CA0	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x006CAC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x006CB8	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x006CC4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x006CD4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x006CE4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x006CF0	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x006D00	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x006D10	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x0765FC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x0902D8	punctuation/blank/untranslated original placeholder (en empty)
+SLPS:0x00ED54	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00ED60	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00ED6C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00ED78	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00ED84	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00ED90	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00ED9C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00EDA8	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00EDB4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00EDC0	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00EDCC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00EDD8	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00EDE4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00EDF0	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00EDFC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00EE08	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00EE14	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00EE20	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090624	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x09062C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090634	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x09063C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090644	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x09064C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090654	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E42C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E438	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E444	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E450	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E45C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E468	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E474	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E480	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E48C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E498	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E4A8	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E4BC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E4CC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E4DC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E4EC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E4FC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E50C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E51C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E528	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E538	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E548	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E558	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E568	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E578	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E584	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E590	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E59C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E5AC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E5BC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E5D0	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E5E4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E5F4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E604	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E614	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E624	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E634	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E644	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x0905B4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x0905BC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x0905C4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x0905CC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x0905D4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x0905DC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x0905E4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x0905F4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x0905FC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E6A4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E6B0	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E6C0	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E6CC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E6D8	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E6E8	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E6FC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E710	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E71C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E72C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E73C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E748	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E754	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E760	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E770	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E780	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E790	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E7A0	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E7B0	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E7C4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E7D4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E7EC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E804	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E818	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E828	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E838	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E850	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E864	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E870	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E884	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E898	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E8AC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E8C4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x00E8DC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008D00	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008D14	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008D24	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008D34	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008D50	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008D6C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008D8C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008D98	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008DA4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008DB4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008DC4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008DD4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008DE4	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008DF0	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008DFC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008E08	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008E14	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008E24	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008E34	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008E44	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008E54	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008E60	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008E70	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008E80	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008E90	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008EA0	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008EAC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x008EBC	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090420	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090428	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090430	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090438	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090450	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090458	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090460	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090468	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090470	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x09048C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x090494	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x09049C	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x002800	developers debug menu kept Japanese (docs/decisions.md D10)
+SLPS:0x07706C	drawn by PS1 BIOS memory card screen, checked in SLPS_009.25 bytes
+BTL01_1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL01_1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL01_2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL01_2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL02_1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL02_1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL02_2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL02_2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL03_1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL03_1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL03_2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL03_2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL04_1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL04_1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL04_2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL04_2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL05_1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL05_1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL05_2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL05_2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL06_1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL06_1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL06_2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL06_2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL07_1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL07_1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL07_2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL07_2:0002	blank/control-code/Turn placeholder kept verbatim from original
+BTL08A1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL08A1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL08A2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL08A2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL08B1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL08B1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL08B2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL08B2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL09A1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL09A1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL09A2:0003	blank/control-code/Turn placeholder kept verbatim from original
+BTL09A2:0004	blank/control-code/Turn placeholder kept verbatim from original
+BTL09B1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL09B1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL09B2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL09B2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL10A1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL10A1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL10A2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL10A2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL10B1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL10B1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL10B2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL10B2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL11A1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL11A1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL11A2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL11A2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL11B1:0003	blank/control-code/Turn placeholder kept verbatim from original
+BTL11B1:0004	blank/control-code/Turn placeholder kept verbatim from original
+BTL11B2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL11B2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL12A1:0003	blank/control-code/Turn placeholder kept verbatim from original
+BTL12A1:0004	blank/control-code/Turn placeholder kept verbatim from original
+BTL12A2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL12A2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL12B1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL12B1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL12B2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL12B2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL13A1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL13A1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL13A2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL13A2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL13A3:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL13A3:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL13B1:0002	blank/control-code/Turn placeholder kept verbatim from original
+BTL13B1:0004	blank/control-code/Turn placeholder kept verbatim from original
+BTL13B2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL13B2:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL13B3:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL13B3:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL14_1:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL14_1:0001	blank/control-code/Turn placeholder kept verbatim from original
+BTL14_2:0000	blank/control-code/Turn placeholder kept verbatim from original
+BTL14_2:0001	blank/control-code/Turn placeholder kept verbatim from original
+MEGA01_1:0115	blank/control-code/Turn placeholder kept verbatim from original
+MEGA01_1:0117	blank/control-code/Turn placeholder kept verbatim from original
+MEGA01_1:0122	blank/control-code/Turn placeholder kept verbatim from original
+MEGA01_1:0136	blank/control-code/Turn placeholder kept verbatim from original
+MEGA01_5:0133	blank/control-code/Turn placeholder kept verbatim from original
+MEGA02_1:0033	blank/control-code/Turn placeholder kept verbatim from original
+MEGA02_1:0083	blank/control-code/Turn placeholder kept verbatim from original
+MEGA02_5:0003	blank/control-code/Turn placeholder kept verbatim from original
+MEGA03_1:0157	blank/control-code/Turn placeholder kept verbatim from original
+MEGA09A1:0019	blank/control-code/Turn placeholder kept verbatim from original
+MEGA13A2:0068	blank/control-code/Turn placeholder kept verbatim from original
+MEGA13A2:0070	blank/control-code/Turn placeholder kept verbatim from original
+MEGA13A2:0072	blank/control-code/Turn placeholder kept verbatim from original
+MEGA13A2:0074	blank/control-code/Turn placeholder kept verbatim from original
+MEGA13A2:0076	blank/control-code/Turn placeholder kept verbatim from original
+MEGA13A4:0004	blank/control-code/Turn placeholder kept verbatim from original
+MEGA13A4:0017	blank/control-code/Turn placeholder kept verbatim from original
+MEGA13A4:0027	blank/control-code/Turn placeholder kept verbatim from original
+MEGA13A4:0055	blank/control-code/Turn placeholder kept verbatim from original

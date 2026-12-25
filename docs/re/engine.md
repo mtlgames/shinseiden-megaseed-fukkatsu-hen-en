@@ -15,6 +15,7 @@ emulator on the marker build (every scene of `tools/debug/scenes.tsv`, and with 
   box's edge, by pixels, as a last resort.
 - The menus and popups that size themselves by text length now use pixels.
 - Proportional letters wait only every other time, so English types about as fast as the Japanese did.
+- `MenuRowDone` (hook at `8005B4E0`) fills the rest of a selected menu row (`color == 0x4F`) across `LINEBUF` (11 rows) with palette index `4` so proportional labels leave no dark-blue gap; `PadFromStart` (hook at `800447D4`) pads the fixed-width `From Start ` save row to 18 chars so its timestamp aligns with `Chapter %2d  Part %d`.
 
 ## Windows (table at 800865AC, 14 bytes each)
 
