@@ -47,8 +47,8 @@ def decode(block):
                 p += 1
             if dist > len(out):
                 raise ValueError("copy from before the start")
-            for _ in range(count):
-                out.append(out[-dist])
+            piece = out[-dist:][:count]
+            out += (piece * (count // dist + 1))[:count] if dist < count else piece
         else:
             count = n + 16
             if n == 15:
@@ -67,8 +67,10 @@ def encode(data, mode=3):
     while p < len(data):
         best, dist = 0, 0
         for q in reversed(seen.get(data[p:p + 3], ())):
-            if p - q > MAX_DIST:
+            if p - q > MAX_DIST or p + best >= len(data):
                 break
+            if data[q + best] != data[p + best]:
+                continue    # can't be longer than the best so far
             n = 3
             while n < MAX_COPY and p + n < len(data) and data[q + n] == data[p + n]:
                 n += 1
@@ -106,11 +108,15 @@ def blocks(data):
         p = data.find(MAGIC, p + used)
 
 
-def check_file(path):
-    """Counts for one file: blocks, odd size fields, blocks we pack larger, bytes used, bytes we would use."""
+def check_part(job):
+    """Counts for every `of`-th block of one file, from block `part` on: blocks, odd size fields, blocks we pack larger,
+    bytes used, bytes we would use."""
+    path, part, of = job
     count = odd = grown = theirs = ours = 0
     data = path.read_bytes()
-    for at, raw, used in blocks(data):
+    for n, (at, raw, used) in enumerate(blocks(data)):
+        if n % of != part:
+            continue
         count += 1
         odd += struct.unpack_from("<I", data, at + 4)[0] not in (used - 16, used)
         new = encode(raw)
@@ -125,8 +131,10 @@ def check_file(path):
 def check():
     files = [p for p in DATA.rglob("*") if p.suffix in (".CHR", ".ANI", ".ENE", ".MAP")]
     files.sort(key=lambda p: -p.stat().st_size)
-    with ProcessPoolExecutor(max(1, min(8, (os.cpu_count() or 2) - 2))) as pool:
-        total = [sum(c) for c in zip(*pool.map(check_file, files))]
+    # big files are shared out by block, or the largest one alone sets the time
+    jobs = [(p, part, of) for p in files for of in [1 + p.stat().st_size // 100_000] for part in range(of)]
+    with ProcessPoolExecutor(max(1, min(12, (os.cpu_count() or 2) - 4))) as pool:
+        total = [sum(c) for c in zip(*pool.map(check_part, jobs))]
     if not total or not total[0]:
         sys.exit("no blocks found under " + str(DATA))
     print("%d blocks decode and survive re-encoding; packed size field unlike the bytes used in %d; "

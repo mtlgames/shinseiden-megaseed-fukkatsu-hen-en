@@ -61,18 +61,48 @@ def english(entry, mode, window):
     return entry["en"]
 
 
-def lay_out(name, texts):
-    """The strings of one script with their line breaks: {number: text}; texts = {number: English}.
+TAIL = "{br}{end}"
+
+
+def joined(texts, every):
+    """The texts of one page run on where the Japanese broke a line: a sentence that goes on in the next string gets a
+    space for its line break. every=True does it after a full stop too."""
+    out = list(texts)
+    for k in range(len(out) - 1):
+        text = out[k]
+        if text.endswith(TAIL) and not text.endswith("{pause}" + TAIL) and out[k + 1][:1] not in ("{", " ", ""):
+            words = text[:-len(TAIL)].rstrip()
+            if every or words[-1:] not in tuple('.!?":}'):
+                out[k] = words + " {end}"
+    return out
+
+
+def lay_pages(name, texts):
+    """[(string numbers, their texts with line breaks, breaks that needed an added pause)] for each page of a script.
 
     Strings that share a page are broken together, in the order the script draws them.
     """
     places = flow.walk((msb.scripts()[name]).read_bytes())
-    out, pages = {}, {}
+    pages = {}
     for n in [n for n in places if n in texts] + [n for n in texts if n not in places]:
-        where = places.get(n, (0, -n - 1))
-        page = pages.setdefault(where, entext.Page())
-        out[n] = page.add(texts[n])
-    return out, sum(p.paused for p in pages.values())
+        pages.setdefault(places.get(n, (0, -n - 1)), []).append(n)
+    out = []
+    for numbers in pages.values():
+        plain = [texts[n] for n in numbers]
+        best = None
+        for tried in (joined(plain, False), joined(plain, True)):
+            page = entext.Page()
+            laid = [page.add(t) for t in tried]
+            if best is None or page.paused < best[1]:
+                best = laid, page.paused
+        out.append((numbers, *best))
+    return out
+
+
+def lay_out(name, texts):
+    """({number: text with its line breaks}, added pauses) of one script; texts = {number: English}."""
+    pages = lay_pages(name, texts)
+    return {n: t for numbers, laid, _ in pages for n, t in zip(numbers, laid)}, sum(p for *_, p in pages)
 
 
 def build_script(name, disc_path, items, mode):
