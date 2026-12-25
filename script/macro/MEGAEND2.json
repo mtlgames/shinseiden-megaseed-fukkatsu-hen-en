@@ -68,7 +68,7 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ユウキ！行けぇぇぇぇぇ{br}{end}",
-   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Yuki! Goooooo!{br}{end}",
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Yuki! Gooooo!{br}{end}",
    "status": "done"
   },
   {
@@ -108,7 +108,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ここも長くは持たない{page}{end}",
-   "en": "We can't hold this place for long either.{page}{end}",
+   "en": "We can't hold this place much longer.{page}{end}",
    "status": "done"
   },
   {
@@ -648,7 +648,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}この世界がどうなるかなんて{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What's gonna happen to this world,{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Nobody knows what's going to happen{br}{end}",
    "status": "done"
   },
   {
@@ -658,7 +658,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "誰にもわからないからな{page}{end}",
-   "en": "nobody knows that.{page}{end}",
+   "en": "to this world anyway.{page}{end}",
    "status": "done"
   },
   {

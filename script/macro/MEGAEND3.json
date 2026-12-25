@@ -338,7 +338,7 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ミユ{color:0F}{nl} マリィさん、それじゃあユウキ君は！{page}{end}",
-   "en": "{clear}{color:0E}Miyu{color:0F}{nl} Marie-san, then Yuki-kun is...!{page}{end}",
+   "en": "{clear}{color:0E}Miyu{color:0F}{nl} Marie-san, then what about Yuki-kun!?{page}{end}",
    "status": "done"
   },
   {
@@ -518,7 +518,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "準備しているやつがあったから助かったぜ{page}{end}",
-   "en": "but there was one all set to go, and that saved us.{page}{end}",
+   "en": "but there was a capsule ready to go, and that saved us.{page}{end}",
    "status": "done"
   },
   {
@@ -758,7 +758,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "機能ガ不完全、トテモ大気圏突破ハ無理{end}",
-   "en": "FUNCTIONS ARE INCOMPLETE. IT CANNOT PASS THROUGH THE ATMOSPHERE.{end}",
+   "en": "FUNCTIONS ARE INCOMPLETE. IT CANNOT SURVIVE RE-ENTRY.{end}",
    "status": "done"
   },
   {
@@ -778,7 +778,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} いいよ、別に・・・{end}",
-   "en": "{clear}{color:0E}Yuki{color:0F}{nl} It's okay, I don't mind...{end}",
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} It's fine, never mind...{end}",
    "status": "done"
   },
   {

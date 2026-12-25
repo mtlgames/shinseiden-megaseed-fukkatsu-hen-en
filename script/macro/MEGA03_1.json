@@ -158,7 +158,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・ ・ ・ ・ ・ ・ ・ ・{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} . . . . . . . .{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} ...{page}{end}",
    "status": "done"
   },
   {
@@ -618,7 +618,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・そ、それは・・・{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} ...W-Well... I...{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} ...W-Well, I...{page}{end}",
    "status": "done"
   },
   {

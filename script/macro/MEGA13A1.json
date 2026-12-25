@@ -18,7 +18,7 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} なに、奴が！何故{page}{end}",
-   "en": "{color:0E}Lee{color:0F}{nl} What, Alma!? How?{page}{end}",
+   "en": "{color:0E}Lee{color:0F}{nl} What, she has!? How?{page}{end}",
    "status": "done"
   },
   {
@@ -48,7 +48,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あのメガシードを受け継いだ少年か{page}{end}",
-   "en": "The boy who inherited that Megaseed.{page}{end}",
+   "en": "That boy who inherited the Megaseed.{page}{end}",
    "status": "done"
   },
   {
@@ -178,7 +178,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}わたしだ{br}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}It is me.{br}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Marie here.{br}{end}",
    "status": "done"
   },
   {
@@ -228,7 +228,7 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} 絶対に奴を止めるんだ、いいな{page}{end}",
-   "en": "{color:0E}Lee{color:0F}{nl} You must stop Alma at all costs. Is that clear?{page}{end}",
+   "en": "{color:0E}Lee{color:0F}{nl} You must stop her at all costs. Is that clear?{page}{end}",
    "status": "done"
   },
   {
@@ -258,7 +258,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴等は全力で我々を潰しに来る{page}{end}",
-   "en": "but they will come to crush us with all their might.{page}{end}",
+   "en": "but Bydonor will come to crush us with all its might.{page}{end}",
    "status": "done"
   },
   {

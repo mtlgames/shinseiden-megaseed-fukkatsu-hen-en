@@ -8,7 +8,7 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}・・・落下ノ衝撃ニヨル損傷アリ・・・{br}{end}",
-   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}...DAMAGE FROM IMPACT OF FALL...{br}{end}",
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}DAMAGE FROM IMPACT OF FALL...{br}{end}",
    "status": "done"
   },
   {

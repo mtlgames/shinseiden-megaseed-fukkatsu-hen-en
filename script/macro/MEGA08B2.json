@@ -18,7 +18,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} あ、ああ・・・{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Oh, y-yeah...{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} O-Oh...{page}{end}",
    "status": "done"
   },
   {
@@ -28,7 +28,7 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} セイさんの偽物が現れたこと{page}{end}",
-   "en": "{color:0E}Miyu{color:0F}{nl} Is it about Sei-san's fake showing up?{page}{end}",
+   "en": "{color:0E}Miyu{color:0F}{nl} Is it about that fake Sei-san showing up?{page}{end}",
    "status": "done"
   },
   {

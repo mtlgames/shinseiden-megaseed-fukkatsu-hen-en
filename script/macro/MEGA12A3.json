@@ -58,7 +58,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "エディのと似ているんだ・・・・・{page}{end}",
-   "en": "It's similar to Eddy...{page}{end}",
+   "en": "It's similar to Eddy's...{page}{end}",
    "status": "done"
   },
   {
@@ -718,7 +718,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "全体としてはまだ不明な点が多いので・・{page}{end}",
-   "en": "and much about the whole is still unclear...{page}{end}",
+   "en": "and overall, much is still unclear, so...{page}{end}",
    "status": "done"
   },
   {
@@ -1248,7 +1248,7 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ここは、外部から完全に独立している{page}{end}",
-   "en": "{color:0E}Sei{color:0F}{nl} {indent}This place is completely cut off from outside.{page}{end}",
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}This place is completely independent from the outside.{page}{end}",
    "status": "done"
   },
   {

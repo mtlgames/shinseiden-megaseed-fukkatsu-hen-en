@@ -328,7 +328,7 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}一度・・・滅びただって{br}{end}",
-   "en": "{color:0E}Zeg{color:0F}{nl} {indent}It perished once... you say?{br}{end}",
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}It perished once...?{br}{end}",
    "status": "done"
   },
   {
@@ -398,7 +398,7 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}私ハ メガシード ヲ 保存スル イレモノ{end}",
-   "en": "{color:0E}Eddy{color:0F}{nl} {indent}TO PRESERVE THE MEGASEED, I WAS BUILT{end}",
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}TO KEEP THE MEGASEED SAFE, I WAS BUILT{end}",
    "status": "done"
   },
   {
@@ -408,7 +408,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "トシテ 造ラレタ　ロボット・・・・{page}{end}",
-   "en": "AS ITS CONTAINER. A ROBOT...{page}{end}",
+   "en": "AS ITS CONTAINER. I AM A ROBOT...{page}{end}",
    "status": "done"
   },
   {

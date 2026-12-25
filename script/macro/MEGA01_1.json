@@ -948,8 +948,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "０.００００００００１％{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "0.000000001%{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_1:0095",

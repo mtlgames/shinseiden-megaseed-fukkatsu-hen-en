@@ -128,7 +128,7 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！セイじゃない{page}{end}",
-   "en": "{color:0E}Yui{color:0F}{nl} Sei! It's Sei, isn't it?{page}{end}",
+   "en": "{color:0E}Yui{color:0F}{nl} Sei! It really is you!{page}{end}",
    "status": "done"
   },
   {
@@ -168,7 +168,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あたしよ、あたし{page}{end}",
-   "en": "It's me, me.{page}{end}",
+   "en": "It's me, it's me!{page}{end}",
    "status": "done"
   },
   {
@@ -228,7 +228,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・君達は俺を知っているのか？{page}{end}",
-   "en": "...Do you people know me?{page}{end}",
+   "en": "...Do you all know me?{page}{end}",
    "status": "done"
   },
   {
@@ -328,7 +328,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "せっかく生きて逢えたと思ったのに・・・{page}{end}",
-   "en": "And I thought we'd finally found you alive...{page}{end}",
+   "en": "Just when I finally got to see you alive...{page}{end}",
    "status": "done"
   },
   {
@@ -448,7 +448,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "記憶が欠落しているそうだ{page}{end}",
-   "en": "but I am told that his memory is missing.{page}{end}",
+   "en": "but I am told he has lost his memory.{page}{end}",
    "status": "done"
   },
   {
@@ -508,7 +508,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} わたしだけだ{page}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} It is only me.{page}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} It was only me.{page}{end}",
    "status": "done"
   },
   {

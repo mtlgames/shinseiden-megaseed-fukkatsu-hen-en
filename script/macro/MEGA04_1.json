@@ -68,7 +68,7 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}計算では午前３時１２分に{br}{end}",
-   "en": "{color:0E}Operator{color:0F}{nl} {indent}By our calculations, at 3:12 a.m.{br}{end}",
+   "en": "{color:0E}Operator{color:0F}{nl} {indent}By our calculations, at 3:12 a.m.,{br}{end}",
    "status": "done"
   },
   {
@@ -78,7 +78,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "Ｂ２１ポイントに落下{page}{end}",
-   "en": "It will come down at Point B21.{page}{end}",
+   "en": "it will come down at Point B21.{page}{end}",
    "status": "done"
   },
   {

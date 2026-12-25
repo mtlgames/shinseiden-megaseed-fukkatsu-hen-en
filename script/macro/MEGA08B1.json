@@ -8,7 +8,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}どうして、あんなになって戦っているのに{pause}{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Why? He turned into that, and he still fights for them.{pause}{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Why? Even after ending up like that, he still fights for them.{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -18,7 +18,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それを敵に利用されたからって・・・・{page}{end}",
-   "en": "Just because the enemy took advantage of it...{page}{end}",
+   "en": "And yet, just because the enemy used him...{page}{end}",
    "status": "done"
   },
   {
@@ -138,7 +138,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あたしがセイを・・・{page}{end}",
-   "en": "I have to... Sei...{page}{end}",
+   "en": "I'm the one who has to... Sei...{page}{end}",
    "status": "done"
   },
   {
@@ -428,7 +428,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} あれはまちがいない{page}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} There is no mistaking that.{page}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} There is no mistaking who that is.{page}{end}",
    "status": "done"
   },
   {

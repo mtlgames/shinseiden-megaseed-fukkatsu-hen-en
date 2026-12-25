@@ -498,7 +498,7 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} 俺が・・俺が本物だぁぁぁ！{page}{end}",
-   "en": "{color:0E}Casanule{color:0F}{nl} I'm... I'm the real oooooone!{page}{end}",
+   "en": "{color:0E}Casanule{color:0F}{nl} I'm... I'm the real one!{page}{end}",
    "status": "done"
   },
   {
@@ -528,7 +528,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おとなしくルマの居場所を教えろ！{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Now be good and tell me where Ruma is!{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Just give it up and tell me where Ruma is!{br}{end}",
    "status": "done"
   },
   {
@@ -588,7 +588,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・手に入れたところで{page}{end}",
-   "en": "...is yours now...{page}{end}",
+   "en": "...is yours...{page}{end}",
    "status": "done"
   },
   {
@@ -598,7 +598,7 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}あの方が・・アルマ様が{br}{end}",
-   "en": "{color:0E}Casanule{color:0F}{nl} {indent}the master... Alma-sama...{br}{end}",
+   "en": "{color:0E}Casanule{color:0F}{nl} {indent}Now that the master... Alma-sama...{br}{end}",
    "status": "done"
   },
   {
@@ -608,7 +608,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "復活なされた今・・勝てるものか！{page}{end}",
-   "en": "has already revived... You can't win!{page}{end}",
+   "en": "has revived... you can't win!{page}{end}",
    "status": "done"
   },
   {

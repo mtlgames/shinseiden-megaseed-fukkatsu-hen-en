@@ -58,7 +58,7 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}くっ、さすがはメガシード{br}{end}",
-   "en": "{color:0E}Alma{color:0F}{nl} {indent}Ngh, Megaseed is as strong as they say.{br}{end}",
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Ngh, as expected of Megaseed.{br}{end}",
    "status": "done"
   },
   {
@@ -148,7 +148,7 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}この体はバイオファイターと同じ{br}{end}",
-   "en": "{color:0E}Alma{color:0F}{nl} {indent}This body is the same as a Biofighter.{br}{end}",
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}This body shares with Biofighters{br}{end}",
    "status": "done"
   },
   {
@@ -158,7 +158,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ＤＮＡを持つ、ならばわたしと融合可能だ{page}{end}",
-   "en": "It has their DNA, so it can fuse with me.{page}{end}",
+   "en": "the same DNA. Therefore, it can fuse with me.{page}{end}",
    "status": "done"
   },
   {
@@ -368,7 +368,7 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}えーい、うるさい奴だ{br}{end}",
-   "en": "{color:0E}Alma{color:0F}{nl} {indent}Enough! What a noisy one you are.{br}{end}",
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Enough! What a nuisance you are.{br}{end}",
    "status": "done"
   },
   {
@@ -648,7 +648,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こんな力いらないと思ってたのによ{page}{end}",
-   "en": "And here I thought I didn't need this power.{page}{end}",
+   "en": "And here I thought I didn't want this power.{page}{end}",
    "status": "done"
   },
   {
