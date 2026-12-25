@@ -148,7 +148,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・だが、マシンナリー・マークで{br}{end}",
-   "en": "...But they used the Machinery Mark{br}{end}",
+   "en": "...But with the Machinery Mark, they{br}{end}",
    "status": "done"
   },
   {
@@ -158,7 +158,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "人類を操っていた奴等がなぜそんなことを{page}{end}",
-   "en": "to control humanity. Why would they do that?{page}{end}",
+   "en": "controlled humanity. So why do a thing like that?{page}{end}",
    "status": "done"
   },
   {

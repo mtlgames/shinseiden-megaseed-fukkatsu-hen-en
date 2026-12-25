@@ -138,7 +138,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "かつてアルマは一人の人間に{br}{end}",
-   "en": "Once, Alma took a human being{br}{end}",
+   "en": "Once, with a human being, Alma{br}{end}",
    "status": "done"
   },
   {
@@ -148,7 +148,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "融合しようとした{page}{end}",
-   "en": "and attempted fusion.{page}{end}",
+   "en": "attempted fusion.{page}{end}",
    "status": "done"
   },
   {
@@ -368,7 +368,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ふさわしい者を探させていた筈だ・・・{page}{end}",
-   "en": "for someone fit to be her body...{page}{end}",
+   "en": "for someone fit to serve as her body...{page}{end}",
    "status": "done"
   },
   {
@@ -548,7 +548,7 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} すべてが遅い・・・もう・・・{page}{end}",
-   "en": "{color:0E}Ruma{color:0F}{nl} Everything is too late... now...{page}{end}",
+   "en": "{color:0E}Ruma{color:0F}{nl} It's all too late... now...{page}{end}",
    "status": "done"
   },
   {
@@ -738,7 +738,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アルマの融合は一度失敗したはずじゃ{page}{end}",
-   "en": "Alma's fusion was supposed to have failed once.{page}{end}",
+   "en": "Didn't Alma's fusion fail once before...?{page}{end}",
    "status": "done"
   },
   {
@@ -768,7 +768,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマが・・・・・・{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Ruma is...{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma can...?{page}{end}",
    "status": "done"
   },
   {
@@ -838,7 +838,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "わたしの復活の為に消えてもらったよ{page}{end}",
-   "en": "She had to vanish for the sake of my revival.{page}{end}",
+   "en": "I had her vanish for the sake of my revival.{page}{end}",
    "status": "done"
   },
   {
@@ -848,7 +848,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}てめぇ・・ルマを{pause}、ルマを！{pause}{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You bastard... You took Ruma...{pause} You took Ruma!{pause}{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You bastard... Ruma...{pause} What did you do to her!?{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -878,7 +878,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "消えたといってもこの体の中に眠っている{page}{end}",
-   "en": "She has vanished, yet she sleeps within this body.{page}{end}",
+   "en": "I say she vanished, but she sleeps within this body.{page}{end}",
    "status": "done"
   },
   {

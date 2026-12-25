@@ -168,7 +168,7 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}まったく、素直じゃないな・・・{pause}まぁいい{br}{end}",
-   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}Honestly, you're not one to admit things...{pause} Oh well.{br}{end}",
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}Honestly, you're not very gracious...{pause} Oh well.{br}{end}",
    "status": "done"
   },
   {

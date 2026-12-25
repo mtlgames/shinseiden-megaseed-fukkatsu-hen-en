@@ -298,7 +298,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "貴様らも油断するだろう{page}{end}",
-   "en": "you lot would let your guard down.{page}{end}",
+   "en": "you guys would let your guard down.{page}{end}",
    "status": "done"
   },
   {
@@ -318,7 +318,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "チェックして反応は現れなかったのに！{page}{end}",
-   "en": "We checked him, and there was no reaction!{page}{end}",
+   "en": "We checked him, and there was no reading!{page}{end}",
    "status": "done"
   },
   {
@@ -478,7 +478,7 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}おめぇは俺達バイドナーが造り出した{br}{end}",
-   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Us at Bydonor, we made ya.{br}{end}",
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}We made ya over at Bydonor.{br}{end}",
    "status": "done"
   },
   {

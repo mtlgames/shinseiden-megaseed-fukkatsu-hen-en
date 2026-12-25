@@ -48,7 +48,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "覚醒させたんでしょ{page}{end}",
-   "en": "You made him awaken, didn't you?{page}{end}",
+   "en": "You awakened him, didn't you?{page}{end}",
    "status": "done"
   },
   {
@@ -708,7 +708,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "素質があるとか・・・{page}{end}",
-   "en": "or having the right makings...{page}{end}",
+   "en": "or having potential...{page}{end}",
    "status": "done"
   },
   {
@@ -818,7 +818,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "やはりブレスオーの奴が・・・{pause}いくぞ！{page}{end}",
-   "en": "So Breth-O did...{pause} Let's go!{page}{end}",
+   "en": "So it really was Breth-O...{pause} Let's go!{page}{end}",
    "status": "done"
   },
   {

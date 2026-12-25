@@ -258,7 +258,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・疑似メガシード・・・{page}{end}",
-   "en": "...a Pseudo-Megaseed...{page}{end}",
+   "en": "a Pseudo-Megaseed.{page}{end}",
    "status": "done"
   },
   {
@@ -368,7 +368,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・話してください、真実を{page}{end}",
-   "en": "...Please tell us the truth.{page}{end}",
+   "en": "Please tell us the truth.{page}{end}",
    "status": "done"
   },
   {
@@ -488,7 +488,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}マシンナリー・マークを強化されて{br}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}His Machinery Mark has been strengthened.{br}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}With his Machinery Mark strengthened,{br}{end}",
    "status": "done"
   },
   {
@@ -498,7 +498,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しまった、セイだからこそ・・・・・・{page}{end}",
-   "en": "It could only have happened to Sei...{page}{end}",
+   "en": "it could happen to Sei alone...{page}{end}",
    "status": "done"
   },
   {
@@ -918,7 +918,7 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}構いません{br}{end}",
-   "en": "{color:0E}Sei{color:0F}{nl} {indent}I don't mind.{br}{end}",
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}It doesn't matter.{br}{end}",
    "status": "done"
   },
   {
@@ -1398,7 +1398,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺なんてまだマシだったんだな{page}{end}",
-   "en": "I guess I was still pretty well off.{page}{end}",
+   "en": "I guess I still had it better.{page}{end}",
    "status": "done"
   },
   {

@@ -98,7 +98,7 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} うぉぉぉぉぉ{page}{end}",
-   "en": "{color:0E}Zeg{color:0F}{nl} Raaaaah!{page}{end}",
+   "en": "{color:0E}Zeg{color:0F}{nl} Gwaaaaah!{page}{end}",
    "status": "done"
   },
   {
@@ -268,7 +268,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そうか・・・俺・・・セイに・・・{pause}{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}That's right... Sei... got me...{pause}{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}That's right... Sei got me...{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -278,7 +278,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・奴は？{page}{end}",
-   "en": "...Where is he?{page}{end}",
+   "en": "Where is he?{page}{end}",
    "status": "done"
   },
   {

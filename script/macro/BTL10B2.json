@@ -248,7 +248,7 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}貴様ぁ、ミューソルジャーの分際で！{br}{end}",
-   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Why, you! Ya're just a Mu-Soldier!{br}{end}",
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Why, you! You're just a Mu-Soldier!{br}{end}",
    "status": "done"
   },
   {
@@ -258,7 +258,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ほぉ・・・その体で俺とやるつもりかよ{page}{end}",
-   "en": "Oh... Ya plan on fightin' me with that body?{page}{end}",
+   "en": "Oh... Ya plan on fighting me in that state?{page}{end}",
    "status": "done"
   },
   {

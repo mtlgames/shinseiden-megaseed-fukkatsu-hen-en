@@ -58,7 +58,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そう・・・セイ・・・あなたが・・・{page}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}I see... Sei... You were...{page}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}I see... Sei... You...{page}{end}",
    "status": "done"
   },
   {
@@ -138,7 +138,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "すみませんでした・・・叩いたりして{page}{end}",
-   "en": "I'm sorry... for slapping you and all.{page}{end}",
+   "en": "I'm sorry... for slapping you like that.{page}{end}",
    "status": "done"
   },
   {
@@ -208,7 +208,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}嘘だろ？{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You're lying, right?{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}That can't be true, right?{br}{end}",
    "status": "done"
   },
   {

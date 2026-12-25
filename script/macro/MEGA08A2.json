@@ -198,7 +198,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "本物のバイオファイターでないことは{br}{end}",
-   "en": "That you're no real Biofighter{br}{end}",
+   "en": "You're no real Biofighter,{br}{end}",
    "status": "done"
   },
   {
@@ -208,7 +208,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "知っているぞ！{page}{end}",
-   "en": "is something I know full well!{page}{end}",
+   "en": "and I know that full well!{page}{end}",
    "status": "done"
   },
   {

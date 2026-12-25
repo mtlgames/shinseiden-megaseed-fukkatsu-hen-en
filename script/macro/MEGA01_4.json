@@ -128,7 +128,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まぁいいわ、これで帳消しになる{page}{end}",
-   "en": "Oh well. This makes us even.{page}{end}",
+   "en": "Oh well. This makes up for it.{page}{end}",
    "status": "done"
   },
   {
@@ -268,7 +268,7 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}やめて、あんたみたいな化け物に{br}{end}",
-   "en": "{color:0E}Ruma{color:0F}{nl} {indent}Stop it! I don't know anyone{br}{end}",
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}Stop it! I don't know{br}{end}",
    "status": "done"
   },
   {
@@ -278,7 +278,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "知り合いはいないわ{page}{end}",
-   "en": "who's a monster like you!{page}{end}",
+   "en": "any monster like you!{page}{end}",
    "status": "done"
   },
   {
@@ -338,7 +338,7 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}にぶい子だね{br}{end}",
-   "en": "{color:0E}Variola{color:0F}{nl} {indent}You're a slow one, aren't you, girl?{br}{end}",
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}You're a slow one, aren't you?{br}{end}",
    "status": "done"
   },
   {
@@ -448,7 +448,7 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}ふははは、お前の妹なら{br}{end}",
-   "en": "{color:0E}Variola{color:0F}{nl} {indent}Fwa-ha-ha-ha! Your sister, now,{br}{end}",
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}Fwa-ha-ha-ha! Your sister{br}{end}",
    "status": "done"
   },
   {

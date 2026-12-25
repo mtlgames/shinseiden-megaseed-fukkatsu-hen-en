@@ -198,7 +198,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・連れて逃げた{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} ...Got away, and took him along.{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Took him and ran.{page}{end}",
    "status": "done"
   },
   {
@@ -378,7 +378,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} いい、私から説明する{page}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} Enough. I will explain.{page}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} It is fine. I will explain.{page}{end}",
    "status": "done"
   },
   {
@@ -428,7 +428,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "彼を消去する為の保険だ{page}{end}",
-   "en": "she is the insurance that he will be erased.{page}{end}",
+   "en": "she is our insurance to erase him.{page}{end}",
    "status": "done"
   },
   {
@@ -438,7 +438,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 消去って・・・セイを殺すってこと{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Erased...? You mean she'd kill Sei?{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} Erase him...? You mean she'd kill Sei?{page}{end}",
    "status": "done"
   },
   {
@@ -938,7 +938,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークを使ってでも{br}{end}",
-   "en": "the Machinery Mark, an abomination,{br}{end}",
+   "en": "that abomination, the Machinery Mark,{br}{end}",
    "status": "done"
   },
   {
@@ -1028,7 +1028,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} いい、今はそっとしておこう・・・{page}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} Enough. Leave him be for now...{page}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} No, leave him be for now...{page}{end}",
    "status": "done"
   }
  ]

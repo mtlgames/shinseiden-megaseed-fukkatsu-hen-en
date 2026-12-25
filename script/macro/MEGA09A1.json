@@ -118,7 +118,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} そいつのことを教えろってんだよ！！{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} And I'm telling you to tell me who that is!!{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} And I'm asking you who that is!!{page}{end}",
    "status": "done"
   },
   {
@@ -788,7 +788,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ある作用で突然変異を誘発させるのです{page}{end}",
-   "en": "induces mutations when a certain effect is applied.{page}{end}",
+   "en": "induces mutations under a certain stimulus.{page}{end}",
    "status": "done"
   },
   {
@@ -888,7 +888,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "明らかに人為的な部分が見られるのです{page}{end}",
-   "en": "parts of it are clearly man-made.{page}{end}",
+   "en": "parts of it are clearly artificial.{page}{end}",
    "status": "done"
   },
   {
@@ -908,7 +908,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "その突然変異は自らの意思と関係なく{br}{end}",
-   "en": "is that, whatever the host's own will,{br}{end}",
+   "en": "is that, regardless of the host's own will,{br}{end}",
    "status": "done"
   },
   {
@@ -968,7 +968,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}じゃ、じゃあ{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}T-Then...{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}T-Then,{br}{end}",
    "status": "done"
   },
   {
@@ -1128,7 +1128,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ミユ、案内して{page}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} Miyu, show him the way.{page}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} Miyu, show him out.{page}{end}",
    "status": "done"
   },
   {
@@ -1348,7 +1348,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "秘密裏にジーンが準備された{page}{end}",
-   "en": "and GENE was prepared behind the scenes.{page}{end}",
+   "en": "and GENE was set up behind the scenes.{page}{end}",
    "status": "done"
   },
   {
@@ -1398,7 +1398,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}たった一つだけ・・・存在する{pause}{br}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}There is one... just one{pause}{br}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}There is one... just one.{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -1408,7 +1408,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークを抹消出来る{br}{end}",
-   "en": "thing that can wipe out the Machinery Mark{br}{end}",
+   "en": "Something that can wipe out the Machinery Mark{br}{end}",
    "status": "done"
   },
   {
@@ -1418,7 +1418,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "モノが・・・・・{page}{end}",
-   "en": "in existence...{page}{end}",
+   "en": "does exist...{page}{end}",
    "status": "done"
   },
   {
@@ -1678,7 +1678,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だから奴らは恐れている・・・{pause}{br}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}That is why they fear the one...{pause}{br}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}That is why they fear it...{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -1688,7 +1688,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークを抹消出来る{br}{end}",
-   "en": "thing that can wipe out the Machinery Mark{br}{end}",
+   "en": "Something that can wipe out the Machinery Mark{br}{end}",
    "status": "done"
   },
   {
@@ -1878,7 +1878,7 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ・・・そう・・{page}{end}",
-   "en": "{color:0E}Yui{color:0F}{nl} ...Oh... Okay...{page}{end}",
+   "en": "{color:0E}Yui{color:0F}{nl} ...Oh, okay...{page}{end}",
    "status": "done"
   },
   {

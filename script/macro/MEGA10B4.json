@@ -98,7 +98,7 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}また二人で・・・どこかに{br}{end}",
-   "en": "{color:0E}Sei{color:0F}{nl} {indent}The two of us... I'd have liked...{br}{end}",
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Just the two of us... I wanted...{br}{end}",
    "status": "done"
   },
   {
@@ -108,7 +108,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・いきたい・・・よな{page}{end}",
-   "en": "...to go somewhere... again...{page}{end}",
+   "en": "to go somewhere... again...{page}{end}",
    "status": "done"
   },
   {

@@ -328,7 +328,7 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}どお、あたしの魔術で復活した{br}{end}",
-   "en": "{color:0E}Ligna{color:0F}{nl} {indent}How do you like them? Revived by my magic,{br}{end}",
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}How do you like what my magic has revived?{br}{end}",
    "status": "done"
   },
   {
@@ -338,7 +338,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ミューソルジャー達は{page}{end}",
-   "en": "the Mu-Soldiers!{page}{end}",
+   "en": "The Mu-Soldiers!{page}{end}",
    "status": "done"
   }
  ]

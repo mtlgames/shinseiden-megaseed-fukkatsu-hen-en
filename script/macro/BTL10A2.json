@@ -208,7 +208,7 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 俺が・・いないと駄目・・そうだな{page}{end}",
-   "en": "{color:0E}Sei{color:0F}{nl} Looks like... you're no good... without me.{page}{end}",
+   "en": "{color:0E}Sei{color:0F}{nl} Looks like... you can't manage... without me.{page}{end}",
    "status": "done"
   },
   {
@@ -258,7 +258,7 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} ま、調整途中で逃げ出した憶病者だけどね{page}{end}",
-   "en": "{color:0E}Min{color:0F}{nl} Well, a coward who ran off in the middle of his adjustments.{page}{end}",
+   "en": "{color:0E}Min{color:0F}{nl} Well, a coward who ran off in the middle of his conditioning.{page}{end}",
    "status": "done"
   },
   {
@@ -288,7 +288,7 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}なら、あたしはお前達を倒して{br}{end}",
-   "en": "{color:0E}Min{color:0F}{nl} {indent}Then I'll defeat you lot,{br}{end}",
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Then I'll simply defeat all of you{br}{end}",
    "status": "done"
   },
   {
@@ -298,7 +298,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシードを手に入れるまで{page}{end}",
-   "en": "and I won't stop until the Megaseed is mine.{page}{end}",
+   "en": "and take the Megaseed for myself.{page}{end}",
    "status": "done"
   },
   {

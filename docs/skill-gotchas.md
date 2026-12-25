@@ -13,3 +13,7 @@ One line each: the skill's reference file it belongs in, then the fact.
 - `emulator-qa.md` §Debug tool: hooking the script's "open window" call and changing its window number shows any string in any of the game's boxes, such as memory card errors that are hard to cause.
 - `pipeline.md` §Width gate: `boxes.py` skips widths of `px` groups, so the project's own pixel check must also test the Japanese against each measured width; that caught two boxes measured too narrow.
 - armips labels, macros and `equ` names ignore case: a macro `curwin` and a constant `CURWIN` clash with "Parse error".
+- `platform-ps1.md` §FMV: PS1 `.IXA`/`.STR` files unpacked by mkpsxiso hold 2336-byte sectors. ffmpeg reads them after each sector gets its 16-byte header back and the whole a `RIFF`/`CDXA` head (`-f psxstr`, one channel at a time): `tools/voices.py`. Narration with no on-screen text hides in the XA channels, so transcribe every channel in phase 1.
+- `platform-ps1.md` §FMV: faster-whisper on Windows needs `site-packages/nvidia/{cublas,cudnn}/bin` on PATH, else `cublas64_12.dll is not found`; and `cmd | tail` hides that failure behind exit code 0.
+- `pipeline.md` §Width gate: "longest name + longest type" can fail on a pair that never occurs; read the pairs from the game's unit table (`tools/width_gate.py`).
+- `translation.md` §Review: `batches.py check` counts a page's rows; a page the original scrolls by itself (dots, a robot's scan) must be let through, and rows of dots must not get an added pause.

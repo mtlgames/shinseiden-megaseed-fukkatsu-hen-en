@@ -68,7 +68,7 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} そう・・・この間の戦闘から変よ{page}{end}",
-   "en": "{color:0E}Yui{color:0F}{nl} Okay... You've been strange since that last fight, you know.{page}{end}",
+   "en": "{color:0E}Yui{color:0F}{nl} Really...? You've been acting strange since that last fight, you know.{page}{end}",
    "status": "done"
   },
   {
@@ -158,7 +158,7 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}マリィ！俺は・・・俺の身体は・・・{br}{end}",
-   "en": "{color:0E}Sei{color:0F}{nl} {indent}Marie! Am I... Is my body...{br}{end}",
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Marie! Am I... Is my body,{br}{end}",
    "status": "done"
   },
   {
@@ -168,7 +168,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・俺に投与されているメガシードは・・{pause}{br}{end}",
-   "en": "...Is the Megaseed I was injected with...{pause}{br}{end}",
+   "en": "is the Megaseed I was injected with...{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -268,7 +268,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 誰がてめぇの仲間だって言うんだよ！{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Who the hell are you calling one of your friends!?{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} Who the hell are you saying is one of yours!?{page}{end}",
    "status": "done"
   },
   {
@@ -308,7 +308,7 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}幸せな奴等だ！やってしまえ！{page}{end}",
-   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}What a happy bunch! Finish them off!{page}{end}",
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}What a blissfully ignorant bunch! Finish them off!{page}{end}",
    "status": "done"
   }
  ]

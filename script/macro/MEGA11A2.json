@@ -128,7 +128,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "セイの奴、意識がない！{page}{end}",
-   "en": "Sei's not conscious!{page}{end}",
+   "en": "Sei's not in his right mind!{page}{end}",
    "status": "done"
   },
   {
@@ -358,7 +358,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "意識が戻った{br}{end}",
-   "en": "His mind came back?{br}{end}",
+   "en": "He came to his senses?{br}{end}",
    "status": "done"
   },
   {
@@ -608,7 +608,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前らに人間のことがわかってたまるかよ{page}{end}",
-   "en": "Like hell you people could understand humans.{page}{end}",
+   "en": "Like hell you bastards could understand humans.{page}{end}",
    "status": "done"
   },
   {
@@ -618,7 +618,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お前らがいなければ・・・{pause}{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}If it weren't for you people...{pause}{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}If it weren't for you...{pause}{br}{end}",
    "status": "done"
   },
   {

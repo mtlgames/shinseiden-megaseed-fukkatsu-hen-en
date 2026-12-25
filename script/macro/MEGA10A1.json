@@ -38,7 +38,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}セイ、お前が最後だったんだろ{pause}{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Sei, you were the last one out, right?{pause}{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Sei, you were the last one there, right?{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -88,7 +88,7 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ユウキ、あんたに言われたくないわ{page}{end}",
-   "en": "{color:0E}Yui{color:0F}{nl} Yuki, you're the last person who should talk.{page}{end}",
+   "en": "{color:0E}Yui{color:0F}{nl} Yuki, you're one to talk.{page}{end}",
    "status": "done"
   },
   {

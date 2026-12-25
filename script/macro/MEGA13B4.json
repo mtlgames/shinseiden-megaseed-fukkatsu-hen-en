@@ -68,7 +68,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・お兄{end}",
-   "en": "...Onii...{end}",
+   "en": "Onii...{end}",
    "status": "done"
   },
   {
@@ -78,7 +78,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・ちゃん・・・{page}{end}",
-   "en": "...chan...{page}{end}",
+   "en": "chan...{page}{end}",
    "status": "done"
   },
   {
@@ -118,7 +118,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・うちに・・・{end}",
-   "en": "...you still can...{end}",
+   "en": "you still can...{end}",
    "status": "done"
   },
   {
@@ -188,7 +188,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・そんなことじゃ{br}{end}",
-   "en": "...If you're like that,{br}{end}",
+   "en": "...If you act like that,{br}{end}",
    "status": "done"
   },
   {
@@ -358,7 +358,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} いいんだ・・・もう・・・{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} It's okay... now...{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} It's okay... really...{page}{end}",
    "status": "done"
   },
   {
@@ -438,7 +438,7 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl}　{indent}・・・神の使いともあろうものが{br}{end}",
-   "en": "{color:0E}???{color:0F}{nl}  {indent}...From a servant of God, no less,{br}{end}",
+   "en": "{color:0E}???{color:0F}{nl}  {indent}...And you call yourself a servant of God.{br}{end}",
    "status": "done"
   },
   {
@@ -448,7 +448,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "中途半端な復活など誰が許す{page}{end}",
-   "en": "who would forgive so incomplete a revival?{page}{end}",
+   "en": "Who would tolerate so incomplete a revival?{page}{end}",
    "status": "done"
   },
   {
@@ -658,7 +658,7 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}かつて我を造りし者達は{br}{end}",
-   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Those who once created me{br}{end}",
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Those who once created me,{br}{end}",
    "status": "done"
   },
   {
@@ -668,7 +668,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "自分達の愚かな行為によって{br}{end}",
-   "en": "by their own foolish deeds{br}{end}",
+   "en": "by their own foolish deeds,{br}{end}",
    "status": "done"
   },
   {
@@ -888,7 +888,7 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}機械だと、神である我に逆らう愚か者ども{br}{end}",
-   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}A machine? Fools, who defy me, who am God.{br}{end}",
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}A machine? Fools, to defy me, who am God.{br}{end}",
    "status": "done"
   },
   {

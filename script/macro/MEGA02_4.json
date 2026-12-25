@@ -18,7 +18,7 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}な、なに！！{br}そんな馬鹿な{page}{end}",
-   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}W-What!!{br}That's impossible!{page}{end}",
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}W-What!?{br}That's impossible!{page}{end}",
    "status": "done"
   },
   {
@@ -108,7 +108,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺達と同じ波長・・だと・・・{br}{end}",
-   "en": "He's on the same wavelength as us?{br}{end}",
+   "en": "The same wavelength as us!?{br}{end}",
    "status": "done"
   },
   {
@@ -158,7 +158,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺様の四天王入りがかかってる！{page}{end}",
-   "en": "Yours truly's place in the Four Heavenly Kings is riding on this!{page}{end}",
+   "en": "My place in the Four Heavenly Kings is riding on this!{page}{end}",
    "status": "done"
   },
   {

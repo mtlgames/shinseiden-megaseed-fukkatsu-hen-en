@@ -168,7 +168,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}簡単だぜ、こんな奴{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}This'll be easy, against the likes of her.{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Someone like her'll be easy.{br}{end}",
    "status": "done"
   },
   {
@@ -248,7 +248,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こいつら、倒した奴等じゃねぇか{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Hey, these are the guys we beat.{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, aren't these the guys we beat!?{page}{end}",
    "status": "done"
   },
   {

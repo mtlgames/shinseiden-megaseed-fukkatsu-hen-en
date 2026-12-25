@@ -358,7 +358,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・お前・・だけでも{pause}逃げろ・・・{page}{end}",
-   "en": "You, at least...{pause} get away...{page}{end}",
+   "en": "At least you...{pause} get away...{page}{end}",
    "status": "done"
   },
   {
@@ -378,7 +378,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・邪魔だって・・言ってるんだ！{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} I said... you're in the way!{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} I'm telling you... you're in the way!{page}{end}",
    "status": "done"
   },
   {
@@ -568,7 +568,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "おいしいところは俺がもらうからよ{page}{end}",
-   "en": "The juicy part's all mine.{page}{end}",
+   "en": "The best part's all mine.{page}{end}",
    "status": "done"
   },
   {
@@ -588,7 +588,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "おとなしく消え去りな！{page}{end}",
-   "en": "Be a good punk and disappear!{page}{end}",
+   "en": "Just disappear quietly, punk!{page}{end}",
    "status": "done"
   }
  ]

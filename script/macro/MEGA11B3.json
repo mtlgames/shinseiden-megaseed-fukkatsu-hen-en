@@ -58,7 +58,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "エディからアクセスしてもらうけどな{page}{end}",
-   "en": "and have Eddy do the accessing, though.{page}{end}",
+   "en": "and have Eddy access it, though.{page}{end}",
    "status": "done"
   },
   {
@@ -488,7 +488,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキの妹さんに関連がある以上{br}{end}",
-   "en": "that sister of Yuki's,{br}{end}",
+   "en": "Yuki's sister is,{br}{end}",
    "status": "done"
   },
   {
@@ -628,7 +628,7 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}一応、アサルト・コマンダーで{br}{end}",
-   "en": "{color:0E}Zeg{color:0F}{nl} {indent}For now, the Assault Commander{br}{end}",
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}We're using the Assault Commander{br}{end}",
    "status": "done"
   },
   {
@@ -638,7 +638,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "解析しているのですが・・・{page}{end}",
-   "en": "is analyzing it, but...{page}{end}",
+   "en": "to analyze it for now, but...{page}{end}",
    "status": "done"
   },
   {
@@ -948,7 +948,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そうだ、奴等の基地の位置は判明した{br}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}Yes. We now know where their base is.{br}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Yes. We have located their base.{br}{end}",
    "status": "done"
   },
   {
@@ -1038,7 +1038,7 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} 司令、この基地全体の機能が使えません！{page}{end}",
-   "en": "{color:0E}Operator{color:0F}{nl} Commander, none of the base's functions respond!{page}{end}",
+   "en": "{color:0E}Operator{color:0F}{nl} Commander, none of the base's functions are working!{page}{end}",
    "status": "done"
   },
   {
@@ -1068,7 +1068,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "研究室Ｄ０４からアクセス！{page}{end}",
-   "en": "Access from Laboratory D04!{page}{end}",
+   "en": "Access from Lab D04!{page}{end}",
    "status": "done"
   },
   {
@@ -1338,7 +1338,7 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}くそっ、ブレスオーの奴{br}{end}",
-   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Damn it, that Breth-O,{br}{end}",
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Damn it, Breth-O's{br}{end}",
    "status": "done"
   },
   {
@@ -1348,7 +1348,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "訓練用のロボットを！{page}{end}",
-   "en": "it's using the training robots!{page}{end}",
+   "en": "using the training robots!{page}{end}",
    "status": "done"
   },
   {

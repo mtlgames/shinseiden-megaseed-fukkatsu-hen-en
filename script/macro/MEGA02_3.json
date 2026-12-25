@@ -58,7 +58,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺様自慢のスピードにはついてこれまい！{page}{end}",
-   "en": "can keep up with the speed that's yours truly's pride and joy!{page}{end}",
+   "en": "can keep up with the prized speed of yours truly!{page}{end}",
    "status": "done"
   },
   {
@@ -388,7 +388,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}勝手なこと・・・言いやがって・・・{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Don't go deciding... things for me...{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Saying whatever... the hell you want...{br}{end}",
    "status": "done"
   },
   {

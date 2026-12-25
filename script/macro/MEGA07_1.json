@@ -18,7 +18,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この辺りらしいが・・・・{pause}{br}{end}",
-   "en": "should be somewhere around here...{pause}{br}{end}",
+   "en": "supposedly came from around here...{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -178,7 +178,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "本部応答願います{page}{end}",
-   "en": "Headquarters, please respond.{page}{end}",
+   "en": "Headquarters, please come in.{page}{end}",
    "status": "done"
   },
   {
@@ -358,7 +358,7 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} もうセイ、ゼグ達が来るまで待てないの！{page}{end}",
-   "en": "{color:0E}Yui{color:0F}{nl} Oh, Sei, can't you wait till Zeg and Yuki get here!?{page}{end}",
+   "en": "{color:0E}Yui{color:0F}{nl} Oh, Sei, can't you wait till Zeg and the others get here!?{page}{end}",
    "status": "done"
   },
   {
@@ -548,7 +548,7 @@
    "speaker": "ハンターン",
    "box": "dialogue",
    "jp": "{color:0E}ハンターン{color:0F}{nl} {indent}ミン様は奴が本物のバイオファイター{br}{end}",
-   "en": "{color:0E}Hantern{color:0F}{nl} {indent}Min-sama says it is no real Biofighter{br}{end}",
+   "en": "{color:0E}Hantern{color:0F}{nl} {indent}Min-sama said this Biofighter{br}{end}",
    "status": "done"
   },
   {
@@ -558,7 +558,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ではないとおっしゃった！{page}{end}",
-   "en": "we are facing!{page}{end}",
+   "en": "is not a real one!{page}{end}",
    "status": "done"
   },
   {

@@ -58,7 +58,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我々アルマ様復活の為だからな{page}{end}",
-   "en": "She is for the revival of our Alma-sama, after all.{page}{end}",
+   "en": "It is for the revival of our Alma-sama, after all.{page}{end}",
    "status": "done"
   },
   {
@@ -78,7 +78,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "何故、ルマに関係があるんだ！！{page}{end}",
-   "en": "And what's it got to do with Ruma!?{page}{end}",
+   "en": "And what's that got to do with Ruma!?{page}{end}",
    "status": "done"
   },
   {
@@ -158,7 +158,7 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}おめでたい奴だ{pause}{br}{end}",
-   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}What a blissful fool you are.{pause}{br}{end}",
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}What a naive fool you are.{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -488,7 +488,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "情報はカモフラージュされ{br}{end}",
-   "en": "the information is camouflaged,{br}{end}",
+   "en": "the information is covered up,{br}{end}",
    "status": "done"
   },
   {
@@ -608,7 +608,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキ君を疑っているんですか！{page}{end}",
-   "en": "Are you suspecting Yuki-kun!?{page}{end}",
+   "en": "Do you suspect Yuki-kun!?{page}{end}",
    "status": "done"
   },
   {

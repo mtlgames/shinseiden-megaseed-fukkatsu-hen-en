@@ -625,7 +625,7 @@
    "code_refs": [],
    "box": "battle_cmd",
    "jp": "降車{end}",
-   "en": "Get Off{end}",
+   "en": "Disembark{end}",
    "status": "done"
   },
   {

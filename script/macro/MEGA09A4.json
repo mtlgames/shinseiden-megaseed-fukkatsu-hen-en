@@ -18,7 +18,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} おい、ルマは！{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Hey, where's Ruma!?{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, what about Ruma!?{page}{end}",
    "status": "done"
   },
   {
@@ -348,7 +348,7 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}それは俺たちにはわからん・・・が{br}{end}",
-   "en": "{color:0E}Zeg{color:0F}{nl} {indent}What that means, we can't know... but{br}{end}",
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}We don't know what that means... but{br}{end}",
    "status": "done"
   },
   {

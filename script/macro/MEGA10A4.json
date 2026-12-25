@@ -128,7 +128,7 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ユウキあんたねぇ！{page}{end}",
-   "en": "{color:0E}Yui{color:0F}{nl} Yuki, you little...!{page}{end}",
+   "en": "{color:0E}Yui{color:0F}{nl} Yuki, honestly!{page}{end}",
    "status": "done"
   },
   {
@@ -148,7 +148,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "先輩の俺に任せて寝てりゃいいんだよ{page}{end}",
-   "en": "So leave it to your senior here and go lie down.{page}{end}",
+   "en": "So leave it to the veteran here and go lie down.{page}{end}",
    "status": "done"
   },
   {
@@ -218,7 +218,7 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}あいつ俺よりもそのことが気になるくせに{br}{end}",
-   "en": "{color:0E}Sei{color:0F}{nl} {indent}That's bothering him more than I am,{br}{end}",
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}He's more worried about that than I am,{br}{end}",
    "status": "done"
   },
   {

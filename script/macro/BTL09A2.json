@@ -88,7 +88,7 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}こいつがあの男に化けて{br}{end}",
-   "en": "{color:0E}Sei{color:0F}{nl} {indent}This one disguised himself as that man{br}{end}",
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}This guy disguised himself as that man{br}{end}",
    "status": "done"
   },
   {
@@ -148,7 +148,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お前ら、どうしてルマを！{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} You people, why'd you take Ruma!?{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} You bastards, why'd you take Ruma!?{page}{end}",
    "status": "done"
   },
   {
@@ -268,7 +268,7 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}お前らはどのくらい持つかな・・・{br}{end}",
-   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Wonder how long you lot are gonna last...{br}{end}",
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Wonder how long you guys are gonna last...{br}{end}",
    "status": "done"
   },
   {

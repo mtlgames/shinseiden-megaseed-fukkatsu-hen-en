@@ -258,7 +258,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ちょっとおとなしくしてもらってるだけよ{br}{end}",
-   "en": "I've just had her quiet down for a bit.{br}{end}",
+   "en": "so I'm just having her keep quiet for a bit.{br}{end}",
    "status": "done"
   },
   {
@@ -308,7 +308,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "また会いましょうバイオファイター！{page}{end}",
-   "en": "Let's meet again, Biofighter!{page}{end}",
+   "en": "Until we meet again, Biofighter!{page}{end}",
    "status": "done"
   },
   {

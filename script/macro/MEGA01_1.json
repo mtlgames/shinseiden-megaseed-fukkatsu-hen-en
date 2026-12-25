@@ -208,7 +208,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}かわいい！{br}冗談じゃない、うるさいだけさ{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Cute!? Gimme a break. She's just loud.{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Cute!? Gimme a break. She's just annoying.{page}{end}",
    "status": "done"
   },
   {
@@ -248,7 +248,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そぉ・・・ルマちゃんは？{page}{end}",
-   "en": "Um... Where's Ruma-chan?{page}{end}",
+   "en": "Um, where's Ruma-chan?{page}{end}",
    "status": "done"
   },
   {
@@ -1198,7 +1198,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・お兄ちゃん！{page}{end}",
-   "en": "...Onii-chan!{page}{end}",
+   "en": "Onii-chan!{page}{end}",
    "status": "done"
   },
   {
@@ -1258,7 +1258,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "生き延びた者は居ないのでは！{page}{end}",
-   "en": "had never left anyone alive!{page}{end}",
+   "en": "never let anyone survive!{page}{end}",
    "status": "done"
   },
   {
@@ -1608,7 +1608,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "このまま帰るわけにはいかないんだよ{page}{end}",
-   "en": "We can't just go home like this, you know.{page}{end}",
+   "en": "We can't just go back like this, you know.{page}{end}",
    "status": "done"
   },
   {

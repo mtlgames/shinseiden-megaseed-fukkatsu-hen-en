@@ -148,7 +148,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "できるだけセイを避けて戦うんだ{page}{end}",
-   "en": "Fight around Sei as much as you can.{page}{end}",
+   "en": "Avoid Sei as much as you can while fighting.{page}{end}",
    "status": "done"
   },
   {
@@ -158,7 +158,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}セイとは、できるだけ{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}As for Sei, guess all we can do is try{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}With Sei, guess we'll just have to try{br}{end}",
    "status": "done"
   },
   {

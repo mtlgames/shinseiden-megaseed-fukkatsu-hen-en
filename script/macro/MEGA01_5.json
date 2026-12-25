@@ -378,7 +378,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我らの脅威となる前に殺してあげるよ{page}{end}",
-   "en": "I'll do you a favor and kill you before you become a threat to us.{page}{end}",
+   "en": "I'll kill you right now, before you become a threat to us.{page}{end}",
    "status": "done"
   },
   {
@@ -728,7 +728,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{br}元ノ姿ヲ イメージセヨ{page}{end}",
-   "en": ".{br}PICTURE YOUR ORIGINAL FORM.{page}{end}",
+   "en": "...PICTURE YOUR ORIGINAL FORM.{page}{end}",
    "status": "done"
   },
   {
@@ -948,7 +948,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我らの脅威となる前に殺してあげるよ{page}{end}",
-   "en": "I'll do you a favor and kill you before you become a threat to us.{page}{end}",
+   "en": "I'll kill you right now, before you become a threat to us.{page}{end}",
    "status": "done"
   },
   {
@@ -998,7 +998,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "生命維持{br}・{br}・{br}危険{pause}{br}{end}",
-   "en": "LIFE SUPPORT... AT RISK.{pause}{br}{end}",
+   "en": "SURVIVAL... AT RISK.{pause}{br}{end}",
    "status": "done"
   },
   {

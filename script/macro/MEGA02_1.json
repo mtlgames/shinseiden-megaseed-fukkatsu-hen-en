@@ -228,7 +228,7 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}あ、ユウキ君！{br}{end}",
-   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Oh, Yuki-kun!{br}{end}",
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Wait, Yuki-kun!{br}{end}",
    "status": "done"
   },
   {
@@ -948,7 +948,7 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} 黙れ！おとなしく消されろ！{page}{end}",
-   "en": "{color:0E}Land Vector{color:0F}{nl} Silence! Stand still and be erased!{page}{end}",
+   "en": "{color:0E}Land Vector{color:0F}{nl} Silence! Hold still and die!{page}{end}",
    "status": "done"
   },
   {
@@ -968,7 +968,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイター ニ ナルノダ{page}{end}",
-   "en": "BECOME A BIOFIGHTER.{page}{end}",
+   "en": "BECOME BIOFIGHTER.{page}{end}",
    "status": "done"
   },
   {
@@ -998,7 +998,7 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} 今のうちだ、消せ！{page}{end}",
-   "en": "{color:0E}Land Vector{color:0F}{nl} Now's our chance. Erase him!{page}{end}",
+   "en": "{color:0E}Land Vector{color:0F}{nl} Now's our chance. Finish him!{page}{end}",
    "status": "done"
   },
   {
@@ -1038,7 +1038,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} て、てめえ！なにするつもりだ{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Y-You bastard! What are you trying to do!?{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} Y-You...! What are you trying to do!?{page}{end}",
    "status": "done"
   },
   {
@@ -1118,7 +1118,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我々だけでこいつを消すんだ！！{page}{end}",
-   "en": "We'll erase him by ourselves!!{page}{end}",
+   "en": "We'll finish him ourselves!!{page}{end}",
    "status": "done"
   }
  ]

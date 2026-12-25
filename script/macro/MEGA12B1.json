@@ -8,7 +8,7 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}スデニ最終データ転送・・・完了シテイル{pause}{br}{end}",
-   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}FINAL DATA ALREADY TRANSFERRED... COMPLETE.{pause}{br}{end}",
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}FINAL DATA TRANSFER... ALREADY COMPLETE.{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -108,7 +108,7 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}今度はあたし達がバイドナーの基地を{br}{end}",
-   "en": "{color:0E}Yui{color:0F}{nl} {indent}Now Bydonor's base is the one{br}{end}",
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Now it's Bydonor's turn{br}{end}",
    "status": "done"
   },
   {
@@ -118,7 +118,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "攻撃する番ね{page}{end}",
-   "en": "we get to attack.{page}{end}",
+   "en": "to have their base attacked.{page}{end}",
    "status": "done"
   },
   {

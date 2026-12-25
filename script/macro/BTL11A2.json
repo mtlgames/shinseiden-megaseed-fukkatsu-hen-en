@@ -68,7 +68,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 来るか！{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Bring it on!{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} Here it comes!{page}{end}",
    "status": "done"
   },
   {
@@ -278,7 +278,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "後はお前達メガシードさえいなければ！{page}{end}",
-   "en": "If only you Megaseeds were not here!{page}{end}",
+   "en": "All that remains is getting rid of you Megaseeds!{page}{end}",
    "status": "done"
   },
   {

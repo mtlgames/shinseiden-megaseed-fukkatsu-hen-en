@@ -128,7 +128,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺は・・・ルマを助けられなかった・・・{br}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I... couldn't save Ruma...{br}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I couldn't save Ruma...{br}{end}",
    "status": "done"
   },
   {

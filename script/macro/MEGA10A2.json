@@ -18,7 +18,7 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・・・ウ・・・ううん{page}{end}",
-   "en": "{color:0E}Sei{color:0F}{nl} ...Ngh... Unngh...{page}{end}",
+   "en": "{color:0E}Sei{color:0F}{nl} ...Ngh... Unngh.{page}{end}",
    "status": "done"
   },
   {
@@ -118,7 +118,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキを・・・俺・・・{page}{end}",
-   "en": "To Yuki... I...{page}{end}",
+   "en": "What I did to Yuki...{page}{end}",
    "status": "done"
   },
   {
