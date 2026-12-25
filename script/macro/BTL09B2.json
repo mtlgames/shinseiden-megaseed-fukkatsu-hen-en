@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ミンを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Min{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキかセイが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki or Sei falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}これ以上セイを攻撃できない！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}I can't keep attacking Sei!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "セイが死んじゃう！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sei's going to die!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} しかし・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} But...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} お願い、これ以上セイを傷つけないで！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Please, don't hurt Sei any more!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・だけど{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...But still.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} お願いよ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Please...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0010",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "このままじゃ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If this goes on...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}そうだ、セイは命令で動いてるだけ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}That's it. Sei's only acting on orders...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "命令している奴さえ倒せば{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If we can just beat whoever's giving the orders...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイは自分の意志で戦ってるんじゃないわ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sei isn't fighting of his own free will.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "命令している奴さえ倒せば{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If we can just beat whoever's giving the orders...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} だったら、まず奴を！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Then that's who we go for first!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}なめてもらっては困るわね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}You mustn't underestimate me, darling.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "三軍将の名は伊達じゃないわよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The name of the Three Generals isn't just for show.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} さすが、伝説のバイオファイターね・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Impressive. So this is the legendary Biofighter...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0020",
@@ -208,8 +208,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}どうやら本来の姿に戻らないと{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}It seems that unless I return to my true form,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ダメなようね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "this simply won't do.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0022",
@@ -228,8 +228,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}本来の姿になると{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Going back to my true form simply ruins{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "美しい私が台無しなんだけど{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "my beautiful looks,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あなた達を倒さなくちゃいけないし{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but I do have to defeat you darlings.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0025",
@@ -258,8 +258,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} ま、しょうがないわね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Oh, well. What can one do?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0026",
@@ -268,8 +268,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} うわぁぁぁぁぁぁ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Uwaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0027",
@@ -278,8 +278,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}久しぶりね・・・この姿になるのは・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}It's been ever so long... since I took this form...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "来なさい、殺してあげる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Come along, darlings. I'll kill you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0029",
@@ -298,8 +298,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} セイ、お前・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Sei, you...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0030",
@@ -308,8 +308,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0031",
@@ -318,8 +318,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 気をつけろ・・・奴は・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Be careful... He's...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0032",
@@ -328,8 +328,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまない・・・撤退する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... I'm pulling out.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B2:0033",
@@ -338,8 +338,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} なぜ、セイ・・・そんな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Why, Sei...? No...{page}{end}",
+   "status": "done"
   }
  ]
 }

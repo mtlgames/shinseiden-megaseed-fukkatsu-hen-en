@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ベクターを全て倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat all Vectors{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキかセイが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki or Sei falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0004",
@@ -48,8 +48,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}なかなかやるねぇ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}You are rather good.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だが、これならどうだい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But how about this?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0007",
@@ -78,8 +78,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} さぁセイ、奴等を消すのよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Now, Sei, erase them!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0008",
@@ -88,8 +88,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ウォォォォォォ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Raaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0009",
@@ -98,8 +98,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} お前らにこいつを攻撃出来るか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Can you bring yourselves to attack him?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 汚いぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} That's dirty!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0011",
@@ -118,8 +118,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}ふっ、お前ら下等生物特有の仲間意識か{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Hmph, that fellowship so peculiar to you lower life-forms?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "くだらないね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "How tedious.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0013",
@@ -138,8 +138,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}しかたない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}We've got no choice.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "できるだけセイを避けて戦うんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Fight around Sei as much as you can.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}セイとは、できるだけ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}As for Sei, guess all we can do is try{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "戦わないようにするしかないか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "not to fight him if we can help it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0017",
@@ -178,8 +178,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}やるじゃないか、さすがはメガシード{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Not bad. The Megaseed lives up to its name.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あたしは、この辺で引くとしよう{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I shall withdraw for now.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まだ月は満ちていないからね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The moon is not yet full, after all.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0020",
@@ -208,8 +208,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}少しはやるじゃねえか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Not half bad, are ya?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今、殺しちまってもいいんだが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I could kill ya right here and now, but{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "楽しみは後に残しておくか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll save the fun for later.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0023",
@@ -238,8 +238,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}俺に殺されるまでは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Till I get around to killin' ya,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "せいぜい生き延びてくれよぉ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "do your best to stay alive, yeah?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマを返せぇぇぇぇぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Give Ruma baaaaack!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0026",
@@ -268,8 +268,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0027",
@@ -278,8 +278,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} すまない・・・俺は・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I'm sorry... I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0028",
@@ -288,8 +288,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまない・・・撤退する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... I'm pulling out.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B1:0029",
@@ -298,8 +298,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} なぜ、セイ・・・そんな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Why, Sei...? No...{page}{end}",
+   "status": "done"
   }
  ]
 }

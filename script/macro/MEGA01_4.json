@@ -8,8 +8,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}力の差がありすぎる{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} {indent}He's way too strong for us!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "て、撤退だぁぁぁぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "R-Retreaaaaat!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0002",
@@ -28,8 +28,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}・・・う、ううん{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}...Ngh... mm...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "　・{br}　・{br}あたし{br}　・{br}　・{br}お兄・・ちゃん{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": " ...I...{br}Onii... chan...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ルマ・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0005",
@@ -58,8 +58,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}あたし・・・確か怪物に・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}I was... That's right, a monster...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0006",
@@ -68,8 +68,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} そうだ、お兄ちゃん大丈夫なの！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} Oh! Onii-chan, are you all right!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・そ、それは・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...W-Well... I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} てめぇ！ルマになにする！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You bastard! What are you doing to Ruma!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0009",
@@ -98,8 +98,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} こいつは、メガシードの代わりになる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} This one will do in place of the Megaseed.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} メガシード・・・なんのことだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Megaseed...? What are you talking about!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0011",
@@ -118,8 +118,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}何も知らないんだね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}You don't know a thing, do you?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まぁいいわ、これで帳消しになる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Oh well. This makes us even.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0013",
@@ -138,8 +138,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ルマ{color:0F}{nl} {indent}ちょっと、何するのよ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Ruma{color:0F}{nl} {indent}Hey, what do you think you're doing!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いや、放してよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "No, let go of me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0015",
@@ -158,8 +158,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} もらっていくぞ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} I'll be taking her!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0016",
@@ -168,8 +168,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ルマ{color:0F}{nl} お兄ちゃーーーーん！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Ruma{color:0F}{nl} Onii-chaaaaan!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}ルマ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} {indent}Ruma!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0018",
@@ -188,8 +188,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}おい・・冗談だろ・・・{br}戻ってこいよ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} {indent}Hey... You're kidding, right...? Come back!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ルマァァァァァァッ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} Rumaaaaa!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0020",
@@ -208,8 +208,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}・・・う、ううん・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}...Ngh... mm...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0021",
@@ -218,8 +218,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} ば、化物！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} M-Monster!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} グオォォォ・・・{pause}ル・・・・{pause}ルマ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Grrraaah...{pause} Ru...{pause} Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0023",
@@ -238,8 +238,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}な、なによ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}W-What?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "化物がなんであたしの名前知ってるの！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "How does a monster know my name!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ル・・・{pause}ルマ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ru...{pause} Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0026",
@@ -268,8 +268,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}やめて、あんたみたいな化け物に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}Stop it! I don't know anyone{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "知り合いはいないわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "who's a monster like you!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ・・・{pause}ルマ・・・{pause}ルマ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma...{pause} Ruma...{pause} Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0029",
@@ -298,8 +298,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} イヤ！こないでって言ってるでしょ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} No! I told you to stay away from me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0030",
@@ -308,8 +308,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} 化け物になっても妹は覚えているのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} So he remembers his sister even as a monster?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0031",
@@ -318,8 +318,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}何・・どういうこと{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}What...? What do you mean?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0032",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・お兄ちゃんを返してよ!{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...Give me back Onii-chan!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0033",
@@ -338,8 +338,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}にぶい子だね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}You're a slow one, aren't you, girl?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前の兄なら、そこにいるじゃないか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If it's your brother you want, he's right there.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0035",
@@ -358,8 +358,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}・・・！！{pause}そ、そんな・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}...!!{pause} N-No...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0036",
@@ -368,8 +368,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "本当に・・・・{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Is it really...{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0037",
@@ -378,8 +378,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お兄ちゃんなの！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "you, Onii-chan!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0038",
@@ -388,8 +388,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ル{pause}・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Ru{pause}...{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0039",
@@ -398,8 +398,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0040",
@@ -418,8 +418,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ル・マ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} Ru... ma!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0042",
@@ -428,8 +428,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} こいつは、メガシードの代わりになる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} This one will do in place of the Megaseed.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0043",
@@ -438,8 +438,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ・・・{pause}ルマ・・・{pause}ルマ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma...{pause} Ruma...{pause} Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0044",
@@ -448,8 +448,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}ふははは、お前の妹なら{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}Fwa-ha-ha-ha! Your sister, now,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0045",
@@ -458,8 +458,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あの方のお役に立てそうだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "looks like she'll be of use to the master.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0046",
@@ -468,8 +468,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} もらっていくぞバイオファイター{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} I'll be taking her, Biofighter!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0047",
@@ -478,8 +478,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ルマ{color:0F}{nl} お兄ちゃーーーーん！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Ruma{color:0F}{nl} Onii-chaaaaan!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0048",
@@ -488,8 +488,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}ルマ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} {indent}Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0049",
@@ -498,8 +498,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}ルマヲ・・ルマを返せ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} {indent}Ruma... Give... Ruma back...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_4:0050",
@@ -508,8 +508,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ウオォォォォォォォォォォ！！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} Raaaaah!!{end}",
+   "status": "done"
   }
  ]
 }

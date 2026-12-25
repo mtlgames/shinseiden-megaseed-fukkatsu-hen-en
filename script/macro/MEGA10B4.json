@@ -8,8 +8,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 間に合って・・・よかった・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I'm glad... I made it in time...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0001",
@@ -18,8 +18,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セ、セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} S-Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0002",
@@ -28,8 +28,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 大丈夫かっ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You okay!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0003",
@@ -38,8 +38,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・・悪かったな・・・ユウキ・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} ...Sorry for what I did... Yuki...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な、なに言ってんだよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W-What are you talking about?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "別に・・俺は・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's not like... I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0006",
@@ -68,8 +68,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ふっ・・相変わらずだな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Heh... You never change...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0008",
@@ -88,8 +88,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユイ・・・約束守れそうにないな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yui... Looks like I can't keep our promise...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0009",
@@ -98,8 +98,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}また二人で・・・どこかに{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}The two of us... I'd have liked...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0010",
@@ -108,8 +108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・いきたい・・・よな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...to go somewhere... again...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0011",
@@ -118,8 +118,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}おいセイ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Hey, Sei!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺達を置いていくつもりじゃないだろうな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're not planning to leave us behind, are you?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0013",
@@ -138,8 +138,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} セイ！冗談だろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Sei! You're kidding, right!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0014",
@@ -148,8 +148,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・・すまない・・・みんな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} ...I'm sorry... everyone...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ、いやよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei, no!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0016",
@@ -168,8 +168,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・必ず・・・奴等を・・倒し・・て・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} ...Make sure... you... beat them...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイ、セイ・・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sei, Sei...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いやーーーーーっ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Nooooo!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ば・・・馬鹿野郎、セイ！！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Y-You... You idiot, Sei!!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "目を、目を開けろ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Your eyes! Open your eyes!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}本物になったんだろ？！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You became the real thing, didn't you!?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "本物のバイオファイターが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "No way a real Biofighter{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あの程度で死ぬわけないんだ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "would die from something like that!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0024",
@@ -248,8 +248,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ユウキ、ユイ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Yuki, Yui,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "一旦、本部へ帰還しよう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "let's head back to Headquarters for now.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0026",
@@ -278,8 +278,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} メガシードの力は・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} The Megaseed's power is...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}メガシードの力はそんなもんじゃない！！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}The Megaseed's power is way more than that!!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そうだろ、ゼグ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Right, Zeg!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0030",
@@ -318,8 +318,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ゼグ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Zeg!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0032",
@@ -328,8 +328,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ユウキ！！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Yuki!!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "本部に・・・本部に帰還するんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "To Headquarters... We're going back to Headquarters!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0034",
@@ -348,8 +348,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ゼグ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Zeg!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0035",
@@ -358,8 +358,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}これは命令だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}That's an order!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0036",
@@ -368,8 +368,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}・・・データ収集完了・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}...DATA COLLECTION COMPLETE...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0037",
@@ -378,8 +378,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}・・モード・・サードレベルシフト・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}...MODE... THIRD LEVEL SHIFT...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B4:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "データ転送完了{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "DATA TRANSFER COMPLETE.{page}{end}",
+   "status": "done"
   }
  ]
 }

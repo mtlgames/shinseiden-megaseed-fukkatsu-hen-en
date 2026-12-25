@@ -12,8 +12,8 @@
    "code_refs": [],
    "box": "title_menu",
    "jp": "ニューゲーム{end}",
-   "en": "",
-   "status": "todo"
+   "en": "New Game{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x008C54",
@@ -26,8 +26,8 @@
    "code_refs": [],
    "box": "title_menu",
    "jp": "データロード{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Load Game{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x008C64",
@@ -40,8 +40,8 @@
    "code_refs": [],
    "box": "title_menu",
    "jp": "コンティニュー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Continue{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x008CB8",
@@ -57,8 +57,8 @@
    ],
    "box": "save_menu",
    "jp": "第%2d話  {end}",
-   "en": "",
-   "status": "todo"
+   "en": "Chapter %2d  {end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x008CC4",
@@ -74,8 +74,8 @@
    ],
    "box": "save_menu",
    "jp": "最初から    {end}",
-   "en": "",
-   "status": "todo",
+   "en": "From Start {end}",
+   "status": "done",
    "notes": "inline lwl/lwr copy at 800447A0"
   },
   {
@@ -92,8 +92,8 @@
    ],
    "box": "save_menu",
    "jp": "データ選択{end}",
-   "en": "",
-   "status": "todo"
+   "en": ": Select Data{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x008CE0",
@@ -109,8 +109,8 @@
    ],
    "box": "save_menu",
    "jp": "セーブしない{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Don't Save{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x008CF0",
@@ -126,8 +126,8 @@
    ],
    "box": "save_menu",
    "jp": "ロードしない{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Don't Load{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0902AC",
@@ -140,8 +140,8 @@
    "code_refs": [],
    "box": "yesno",
    "jp": "いいえ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "No{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0902B4",
@@ -154,8 +154,8 @@
    "code_refs": [],
    "box": "yesno",
    "jp": "はい{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Yes{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0903E4",
@@ -168,8 +168,8 @@
    "code_refs": [],
    "box": "yesno",
    "jp": "いいえ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "No{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0903EC",
@@ -182,8 +182,8 @@
    "code_refs": [],
    "box": "yesno",
    "jp": "はい{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Yes{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0903F8",
@@ -199,8 +199,8 @@
    ],
    "box": "save_label",
    "jp": "後半{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Part 2{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090400",
@@ -216,8 +216,8 @@
    ],
    "box": "save_label",
    "jp": "前半{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Part 1{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090410",
@@ -233,8 +233,8 @@
    ],
    "box": "save_label",
    "jp": "セーブ{end}",
-   "en": "",
-   "status": "todo",
+   "en": "Save{end}",
+   "status": "done",
    "notes": "inline lw/lh/lb copy at 80044920"
   },
   {
@@ -251,8 +251,8 @@
    ],
    "box": "save_label",
    "jp": "ロード{end}",
-   "en": "",
-   "status": "todo",
+   "en": "Load{end}",
+   "status": "done",
    "notes": "inline lw/lh/lb copy at 80044940"
   }
  ]

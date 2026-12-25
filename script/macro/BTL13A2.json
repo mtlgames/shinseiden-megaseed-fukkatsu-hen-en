@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 アルマを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Alma{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} これがメガシードの力だぁぁぁぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} This is Megaseed's poweeeeer!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A2:0005",
@@ -58,8 +58,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}グァァァァァ・・・私は・・私は・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Graaaah... I am... I am...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A2:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アルマ・・・メイザース様の・・守護者{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Alma... guardian of... Meysarth-sama...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A2:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ル、ルマァァァァァァッ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} R-Rumaaaaa!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A2:0008",
@@ -88,8 +88,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A2:0009",
@@ -98,8 +98,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} く、力が・・・俺では力になれないのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Ngh, my strength... Am I no help at all?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... The rest is up to you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}I'm the one...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A2:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "who has to stay strong...{page}{end}",
+   "status": "done"
   }
  ]
 }

@@ -8,8 +8,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}システムエラー！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}SYSTEM ERROR!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "エラー、エラー{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "ERROR, ERROR.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "え・・らー・・え・・・ぇ・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "ER... ROR... ER... R...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なんだ、こいつ急に止まりやがって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What the? It just stopped dead.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 死んだの？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Is it dead?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0005",
@@ -58,8 +58,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} いや、正確には機能停止だな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} No. Strictly speaking, it's shut down.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ねぇ、だったら{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Hey, in that case,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつからデータ引き出せない？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "can't we pull some data out of this thing?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} そうか、こいつの中からルマの場所を！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Right, Ruma's location is in there!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}面白い考えだな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}That's an interesting idea.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0010",
@@ -108,8 +108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アサルト・コマンダーで調べて見るか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Let's examine it in the Assault Commander.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}今まで奴等から攻撃受けてたけど{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Up to now, they've been the ones attacking us,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今度はこちらから討って出られるわね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but this time we get to strike first.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} よし準備するから手伝ってくれ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} All right, I'll set it up. Give me a hand!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B2:0014",
@@ -148,8 +148,8 @@
    "speaker": "一同",
    "box": "dialogue",
    "jp": "{color:0E}一同{color:0F}{nl} 了解！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Everyone{color:0F}{nl} Roger!{page}{end}",
+   "status": "done"
   }
  ]
 }

@@ -8,8 +8,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}オペレーションシフト{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}OPERATION SHIFT.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B1:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・ターゲット・インサイト{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...TARGET IN SIGHT.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B1:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシード破壊プログラム起動{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "MEGASEED DESTRUCTION PROGRAM ACTIVATED.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B1:0003",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ブレスオーを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Breth-O{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B1:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ま、まだ・・・俺には・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} N-Not yet... I still have...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B1:0008",
@@ -88,8 +88,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B1:0009",
@@ -98,8 +98,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... The rest is up to you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 信じてる・・・絶対・・・勝つって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} I believe... you'll win... for sure...{page}{end}",
+   "status": "done"
   }
  ]
 }

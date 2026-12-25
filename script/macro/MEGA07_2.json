@@ -8,8 +8,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ！ユイは助けたぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki! We've got Yui back safe!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0001",
@@ -18,8 +18,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ったく、大丈夫かよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Man... You okay?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0002",
@@ -28,8 +28,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}・・・あ、ああ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}...Y-Yeah...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "どうやら・・・またか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It seems... it happened again...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0004",
@@ -58,8 +58,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} とにかくいったん本部に戻って報告だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Anyway, let's get back to Headquarters and report.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ねぇ、セイ、セイは！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Hey, what about Sei? Where's Sei!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0007",
@@ -88,8 +88,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}ええい、所詮ミューソルジャーでは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Ugh! So a mere Mu-Soldier is no match{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "超獣戦士の相手にはならないと言うのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "for a Super Beast Warrior after all!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0010",
@@ -108,8 +108,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} まあいい、この男は預からせてもらうよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} No matter. I shall be taking this man with me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイをどうするつもり{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}What are you going to do with Sei?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "返して！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Give him back!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0013",
@@ -138,8 +138,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}・・・この男はもしや・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}...Could this man be...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まだ利用価値がありそうだね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It seems he may still be of some use.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0015",
@@ -158,8 +158,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} 今回は引き分けにしてあげる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} I will let you call this one a draw.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} お願い、セイを返してよ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Please, give Sei back!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0017",
@@ -178,8 +178,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} またねバイオファイター{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Until next time, Biofighter.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0018",
@@ -188,8 +188,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、奴は？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki, where's the enemy?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・連れて逃げた{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Got away, and took him along.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0020",
@@ -208,8 +208,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 連れてかれたって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} What do you mean, took him...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あのリグナとかいう奴が{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}That Ligna, or whatever her name is,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "セイを連れて逃げたのよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "she ran off and took Sei with her!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0023",
@@ -238,8 +238,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 何だって、セイが？！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} What!? They got Sei!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ・・・ごめんなさい・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} ...I'm sorry...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0025",
@@ -258,8 +258,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} わかった・・とにかく、本部へ戻ろう・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} All right... Let's just get back to Headquarters...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0026",
@@ -268,8 +268,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} セイはどうだ？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} How is Sei?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0027",
@@ -278,8 +278,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} メディカル・ルームで休んでます{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} He's resting in the Medical Room.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0028",
@@ -288,8 +288,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}すみません・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}I'm sorry...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "セイは暴走して奴等に・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sei went berserk, and they...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0030",
@@ -308,8 +308,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そうか・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}I see...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "また、暴走したのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "So he went berserk again.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0032",
@@ -328,8 +328,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ごめんなさいマリィ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}I'm sorry, Marie.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あたし・・・あたし・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I... I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0034",
@@ -348,8 +348,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} いったい？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What's going on?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0035",
@@ -358,8 +358,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}そうか・・・ユウキは知らなかったな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Right... You didn't know, Yuki.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0036",
@@ -368,8 +368,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・ユイは・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...Yui is...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0037",
@@ -378,8 +378,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} いい、私から説明する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Enough. I will explain.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0038",
@@ -398,8 +398,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ユイはセイが暴走した場合の保険だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yui is our insurance in case Sei goes berserk.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0040",
@@ -408,8 +408,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 保険？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Insurance?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0041",
@@ -418,8 +418,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そう、セイに何か起こった場合{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Yes. If anything should happen to Sei,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0042",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "彼を消去する為の保険だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "she is the insurance that he will be erased.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0043",
@@ -438,8 +438,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 消去って・・・セイを殺すってこと{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Erased...? You mean she'd kill Sei?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0044",
@@ -448,8 +448,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そうだ、今回の事件のように{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}That is right. If the enemy makes use of him,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0045",
@@ -458,8 +458,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "敵に利用された場合{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "as they did in this incident,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0046",
@@ -468,8 +468,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "彼を抹殺するのが彼女の役目{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "it is her duty to destroy him.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0047",
@@ -478,8 +478,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なんでだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} But why!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0048",
@@ -488,8 +488,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}マシンナリー・マーク、別名魔神の刻印を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Anyone implanted with the Machinery Mark, or Mark of the Machine God,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0049",
@@ -498,8 +498,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "打ち込まれた者は{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is subjected to{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0050",
@@ -508,8 +508,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイドナーの精神汚染を受ける{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Bydonor's mental contamination.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0051",
@@ -518,8 +518,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・精神汚染{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Mental contamination?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0052",
@@ -528,8 +528,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}つまり・・・我々の敵となる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}In other words... they become our enemy.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0053",
@@ -538,8 +538,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だからジーンには「魔神の刻印に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}So GENE has an iron rule: \"Any who are controlled by the Mark of the Machine God{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0054",
@@ -548,8 +548,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "操られし者は何人であっても抹殺すべし」{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "must be destroyed,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0055",
@@ -558,8 +558,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "という鉄則がある{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "whoever they may be.\"{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0056",
@@ -568,8 +568,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} だからって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} That doesn't mean...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0057",
@@ -578,8 +578,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} セイのメガシードは完全ではない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Sei's Megaseed is not complete.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0058",
@@ -598,8 +598,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}不完全であるが為に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Because it is incomplete,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0060",
@@ -608,8 +608,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "セイになにが起こるかわからなかった{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we did not know what might happen to Sei.{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0061",
@@ -618,8 +618,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それでも我々は{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Even so, we needed{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0062",
@@ -628,8 +628,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴等に対抗する力が必要だった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the power to stand against them.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0063",
@@ -638,8 +638,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}バイドナーと戦う我々には{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}For us to fight Bydonor,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0064",
@@ -648,8 +648,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイターの存在が不可欠だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "a Biofighter is indispensable.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0065",
@@ -658,8 +658,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だが、肝心のメガシードは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}But the vital piece, the Megaseed,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0066",
@@ -668,8 +668,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "エディが現れるまで存在していなかった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "did not exist until Eddy appeared.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0067",
@@ -678,8 +678,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そこで我々は独自でバイオファイターを{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}So we set out to create a Biofighter{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0068",
@@ -688,8 +688,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "生み出そうとした{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "by our own means.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0069",
@@ -708,8 +708,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}気づいているかも知れないが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}You may have realized it already, but{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0071",
@@ -718,8 +718,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシードと魔神の刻印は性質が似ている{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the Megaseed and the Mark of the Machine God are similar in nature.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0072",
@@ -728,8 +728,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} まさか、マシンナリー・マークを・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Don't tell me you used the Machinery Mark...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0073",
@@ -738,8 +738,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そう{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Yes.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0074",
@@ -748,8 +748,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我々はマシンナリー・マークを改良し{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We modified the Machinery Mark{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0075",
@@ -758,8 +758,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "疑似メガシードを創り出したのだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and created the Pseudo-Megaseed.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0076",
@@ -768,8 +768,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} セイに投与されているのは、それだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} That is what Sei was injected with.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0077",
@@ -788,8 +788,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "セイは、セイはそれを知っているのか？！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Does Sei... Does Sei know about this!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0079",
@@ -798,8 +798,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いや・・・セイは昔の記憶を失っている{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}No... Sei has lost his memories of the past.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0080",
@@ -808,8 +808,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイターになってからの{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The time since he became a Biofighter{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0081",
@@ -818,8 +818,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "記憶しかないのだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is all he remembers.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0082",
@@ -828,8 +828,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 何だって・・・じゃ、じゃあユイは・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What...? Th-Then Yui is...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0083",
@@ -838,8 +838,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ユイは自分で{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Yui volunteered{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0084",
@@ -848,8 +848,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "セイの監視役として志願したんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "to be the one who watches Sei.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0085",
@@ -858,8 +858,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}もしセイになにかあった場合は{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}She said if anything ever happened to Sei,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0086",
@@ -868,8 +868,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "自分の手でケリをつけるってな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "she'd settle it with her own hands...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0087",
@@ -878,8 +878,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} そんな・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} No way...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0088",
@@ -888,8 +888,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}我々としては不完全であれ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Incomplete or not, we needed it:{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0089",
@@ -898,8 +898,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴等に対抗できる唯一の力が必要だった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the only power that could stand against them.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0090",
@@ -908,8 +908,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だが、その力を奴等に利用されるのだけは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}But for them to make use of that power{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0091",
@@ -918,8 +918,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "絶対に避けなくてはいけない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is the one thing we must prevent at all costs.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0092",
@@ -928,8 +928,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}我々は忌むべき存在である{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Even if it means using{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0093",
@@ -938,8 +938,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークを使ってでも{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the Machinery Mark, an abomination,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0094",
@@ -948,8 +948,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイドナーを抹消しなければならない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we must wipe out Bydonor.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0095",
@@ -958,8 +958,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} そのための犠牲は皆、承知のことだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Everyone here has accepted the sacrifices that requires.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0096",
@@ -968,8 +968,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}敵になるぐらいなら死を選べって言うのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}So we're supposed to choose death over becoming the enemy!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0097",
@@ -978,8 +978,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}本物のバイオファイターになった俺は{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}And since I turned into a real Biofighter,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0098",
@@ -988,8 +988,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まだマシだって言うのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I've still got it better than him? Is that it!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0099",
@@ -998,8 +998,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あんたたちだって、やってることは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Look at what you people are doing!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0100",
@@ -1008,8 +1008,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイドナーと同じじゃないか！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're no different from Bydonor!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0101",
@@ -1018,8 +1018,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ！待てよ、ユウキ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki! Wait, Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA07_2:0102",
@@ -1028,8 +1028,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} いい、今はそっとしておこう・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Enough. Leave him be for now...{page}{end}",
+   "status": "done"
   }
  ]
 }

@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 マシンを全て倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat all machines{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_1:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 無理しすぎたか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Guess I pushed myself too hard...{page}{end}",
+   "status": "done"
   }
  ]
 }

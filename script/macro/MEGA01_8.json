@@ -8,8 +8,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} 駄目だ、て、撤退だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} It's no good. R-Retreat!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_8:0001",
@@ -18,8 +18,8 @@
    "speaker": "シーベクター",
    "box": "dialogue",
    "jp": "{color:0E}シーベクター{color:0F}{nl} 上に報告だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sea Vector{color:0F}{nl} Report this to the top!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_8:0002",
@@ -28,8 +28,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}グ、ぐ、ぐぁぁぁ・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Gr... Grr... Graaaah...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_8:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} はぁ・・・はぁ・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Hah... Hah...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_8:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} おい、お前エディとかいったよな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, you. Eddy, was it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_8:0005",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}また、だんまりか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}The silent treatment again?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_8:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "一体何がどうなったか説明しろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tell me what the hell happened.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_8:0009",
@@ -118,8 +118,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}いいかげんにしろよな！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Cut it out already!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_8:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "人を勝手に化け物にしやがって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You went and turned me into a monster!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_8:0013",
@@ -138,8 +138,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}バケモノ、チガウ{br}オマエ、バイオファイター ダ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}NOT MONSTER.{br}YOU ARE BIOFIGHTER.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_8:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}どっちでもいいんだよ！{br}俺は、二度と化け物になるのは嫌だからな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I don't care which! I'm never turning into a monster again.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_8:0015",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ待っていろよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Wait for me, Ruma.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_8:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "必ずお前を助けるからな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll save you, I swear!{page}{end}",
+   "status": "done"
   }
  ]
 }

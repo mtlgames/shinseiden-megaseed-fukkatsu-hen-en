@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ベクターを全て倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat all Vectors{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} オマエラ・・ルマ・・・ヲ・・かえせ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You... give... Ruma... back...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0005",
@@ -58,8 +58,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}さすがだな・・・バイオファイター{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}Not bad... Biofighter.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ヴァリオラの奴がやられたはずだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "No wonder Variola got taken out.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}ボロボロだな・・・バイオファイター{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}You're a wreck... Biofighter.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ヴァリオラめ、こんな奴にやられたのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Variola, that fool. Beaten by a punk like this?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 妹は！・・・ルマはドコダ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} My sister! ...Where's... Ruma!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} 妹だと・・・知らんな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} Your sister...? Never heard of her.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 頼ム！ルマを・・返して・・くれ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Please! Give... Ruma... back!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0012",
@@ -128,8 +128,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}ふざけるな！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}Don't screw with me!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前は本当にあのバイオファイターか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Are you really that Biofighter?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺は・・ルマさえ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I only... want Ruma.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマさえ・・返してもらえれば・・いい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If I just... get Ruma back, that's enough.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0016",
@@ -168,8 +168,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}知らんな！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}Never heard of her!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "観念してこの世から消えろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Give up and vanish from this world!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0018",
@@ -188,8 +188,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こんなに・・俺が・・頼んでもか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Even when I'm... begging you like this!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0019",
@@ -198,8 +198,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}貴様、何様のつもりだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}Who the hell do you think you are, punk!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0020",
@@ -208,8 +208,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}ヴァリオラを倒したからといって{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}Just because you beat Variola,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "図に乗るな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "don't get cocky!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そんなに・・戦いたいのかよ！{pause}お前ら！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You want to fight... that badly!?{pause} You bastards!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0023",
@@ -238,8 +238,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} いきがるな、伝説もここで終わりだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} Don't act so tough. The legend ends here!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0024",
@@ -248,8 +248,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}やるな・・・バイオファイター{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}Not bad... Biofighter.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ベクターを倒せたらまた会おう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If you can beat the Vectors, we'll meet again.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0026",
@@ -268,8 +268,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・高速タイプノミューソルジャー{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}...HIGH-SPEED TYPE MU-SOLDIER.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "速度ニオイテ、ユウキヲ圧倒・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "OVERWHELMS YUKI IN SPEED...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキデハ反応デキナイ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "YUKI CANNOT REACT IN TIME.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0029",
@@ -298,8 +298,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ル、ルマ・・・待ってろ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} R-Ruma... Wait for me...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_1:0030",
@@ -308,8 +308,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   }
  ]
 }

@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ベクターを全て倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat all Vectors{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_1:0004",
@@ -48,8 +48,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}ふん、馬鹿どもめ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} {indent}Bah, you fools.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_1:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いい気になっていられるのは今だけじゃ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Enjoy your little triumph while it lasts.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_1:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ワシは仕上げに掛かるとしよう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I shall go and see to the finishing touches.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} く、こんな所で・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ngh, not in a place like this...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_1:0008",
@@ -88,8 +88,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_1:0009",
@@ -98,8 +98,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 後は頼んだぞ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I leave the rest to you...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} みんな・・・すまない・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Everyone... I'm sorry...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_1:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 奴等の力を甘く見たわ・・・ごめん{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} I underestimated them... Sorry.{page}{end}",
+   "status": "done"
   }
  ]
 }

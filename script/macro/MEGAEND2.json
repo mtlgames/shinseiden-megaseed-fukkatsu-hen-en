@@ -8,8 +8,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} このまま発進させろ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Launch it as is!{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0001",
@@ -18,8 +18,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{clear}{color:0E}オペレーター{color:0F}{nl} カウント再開します{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Operator{color:0F}{nl} Resuming countdown.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0002",
@@ -28,8 +28,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} おい、どうなってるんだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, what's going on?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0003",
@@ -38,8 +38,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} いい、このまま打ち上げるわ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} It's all right, we're launching now.{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}ちょっと待ってくれ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} {indent}Hold on a second.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "みんなは、大丈夫なのかよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Is everyone okay out there!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ユウキ！行けぇぇぇぇぇ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Yuki! Goooooo!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そして妹さんの敵を討て！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "And avenge your sister!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ゼグ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Zeg!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0009",
@@ -98,8 +98,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}早くするんだ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Hurry!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0010",
@@ -108,8 +108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ここも長くは持たない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We can't hold this place for long either.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 最後までダダこねないでよね！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Don't be a brat to the very end, okay!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お前ら・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You guys...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "すまない・・・絶対奴を倒すから{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry... I'll beat it, I swear.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0014",
@@ -148,8 +148,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} 環境チェック、重力以外ハ地球同様{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} ENVIRONMENT CHECK. SAME AS EARTH EXCEPT FOR GRAVITY.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} そうか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Okay...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0016",
@@ -168,8 +168,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} 正体不明ノ物体接近！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} UNIDENTIFIED OBJECT APPROACHING!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お、お前は！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Y-You're...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0018",
@@ -188,8 +188,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} ようこそ、お待ちしておりました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} Welcome. We have been waiting for you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0019",
@@ -208,8 +208,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} こちらへ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} This way, please.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} おい、なんでお前がここにいるんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, what are you doing here?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0022",
@@ -228,8 +228,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}あなたが言っているのはＮｏ１３の{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}You must be referring{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "事ですね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "to No. 13.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} Ｎｏ１３？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} No. 13?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0025",
@@ -258,8 +258,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}はい、私はＮｏ４６{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}Yes. I am No. 46.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "Ｎｏ１３は戦闘中心に設定されていた旧型{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "No. 13 was an older model, configured mainly for combat.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0027",
@@ -288,8 +288,8 @@
    "speaker": "ブレスオーＮｏ４６",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオーＮｏ４６{color:0F}{nl} {indent}メイザース様がお待ちです{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O No. 46{color:0F}{nl} {indent}Meysarth-sama is waiting for you.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こちらへ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This way, please.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0030",
@@ -308,8 +308,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}選択の余地はなさそうだな・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Doesn't look like I've got a choice...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しかたないか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Guess I'll have to...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0032",
@@ -328,8 +328,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}よく来たな、メガシード{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}You have come, Megaseed.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0033",
@@ -338,8 +338,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お前はなぜ俺達を消そうとする{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Why are you trying to erase us?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0034",
@@ -348,8 +348,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}それは我の造りし秩序あるこの世界を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Because you disturb this world of order{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "乱すからだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "that I created.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0036",
@@ -368,8 +368,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ふざけんな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Don't give me that crap.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0037",
@@ -378,8 +378,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "てめぇ神様にでもなったつもりか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You think you're God now or something!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0038",
@@ -388,8 +388,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}そう、我は創造主{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Yes, I am the creator.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0039",
@@ -398,8 +398,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "一度滅んだこの世界を再び再生した{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This world perished once, and I gave it life again.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0040",
@@ -408,8 +408,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} 神と呼ばずに何と呼ぶ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} What would you call me, if not God!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0041",
@@ -418,8 +418,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}決まってんだろ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}That's easy.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0042",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "機械野郎だよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "A damn machine!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0043",
@@ -438,8 +438,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}愚か者！まだわからぬか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Fool! Do you still not understand?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0044",
@@ -448,8 +448,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "貴様の存在自体が{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Your very existence is{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0045",
@@ -458,8 +458,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この世界を乱す元凶だということを{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the root of all that disturbs this world.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0046",
@@ -468,8 +468,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ああ、わからないね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Nope, I don't get it.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0047",
@@ -478,8 +478,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前は自分に都合がいいように{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "All you did was make a world{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0048",
@@ -488,8 +488,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "世界を造り出しただけだろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "that's convenient for you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0049",
@@ -498,8 +498,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そして俺の中に眠るメガシードは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}And the Megaseed sleeping inside me{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0050",
@@ -508,8 +508,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "完全な生命体{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is a complete life-form.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0051",
@@ -518,8 +518,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お前に操られることがない本物だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}It's real, and you can't control it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0052",
@@ -528,8 +528,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}だからお前は俺を消そうとする{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}That's why you're trying to erase me.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0053",
@@ -538,8 +538,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ちがうか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Am I wrong!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0054",
@@ -548,8 +548,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}メガシードを手に入れた愚かなる者どもの{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}The fools who gain the Megaseed{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0055",
@@ -558,8 +558,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "末路は決まっている{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "can meet only one end.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0056",
@@ -568,8 +568,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}それは破滅だ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Ruin!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0057",
@@ -578,8 +578,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "過去の過ちを繰り返すだけだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "They only repeat the errors of the past.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0058",
@@ -588,8 +588,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ごちゃごちゃとうるせぇ野郎だ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Man, you just go on and on.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0059",
@@ -598,8 +598,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "誰もお前に頼んじゃいねぇんだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Nobody asked you to do any of this.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0060",
@@ -608,8 +608,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}我を滅ぼすとこの世界は崩壊する{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Destroy me, and this world will collapse.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0061",
@@ -618,8 +618,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それでもなお我と戦うというのか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Would you fight me even so,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0062",
@@ -628,8 +628,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシードよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Megaseed?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0063",
@@ -638,8 +638,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ああ、俺には関係ないね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Yeah. That's got nothing to do with me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0064",
@@ -648,8 +648,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}この世界がどうなるかなんて{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What's gonna happen to this world,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0065",
@@ -658,8 +658,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "誰にもわからないからな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "nobody knows that.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0066",
@@ -668,8 +668,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ただひとつ言えることは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}There's just one thing I can tell you.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0067",
@@ -678,8 +678,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前みたいな機械野郎に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm not letting a damn machine like you{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0068",
@@ -688,8 +688,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "支配はさせないってことだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "rule over us!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0069",
@@ -698,8 +698,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}愚かな・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Fool...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0070",
@@ -708,8 +708,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "退廃の時に身を委ねるのも良かろう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Then abandon yourself to an age of decay, if you will.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0071",
@@ -718,8 +718,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}Ｎｏ４６、この愚かな者に天罰を与えよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}No. 46, deliver divine punishment upon this fool!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND2:0072",
@@ -728,8 +728,8 @@
    "speaker": "ブレスオーＮｏ４６",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオーＮｏ４６{color:0F}{nl} 了解しました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O No. 46{color:0F}{nl} Understood.{page}{end}",
+   "status": "done"
   }
  ]
 }

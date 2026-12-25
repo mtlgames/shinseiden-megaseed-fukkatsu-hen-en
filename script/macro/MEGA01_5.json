@@ -8,8 +8,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0001",
@@ -18,8 +18,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} どうしてこんなことに！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} How did it come to this!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0002",
@@ -28,8 +28,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お、お前！{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Y-You!{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "おい、どういうことだ、説明しろ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, what's going on!? Explain!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺の体はどうなった！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What happened to my body!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマはどこに！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Where's Ruma!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0006",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "　・{br}　・{br}　・{br}メガシード、発動確認{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": " ...{br}MEGASEED ACTIVATION CONFIRMED.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0008",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイター登録・・Ｎｏ.１３{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "BIOFIGHTER REGISTERED... NO. 13{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お、お前！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Y-You!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "言え、俺に何をした！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Talk! What did you do to me!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0012",
@@ -128,8 +128,8 @@
    "speaker": "ロボット",
    "box": "dialogue",
    "jp": "{color:0E}ロボット{color:0F}{nl} {indent}・・我ガ名ハ、エディ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Robot{color:0F}{nl} {indent}...MY NAME IS EDDY.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "　・{br}　・{br}オ前ハ 完全ナル生命体 ニ　再生サレ{br}バイオファイター ニナッタ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": " ...YOU WERE REGENERATED AS A COMPLETE LIFE-FORM. YOU ARE NOW A BIOFIGHTER.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}バ、バイオファイター・・・{br}な、なにを言ってる{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}B-Biofighter...? W-What are you talking about?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "冗談だろ・・・元に戻せよ、な！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're kidding, right...? Change me back, come on!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0016",
@@ -188,8 +188,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい、どういうことだよ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Hey, what the hell is this!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺の体はどうなったんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What happened to my body!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0020",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}こ、こんなことってあるかよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}H-How can this be happening!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺がなにをしたっていうんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What did I ever do to deserve this!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0024",
@@ -268,8 +268,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 元に戻る方法はないのかよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Isn't there any way to change back!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0027",
@@ -298,8 +298,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}小僧、変身を解いたのか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}So you've undone your transformation, boy?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まずいね・・・覚醒しつつある{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is bad... He's starting to awaken.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0031",
@@ -318,8 +318,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}てめぇは！{br}ルマをどこにやった化け物！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You bastard! What did you do with Ruma, you monster!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0032",
@@ -328,8 +328,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}私の名はヴァリオラ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}My name is Variola.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "化け物だなんて、失礼なボウヤだね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Calling me a monster? What a rude boy you are.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0034",
@@ -348,8 +348,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}うるせぇ！化け物の名前なんて聞いてねぇ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Shut up! I didn't ask for a monster's name!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマを、妹を返せ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Give me back Ruma! Give me back my sister!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0036",
@@ -368,8 +368,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}うるさい奴だね、黙りな！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}You're a noisy one. Shut your mouth!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0037",
@@ -378,8 +378,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我らの脅威となる前に殺してあげるよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll do you a favor and kill you before you become a threat to us.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0038",
@@ -388,8 +388,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} ランドベクター！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} Land Vectors!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0039",
@@ -398,8 +398,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ル・・ルマ・・・一体・・・なにが{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ru... Ruma... What happened?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0040",
@@ -408,8 +408,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・俺はルマを探していて・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}...I was looking for Ruma, and then...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0041",
@@ -418,8 +418,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お、お前は・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Y-You're...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0042",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "{pause}じゃ、あの怪物は・・・・！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{pause}Then that monster was...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0043",
@@ -438,8 +438,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な！何だ、この手！！{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W-What!? What's with this hand!?{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0044",
@@ -448,8 +448,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "手が・・・{pause}足が{pause}、俺の体はどうなった！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "My hands...{pause} My legs{pause}... What happened to my body!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0045",
@@ -478,8 +478,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}いったい何が{pause}、俺が、俺じゃない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What the hell{pause}... I'm... I'm not me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0048",
@@ -488,8 +488,8 @@
    "speaker": "ロボット",
    "box": "dialogue",
    "jp": "{color:0E}ロボット{color:0F}{nl} {indent}メガシード、発動確認{br}・{br}・{br}・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Robot{color:0F}{nl} {indent}MEGASEED ACTIVATION CONFIRMED...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0049",
@@ -498,8 +498,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイター登録{br}・{br}・{br}Ｎｏ.１３{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "BIOFIGHTER REGISTERED... NO. 13{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0050",
@@ -508,8 +508,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お、お前！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Y-You!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0051",
@@ -518,8 +518,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そうだ、俺に何をした！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That's right! What did you do to me!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0052",
@@ -528,8 +528,8 @@
    "speaker": "ロボット",
    "box": "dialogue",
    "jp": "{color:0E}ロボット{color:0F}{nl} {indent}・・我ガ名ハ、エディ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Robot{color:0F}{nl} {indent}...MY NAME IS EDDY.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0053",
@@ -538,8 +538,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{br}・{br}オ前ハ 完全ナル生命体 ニ　再生サレ{br}バイオファイター ニナッタ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...YOU WERE REGENERATED AS A COMPLETE LIFE-FORM. YOU ARE NOW A BIOFIGHTER.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0054",
@@ -548,8 +548,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}バ、バイオファイター・・・{br}な、なにを言ってる{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}B-Biofighter...? W-What are you talking about?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0055",
@@ -558,8 +558,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "冗談だろ・・・元に戻せよ、な！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're kidding, right...? Change me back, come on!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0056",
@@ -588,8 +588,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい、なんとかしろ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Hey, do something about this!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0059",
@@ -598,8 +598,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺の体はどうなったんだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What the hell happened to my body!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0060",
@@ -628,8 +628,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}こ、こんなことってあるかよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}H-How can this be happening!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0063",
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺がなにをしたっていうんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What did I ever do to deserve this!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0064",
@@ -668,8 +668,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 元に戻る方法はないのかよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Isn't there any way to change back!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0067",
@@ -698,8 +698,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}じゃ、俺はずっとこの姿のままなのか！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}So I'm stuck looking like this forever!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0070",
@@ -708,8 +708,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "何か言えよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Say something!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0071",
@@ -718,8 +718,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・意識ヲ集中シ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}...FOCUS YOUR MIND.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0072",
@@ -728,8 +728,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{br}元ノ姿ヲ イメージセヨ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": ".{br}PICTURE YOUR ORIGINAL FORM.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0073",
@@ -738,8 +738,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} どうなるんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What'll happen?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0074",
@@ -768,8 +768,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ちっ、やればいいんだろ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Tch, I've just gotta do it, right!?{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0077",
@@ -778,8 +778,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "{pause}やれば！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{pause}Then I'll do it!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0078",
@@ -788,8 +788,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・・戻った{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}...I changed back.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0079",
@@ -798,8 +798,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・俺の手だ{pause}・・・俺の体だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...It's my hand{pause}... It's my body!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0080",
@@ -828,8 +828,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そうだよ、これが俺だよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Yeah, that's right. This is me.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0083",
@@ -838,8 +838,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "化け物なんかじゃなくて人間だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm not some monster. I'm human.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0084",
@@ -868,8 +868,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}小僧、変身を解いたのか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}So you've undone your transformation, boy?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0087",
@@ -878,8 +878,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まずいね・・・覚醒しつつある{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is bad... He's starting to awaken.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0088",
@@ -888,8 +888,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ば、化け物！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} M-Monster!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0089",
@@ -898,8 +898,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}失礼なボウヤだね、私の名はヴァリオラ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}What a rude boy you are. My name is Variola.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0090",
@@ -908,8 +908,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今度こそ息の根を止めてあげるよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This time I'll finish you off for good.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0091",
@@ -918,8 +918,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そうか・・・思い出した{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Right... Now I remember.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0092",
@@ -928,8 +928,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前がルマを・・・妹を返せ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You took Ruma... Give me back my sister!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0093",
@@ -938,8 +938,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}うるさい奴だね、黙りな！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}You're a noisy one. Shut your mouth!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0094",
@@ -948,8 +948,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我らの脅威となる前に殺してあげるよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll do you a favor and kill you before you become a threat to us.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0095",
@@ -958,8 +958,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} ランドベクター！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} Land Vectors!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0096",
@@ -968,8 +968,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}変身を解いたのはミスだね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}Undoing your transformation was a mistake.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0097",
@@ -978,8 +978,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いいざまだ、このままなぶり殺してやりな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Look at the state of you! Beat him to death, nice and slow.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0098",
@@ -988,8 +988,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}変身拒否反応{br}・{br}確認{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}TRANSFORMATION REJECTION RESPONSE... CONFIRMED.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0099",
@@ -998,8 +998,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "生命維持{br}・{br}・{br}危険{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "LIFE SUPPORT... AT RISK.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0100",
@@ -1008,8 +1008,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "変身ノ必要性{br}・{br}・{br}有リ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "NEED FOR TRANSFORMATION... PRESENT.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0101",
@@ -1018,8 +1018,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な・・・なに言ってんだよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W-What are you talking about?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0102",
@@ -1028,8 +1028,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "変身だと・・・俺は・・・人間だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Transform...? I'm... human!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0103",
@@ -1038,8 +1038,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}ふははは、どうした{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}Fwa-ha-ha-ha! What's wrong?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0104",
@@ -1048,8 +1048,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "遠慮することない、変身してみな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Don't hold back. Go on, transform!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0105",
@@ -1058,8 +1058,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}うるせぇ・・・言ったはずだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Shut up... I already told you.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0106",
@@ -1068,8 +1068,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺は・・・{pause}俺は{pause}人間なんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm...{pause} I'm{pause} human.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0107",
@@ -1078,8 +1078,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お前ら・・化け物と一緒に・・すんな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Don't lump me in... with you monsters...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0108",
@@ -1088,8 +1088,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}口が減らないボウヤだね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}You've got quite the mouth on you, boy.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0109",
@@ -1098,8 +1098,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まぁいい、伝説なんてこんなものさ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Oh well. That's all legends ever amount to.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0110",
@@ -1108,8 +1108,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} とどめを刺して、娘を連れ帰るよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} Finish him off, then we're taking the girl back!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0111",
@@ -1118,8 +1118,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・ルマ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}...Ruma...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0112",
@@ -1128,8 +1128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "やっぱり・・こいつらが・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "So it really was... them...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0113",
@@ -1138,8 +1138,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}ふ、たいしたことなかったね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}Hmph, he wasn't much after all.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0114",
@@ -1148,8 +1148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まぁ、あの娘は利用価値がありそうだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Still, that girl looks like she'll have her uses.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0115",
@@ -1158,8 +1158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ゆ・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You'll...{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0116",
@@ -1168,8 +1168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ゆるさねぇ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You'll pay for this...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0117",
@@ -1178,8 +1178,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}変身しないお前が{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}As long as you don't transform,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0118",
@@ -1188,8 +1188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "何を言っても無駄なんだよ、あきらめな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "nothing you say matters. Give it up!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0119",
@@ -1198,8 +1198,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}強制変身モードへシフト{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}SHIFTING TO FORCED TRANSFORMATION MODE.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0120",
@@ -1208,8 +1208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "変身対象者・・・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "TRANSFORMATION SUBJECT...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0121",
@@ -1218,8 +1218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "キーワード確認{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "KEYWORD CONFIRMED.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0122",
@@ -1228,8 +1228,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} なにするつもり！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} What are you up to!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0123",
@@ -1238,8 +1238,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} イーデンゴー！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} EDEN GO!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0124",
@@ -1248,8 +1248,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ヴァリオラ{color:0F}{nl} {indent}こいつ！変身したの！{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Variola{color:0F}{nl} {indent}He... He transformed!?{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0125",
@@ -1258,8 +1258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まずいね、お前達ひくんだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is bad. Fall back, all of you!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0126",
@@ -1268,8 +1268,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ・・・・・{br}・・ル、ルマ、ドコニ・・・ルマ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ruma...{br}R-Ruma, where... Ruma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0127",
@@ -1278,8 +1278,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}黙りな！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}Shut your mouth!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0128",
@@ -1288,8 +1288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "誰が教えるかい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Who'd ever tell you!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0129",
@@ -1298,8 +1298,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}どうした、バイオファイター{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}What's wrong, Biofighter?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0130",
@@ -1308,8 +1308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "教えてほしければ、実力で来な{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If you want to know, come and force it out of me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0131",
@@ -1318,8 +1318,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}お前が伝説どおりか確かめてやる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}I'll see for myself if you live up to the legend.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0132",
@@ -1328,8 +1328,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} グォォォォォ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Grrraaah!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA01_5:0133",

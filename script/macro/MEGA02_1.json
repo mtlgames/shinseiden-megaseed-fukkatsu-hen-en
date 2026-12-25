@@ -8,8 +8,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}ユウキ君！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Yuki-kun!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0001",
@@ -18,8 +18,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} こんな所にいて、心配したのよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} So this is where you were. I was worried.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0002",
@@ -28,8 +28,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なんだ、ミユか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Oh, it's just you, Miyu.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0003",
@@ -38,8 +38,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} 大丈夫だったの？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Were you all right?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} な、なにが・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} W-What do you mean...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0005",
@@ -58,8 +58,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}なにがって、ユウキ君あの後{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}What do I mean? Yuki-kun, after that,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いなくなっちゃったから・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "you just disappeared...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ああ、なんでもない・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Oh, it's nothing...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・大丈夫・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm fine...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0009",
@@ -98,8 +98,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} ルマちゃんは、一緒じゃないの？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Isn't Ruma-chan with you?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}え{pause}・・・ルマ・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Huh?{pause} ...Ruma...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あ、あいつなら出かけて・・いないよ・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sh-She went out... She's not here.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0012",
@@ -128,8 +128,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}そう・・・あの爆発が起きてから{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}I see... Ever since that explosion,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "変な事件が起きてるから心配してたの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "there have been strange incidents, so I was worried.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 変な事件？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Strange incidents?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0015",
@@ -158,8 +158,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}そう、怪物が出たって・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Yes, they say a monster appeared...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "確か・・狼の姿をして人を襲うんですって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I think... it looks like a wolf, and it attacks people.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} その事件って、どこで起きてる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Where are these incidents happening!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0018",
@@ -188,8 +188,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}え、森林公園らしい・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Huh? In Forest Park, I think...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・けど・・・・なぜ？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But... why?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0020",
@@ -208,8 +208,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そうか・・・{pause}森林公園・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I see...{pause} Forest Park...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だったら、ルマが居るかもしれないな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Then Ruma might be there.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0022",
@@ -228,8 +228,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}あ、ユウキ君！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Oh, Yuki-kun!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今は立入禁止で近寄れないわ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's off-limits now! You can't get near it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0024",
@@ -248,8 +248,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} もう、この間の爆発から何か変ね・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Oh, honestly... Something's been strange ever since that explosion...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}なんだよ・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What the hell...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・・・誰もいない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "There's nobody here.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0027",
@@ -278,8 +278,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お前！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "おい、今までどこに行ってたんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, where have you been all this time!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0029",
@@ -308,8 +308,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}うわぁぁぁぁぁぁ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Uwaaaah!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "く{wait:1700}、来るなっ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "S{wait:1700}-Stay back!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0032",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "{wait:0C00}近寄るな！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{wait:0C00}Don't come near me!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0033",
@@ -348,8 +348,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 銃声！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} A gunshot!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0035",
@@ -358,8 +358,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} おい、大丈夫か！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, are you okay!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0036",
@@ -368,8 +368,8 @@
    "speaker": "警官",
    "box": "dialogue",
    "jp": "{color:0E}警官{color:0F}{nl} ・・・う・・・うん・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Policeman{color:0F}{nl} ...Ngh... Uhh...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0037",
@@ -378,8 +378,8 @@
    "speaker": "警官",
    "box": "dialogue",
    "jp": "{color:0E}警官{color:0F}{nl} {indent}や、奴に{pause}・・・み、みんな・・{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Policeman{color:0F}{nl} {indent}I-It got{pause}... e-everyone...{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "狼の顔した{pause}・・・化け物に・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It had a wolf's face{pause}... a monster...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0039",
@@ -398,8 +398,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ちょ、ちょっと待て！{pause}しっかりしろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}H-Hold on!{pause} Stay with me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0040",
@@ -418,8 +418,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こ、これって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} I-Is this...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0042",
@@ -428,8 +428,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}おい！{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Hey!{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0043",
@@ -438,8 +438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前、そこでなにしてる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You there. What are you doing?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0044",
@@ -448,8 +448,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あ、あんた誰だよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W-Who are you?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0045",
@@ -458,8 +458,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺は・・・この人が倒れてたから・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I just... This guy was lying here, so...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0046",
@@ -478,8 +478,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 疑ってるのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You think I did it!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0048",
@@ -498,8 +498,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 俺は、今来たばかりで関係ない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} I only just got here! It's got nothing to do with me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0050",
@@ -508,8 +508,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}見たところ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}From what I can see...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0051",
@@ -518,8 +518,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前しかいないこの状況で関係ないって？{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "you're the only one here. And it's got nothing to do with you?{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0052",
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ここは立入禁止のはずだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This place is supposed to be off-limits.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0053",
@@ -538,8 +538,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そ、それは・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W-Well, that's...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0054",
@@ -548,8 +548,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} じゃ、なぜここに？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} Then why are you here?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0055",
@@ -558,8 +558,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あ、あんたはどうなんだよ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W-What about you!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0056",
@@ -568,8 +568,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そんな、あやしいカッコして！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Running around in that shady getup!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0057",
@@ -578,8 +578,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}この制服は・・・・・まぁ・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}This uniform is... well...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0058",
@@ -588,8 +588,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・とにかく、俺はいいんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Anyway, I'm allowed to be here.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0059",
@@ -598,8 +598,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なに勝手なこと言ってんだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Says who!? You can't just decide that!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0060",
@@ -608,8 +608,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}俺が質問している！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}I'm the one asking the questions!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0061",
@@ -618,8 +618,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前はなぜ、ここにいる！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Why are you here!?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0062",
@@ -628,8 +628,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "答えろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Answer me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0063",
@@ -638,8 +638,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なんであんたに説明する必要がある！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Why should I have to explain myself to you!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0064",
@@ -648,8 +648,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}いちいち細かい奴だな{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}You do like to quibble, don't you?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0065",
@@ -658,8 +658,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いいか、俺はこの事件を追ってだな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Listen. I'm on this case, you see, and...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0066",
@@ -668,8 +668,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}事件を追っているって・・・{pause}{br}そのカッコじゃ刑事には・・・・・{br}見えないな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You're on this case...?{pause}{br}In that getup, you sure don't look like a detective...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0067",
@@ -678,8 +678,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}と{pause}、とにかく、第一発見者はお前だろ{pause}{br}隠し事すると、後が辛いぞ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}A{pause}-Anyway, you're the one who found him, right?{pause}{br}Hide something now and you'll regret it later.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0068",
@@ -688,8 +688,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ったく、近くで銃声が聞こえて・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Man... I heard a gunshot nearby...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0069",
@@ -698,8 +698,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だから来たんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That's why I came!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0070",
@@ -708,8 +708,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 言っておくけど俺じゃないからな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Just so you know, it wasn't me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0071",
@@ -718,8 +718,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} そうか・・・間に合わなかったか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} I see... So I didn't make it in time...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0072",
@@ -728,8 +728,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 疑うのかよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You don't believe me!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0073",
@@ -738,8 +738,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}わかった、とりあえず信じよう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}All right. I'll believe you for now.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0074",
@@ -748,8 +748,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} とりあえずって、信じてないのかよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} For now? So you don't believe me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0075",
@@ -758,8 +758,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}ここは俺が説明する{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}I'll do the explaining here.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0076",
@@ -768,8 +768,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前がいるとめんどうだからな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Having you around would only complicate things.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0077",
@@ -778,8 +778,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ったく！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Man!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0078",
@@ -788,8 +788,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なんなんだ、あいつ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What the hell's his problem!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0079",
@@ -798,8 +798,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あ！{pause}お前！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ah!{pause} You!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0080",
@@ -808,8 +808,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ったく！どこいってたんだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Man! Where did you run off to!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0081",
@@ -828,8 +828,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} いいか、お前が途中で居なく{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Listen, when you go and disappear on me--{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0083",
@@ -848,8 +848,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} いたぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} There it is!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0085",
@@ -858,8 +858,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こ、こいつこんな奴等連れて来て！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Th-This thing brought these guys with it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0086",
@@ -868,8 +868,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ま、いいや{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ah, whatever.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0087",
@@ -878,8 +878,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺もこいつらに用があるからな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I've got business with these guys, too.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0088",
@@ -888,8 +888,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}き、貴様は！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} {indent}Y-You're...!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0089",
@@ -898,8 +898,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつも一緒に始末しろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Get rid of this one, too!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0090",
@@ -908,8 +908,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}これだけの数だ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} {indent}With this many of us,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0091",
@@ -918,8 +918,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "変身前に殺してやる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we'll kill you before you can transform!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0092",
@@ -928,8 +928,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}なぁ、頼む！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} {indent}Look, I'm begging you!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0093",
@@ -938,8 +938,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "妹を返してくれ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Give me back my sister!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0094",
@@ -948,8 +948,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} 黙れ！おとなしく消されろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} Silence! Stand still and be erased!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0095",
@@ -958,8 +958,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}変身セヨ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}TRANSFORM.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0096",
@@ -968,8 +968,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイター ニ ナルノダ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "BECOME A BIOFIGHTER.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0097",
@@ -978,8 +978,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ふざけろ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Screw that!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0098",
@@ -988,8 +988,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "誰があんな化け物に！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Like I'd ever turn into that monster!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0099",
@@ -998,8 +998,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} 今のうちだ、消せ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} Now's our chance. Erase him!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0100",
@@ -1008,8 +1008,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} はっ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} Yes, sir!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0101",
@@ -1018,8 +1018,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}メガシード保存事項、ＤＮＡ保存最優先{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}MEGASEED PRESERVATION CLAUSE: DNA PRESERVATION IS TOP PRIORITY.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0102",
@@ -1028,8 +1028,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "強制変身モード開始{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "STARTING FORCED TRANSFORMATION MODE.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0103",
@@ -1038,8 +1038,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} て、てめえ！なにするつもりだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Y-You bastard! What are you trying to do!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0104",
@@ -1048,8 +1048,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} メガシード保持者ト認識{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} RECOGNIZED AS MEGASEED HOLDER.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0105",
@@ -1058,8 +1058,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} や、やめろぉぉぉぉぉぉ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} S-Stooooop!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0106",
@@ -1068,8 +1068,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} イーデンゴー！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} EDEN GO!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0107",
@@ -1078,8 +1078,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} うぉぉぉぉぉぉ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} Raaaaah!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0108",
@@ -1088,8 +1088,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ランドベクター{color:0F}{nl} し、しまった{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Land Vector{color:0F}{nl} D-Damn it!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0109",
@@ -1098,8 +1098,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} グォォォォォォォォ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} Grrraaah!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0110",
@@ -1108,8 +1108,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ランドベクター{color:0F}{nl} {indent}こうなっては仕方がない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Land Vector{color:0F}{nl} {indent}Now we have no choice.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_1:0111",
@@ -1118,8 +1118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我々だけでこいつを消すんだ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We'll erase him by ourselves!!{page}{end}",
+   "status": "done"
   }
  ]
 }

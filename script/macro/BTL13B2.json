@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 アルマを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Alma{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒された場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0004",
@@ -48,8 +48,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}ふはははは無駄なこと{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Fwa-ha-ha-ha! It is useless.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前たちに勝ち目などないわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You have no chance of winning.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}やめろ！やめるんだルマ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Stop! Stop it, Ruma!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前と戦うなんてできない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I can't fight you!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0008",
@@ -88,8 +88,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}なにを言っている{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}What are you saying?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "わたしはアルマだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I am Alma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} やめてくれルマ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Please stop, Ruma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0011",
@@ -118,8 +118,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}えーい、うるさい奴だ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Enough! What a noisy one you are.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それ以上愚ろうすることはゆるさん{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I will not allow you to mock me any further.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} やるしかないのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Do I have no choice but to fight!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} うわぁぁぁぁ・・・ル・・ルマァァァァ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Uwaaaah... R-Rumaaaaa!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0015",
@@ -158,8 +158,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}・・やめろ・・これはもう私のモノだ・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}...Stop... This is mine now...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "やめろぉぉぉぉぉ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Stoooop!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こ、ここまで来て・・・ルマ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} W-We came this far... Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0018",
@@ -188,8 +188,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0019",
@@ -198,8 +198,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} く、力が・・・俺では力になれないのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Ngh, my strength... Am I no help at all?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0020",
@@ -208,8 +208,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... The rest is up to you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13B2:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 信じてる・・・絶対・・・勝つって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} I believe... you'll win... for sure...{page}{end}",
+   "status": "done"
   }
  ]
 }

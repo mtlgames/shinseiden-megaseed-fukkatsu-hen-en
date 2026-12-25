@@ -8,8 +8,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} な、何だ、これはっ？！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} W-What the hell is this!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0001",
@@ -18,8 +18,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}これは、一体・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}What in the...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "壊滅じゃないか、みんなは無事なのか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The place is wiped out. Is everyone safe?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sei!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "一体なにがあったの？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What on earth happened?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0005",
@@ -58,8 +58,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 今ごろ来てもジーン本部は終わりだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} You're too late. GENE Headquarters is finished.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイ、あなた、なにいってるの{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sei, what are you saying?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "どうして本部が{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Why is Headquarters...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0008",
@@ -88,8 +88,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ふはははは、俺がやったのさ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Fwa-ha-ha-ha! I'm the one who did it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0010",
@@ -108,8 +108,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ここでお前たちも終わりだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} And this is the end for you, too!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイどうしちゃったの！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei, what's gotten into you!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} セイ、お前操られているのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sei, are you being controlled?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} よくやったわ、セイ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Simply marvelous work, Sei.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お、お前はミン！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Y-You're Min!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイに何をしたの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} What did you do to Sei?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}何をした？{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}What did I do?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ふ、セイ君は我々の仲間になったのよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Hmph, Sei-kun has simply become one of us, darling.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0018",
@@ -188,8 +188,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}そ、そんなの嘘よ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}T-That's a lie!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あんた達に操られているだけだわ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You people are just controlling him!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0020",
@@ -208,8 +208,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}信じるも、信じないも勝手よ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Believe it or don't, darling, as you please.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "やっておしまい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Now, finish them off!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0022",
@@ -228,8 +228,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} はい、ミン様{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yes, Min-sama.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0023",
@@ -238,8 +238,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} おい、ふざけるな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, cut the crap.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 操られているの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} He's being controlled.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0025",
@@ -258,8 +258,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}やるしかないな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}We'll just have to fight.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B2:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そうしなくてはこちらがやられる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If we don't, we're the ones who'll go down.{page}{end}",
+   "status": "done"
   }
  ]
 }

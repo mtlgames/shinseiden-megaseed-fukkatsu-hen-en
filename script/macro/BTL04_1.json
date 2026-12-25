@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ベクターを全て倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat all Vectors{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0004",
@@ -48,8 +48,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}ターゲット再確認・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}RECONFIRMING TARGET...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "データ照合・・エラー{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "DATA COMPARISON... ERROR.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0006",
@@ -68,8 +68,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}どうしたのですか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} {indent}What is the matter!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} ターゲット、バイオファイター再確認{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} TARGET: BIOFIGHTER. RECONFIRMING.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0008",
@@ -88,8 +88,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}形態変化が起きないうちに早く始末を！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} {indent}Finish them quickly, before a form change occurs!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0009",
@@ -98,8 +98,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} ターゲットデータ収集モード、シフト{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} SHIFTING TO TARGET DATA COLLECTION MODE.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}えーい{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} {indent}Bah!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "貴様がやらぬならワシが始末してくれる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If you will not do it, then I shall finish them myself!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0012",
@@ -128,8 +128,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}貴様、なにをする！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} {indent}You! What are you doing!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつ故障しおったか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Has this thing broken down?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0014",
@@ -148,8 +148,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} データ収集、障害排除{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} COLLECTING DATA. ELIMINATING OBSTACLE.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0015",
@@ -158,8 +158,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} き、貴様{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} Y-You...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0016",
@@ -168,8 +168,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} ガ・・・ガガ・・システム・・エラー{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} BZZT... B-BZZT... SYSTEM... ERROR.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0017",
@@ -178,8 +178,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} 貴様・・・まさか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} You... It cannot be...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0018",
@@ -188,8 +188,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} リ・・・リカバー{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} RE... RECOVER.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0019",
@@ -198,8 +198,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 大丈夫か！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Are you all right!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0020",
@@ -208,8 +208,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} お前ら！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} It's you two!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ハァイ！間に合ったみたいね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Hiii! Looks like we made it in time.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0022",
@@ -228,8 +228,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ついに完成したんだな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} So it's finally finished.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0023",
@@ -238,8 +238,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ああ、やっとロールアウトしてな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yeah, it rolled out at long last.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} その格好って{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What's that you're wearing?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0025",
@@ -258,8 +258,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}これか、対ミューソルジャー用戦闘強化服{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}This? It's powered combat armor for fighting Mu-Soldiers.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシン・スーツだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The Machine Suit!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0027",
@@ -278,8 +278,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}ふん、邪魔をしおって{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} {indent}Bah! Meddlesome fools.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これ以上ここに居ても仕方がない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "There is no use in staying here any longer.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ワシは引き上げるとしよう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I believe I shall withdraw.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0030",
@@ -308,8 +308,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 俺には無理だ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} I can't do this...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0031",
@@ -318,8 +318,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0032",
@@ -328,8 +328,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 後は頼んだぞ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I leave the rest to you...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0033",
@@ -338,8 +338,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} みんな・・・すまない・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Everyone... I'm sorry...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_1:0034",
@@ -348,8 +348,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} そんな・・・あたし・・・まだ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} No... I'm... not done yet...{page}{end}",
+   "status": "done"
   }
  ]
 }

@@ -8,8 +8,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}どうだ、ミューソルジャーでも最速を誇る{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}How's that!? The fastest speed of all the Mu-Soldiers,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "このクロイツフェルト自慢のスピードは！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the pride and joy of yours truly, Kreuzfeld!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0002",
@@ -28,8 +28,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こ・・こいつ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Th-This guy!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0003",
@@ -38,8 +38,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}わかるか、スピードがちがうんだよ！{pause}{br}スピードが！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}Get it? It's the speed that sets us apart!{pause}{br}The speed!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0004",
@@ -48,8 +48,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}さすがのバイオファイターでも{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}Not even a mighty Biofighter{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺様自慢のスピードにはついてこれまい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "can keep up with the speed that's yours truly's pride and joy!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こ・・こいつ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Th-This guy!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0007",
@@ -78,8 +78,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}わかるか、スピードがちがうんだよ！{pause}{br}スピードが！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}Get it? It's the speed that sets us apart!{pause}{br}The speed!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・くっ・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Ngh...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0009",
@@ -98,8 +98,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} お前の力はそんなものか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} Is that all the power you've got!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0010",
@@ -108,8 +108,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} どうした、バ・イ・オ・ファイターさんよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} What's wrong, Mr. Bi-o-fighter?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺を・・・{pause}その名で呼ぶな・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Don't call me...{pause} by that name...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺は・・・ユウキ{pause}・・・人間だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm Yuki{pause}... I'm human!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0013",
@@ -138,8 +138,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}ちっ、しぶとい奴だ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}Tch, you're one stubborn punk.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前を消せば俺も三軍将の仲間入りだぜ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Once I erase you, I get to join the Three Generals!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0015",
@@ -158,8 +158,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}おっと、４匹だから・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}Whoops, that'd make four of us, so...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "四天王か・・・・・・悪くないな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the Four Heavenly Kings, huh? Not bad.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}なにしに・・・来た！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What did you... come here for!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0018",
@@ -188,8 +188,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} ・・・ユウキ・・・・逃ゲロ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} ...YUKI... RUN.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Hey!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0020",
@@ -208,8 +208,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{clear}{color:0E}クロイツフェルト{color:0F}{nl} {indent}・・・・何のまねだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Kreuzfeld{color:0F}{nl} {indent}...What do you think you're doing?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0021",
@@ -218,8 +218,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}笑わせてくれるぜ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}Don't make me laugh!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そんなちゃちな攻撃が通用するかよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You think a puny attack like that's gonna work!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0023",
@@ -238,8 +238,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} ・・・ユウキ・・・・ハヤク{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} ...YUKI... HURRY.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0024",
@@ -248,8 +248,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} どけ、後でゆっくりと始末してやる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} Move! I'll take my time finishing you off later!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} エディ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Eddy!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0026",
@@ -268,8 +268,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}無駄だってことがわかんねぇ奴だな！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}You just don't get that it's useless, do you!?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "手間かけさせるんじゃねぇ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Quit wasting my time!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} やめろ、やめてくれ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Stop! Please, stop it!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0029",
@@ -308,8 +308,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{clear}{color:0E}クロイツフェルト{color:0F}{nl} {indent}ぶはははははははははっ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Kreuzfeld{color:0F}{nl} {indent}Bwa-ha-ha-ha!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ぶざまな奴だぜ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What a pathetic sight.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0032",
@@ -328,8 +328,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} て・・てめぇ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Y-You bastard...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0033",
@@ -338,8 +338,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} 死ね！バイオファイター！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} Die, Biofighter!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0034",
@@ -348,8 +348,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} だ、誰だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} W-Who's there!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0035",
@@ -358,8 +358,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} 苦戦しているようだな、ユウキ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} You seem to be having a hard time, Yuki.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0036",
@@ -368,8 +368,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お前・・・誰だ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Who... are you?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0037",
@@ -378,8 +378,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} 助けてやろうか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} Shall I give you a hand?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0038",
@@ -388,8 +388,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}勝手なこと・・・言いやがって・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Don't go deciding... things for me...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0039",
@@ -398,8 +398,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "知らない・・奴を・・信用・・出来るか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "How can I trust a guy I don't know?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0040",
@@ -408,8 +408,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} まったく、お前って・・強情な奴だな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} Honestly, you really are... a stubborn one.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0041",
@@ -418,8 +418,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}てめぇ、その姿・・・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}You bastard, that form...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0042",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まさかお前も！バイオファイター！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Don't tell me you're a Biofighter, too!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0043",
@@ -438,8 +438,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} 四天王入りの邪魔するつもりか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} You trying to keep me out of the Four Heavenly Kings!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0044",
@@ -448,8 +448,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} 悪いが命令なんでね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} Sorry, but orders are orders.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0045",
@@ -458,8 +458,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} もう一人いるなんて、聞いてないぜ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} Nobody told me there was another one.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0046",
@@ -468,8 +468,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}俺もこんな所にしゃべる犬が居るとは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}Well, nobody told me{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0047",
@@ -478,8 +478,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "聞いてないぜ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "there'd be a talking dog in a place like this.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0048",
@@ -488,8 +488,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}い、イヌだと・・・キサマァァァァ！！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}A-A dog...? You bastaaaaard!!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0049",
@@ -498,8 +498,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺は狼のミューソルジャーだ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm a wolf Mu-Soldier!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0050",
@@ -508,8 +508,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}シッポを振っているから{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}You were wagging your tail,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0051",
@@ -518,8 +518,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺はてっきり犬だと思ったぜ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "so I just assumed you were a dog.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0052",
@@ -528,8 +528,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}なめた口をきけないよう{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}I'll finish you off first,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_3:0053",
@@ -538,8 +538,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まずはお前から始末してやる！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "so you can't run that smart mouth anymore!!{page}{end}",
+   "status": "done"
   }
  ]
 }

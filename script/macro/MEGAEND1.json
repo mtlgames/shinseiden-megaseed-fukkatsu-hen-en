@@ -8,8 +8,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}辛い戦いでしたが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}It was a hard battle,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これで・・・終わりですね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but with this... it is over, isn't it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0002",
@@ -28,8 +28,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}残念だが・・・それはちがう{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Unfortunately... it is not.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まだ戦いは終わってはいない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The battle has not ended yet.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 終わりじゃないってどういうことだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What do you mean, it's not over!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0005",
@@ -58,8 +58,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}今倒したのはメイザース本体ではない{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}What you just defeated was not Meysarth's main body.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・残念だが・・端末の一つにすぎない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...Unfortunately, it was only one of its terminals.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 端末って、あれが・・・ですか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} A terminal...? That thing was!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0008",
@@ -88,8 +88,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} そうだ、本体は別にある{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yes. The main body is elsewhere.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 本体ってなんだよ、別にあるってどこに！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What do you mean, main body!? Elsewhere where!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0010",
@@ -108,8 +108,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}メイザース本体の場所は・・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}The place where Meysarth's main body lies is...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "月だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the Moon!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0012",
@@ -138,8 +138,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}つきって・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}The Moon...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あの空に浮かんでいる月ですか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You mean the one floating up there in the sky!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0015",
@@ -158,8 +158,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} そうだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yes.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0016",
@@ -168,8 +168,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} どうしようもないじゃないですか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Then there is nothing we can do!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0017",
@@ -178,8 +178,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 方法がないわけじゃない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} It is not as if there is no way.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0018",
@@ -188,8 +188,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} シャトルでも使うのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What, we're taking a shuttle or something?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0019",
@@ -198,8 +198,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いや、今からでは間に合わない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}No, there is no time for that now.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴に気づかれて阻止されるだろう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It would notice us and stop us.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} じゃ、方法って！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Then what way is there!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0022",
@@ -228,8 +228,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 一旦戻って説明する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} We are going back first. I will explain there.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0023",
@@ -238,8 +238,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}説明して下さい{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Please explain.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "どうして奴が月にいるってわかるんです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "How do you know that it is on the Moon?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} そうです、あいつは何だったんですか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} That's right, what was that thing!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0026",
@@ -268,8 +268,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} もし奴が月にいるのなら・・ルマは・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} If that thing's on the Moon... then Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0027",
@@ -278,8 +278,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} マリィ、どういうことなんです！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Marie, what's this all about!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0028",
@@ -288,8 +288,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} まず、初めにこれを見てくれ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} First, look at this.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0029",
@@ -298,8 +298,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 例のモノを出してくれ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Bring out the item.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0030",
@@ -308,8 +308,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} これって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Is this...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0031",
@@ -318,8 +318,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ブレスオーが乗っていた物ですね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} That is what Breth-O was riding in, isn't it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0032",
@@ -328,8 +328,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そうだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Yes.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "その後調査した結果、これは地球上で{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We examined it afterwards and found that{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "作られた物ではないことがわかった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "it was not made on Earth.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0035",
@@ -358,8 +358,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} だからって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} So what?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0036",
@@ -368,8 +368,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}この間の一件で{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}We drew that conclusion from the data{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0037",
@@ -378,8 +378,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "コンピュータに残っていたデータと{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "left in our computer by the recent incident{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "内部構造を調べて得た結論だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and a study of its internal structure.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0039",
@@ -408,8 +408,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}こいつが月から来て{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}So this thing came from the Moon,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0041",
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メイザース本体が月にあるとして・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and say Meysarth's main body is up there...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0042",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "方法があると言ってましたよね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You said there was a way, right?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0043",
@@ -438,8 +438,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}ああ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Yes...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0044",
@@ -448,8 +448,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これは、小型宇宙船になっている{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is a small spaceship.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0045",
@@ -458,8 +458,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}宇宙船って・・・つまり・・その・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}A spaceship... So... you mean...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0046",
@@ -468,8 +468,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ははは・・冗談ですよね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Ha ha ha... You are joking, right?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0047",
@@ -478,8 +478,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}本当だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}It is true.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0048",
@@ -488,8 +488,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}これを使えばメイザース本体の{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}With this, we can reach Meysarth's main body{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0049",
@@ -498,8 +498,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "月へ行くことが出来る{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "on the Moon.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0050",
@@ -508,8 +508,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} それで、いつ出発出来るんですか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} So when can it leave?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0051",
@@ -518,8 +518,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}準備は出来ている{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}The preparations are complete.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0052",
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "後は、エディの協力が必要なだけだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "All we need now is Eddy's cooperation.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0053",
@@ -538,8 +538,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なぜエディが？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Why Eddy?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0054",
@@ -548,8 +548,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}宇宙船と言ってもコントロールは必要だ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}It may be a spaceship, but it must be controlled.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0055",
@@ -558,8 +558,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それも恐ろしく精密で複雑な計算がな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That takes terribly precise, complex calculations.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0056",
@@ -568,8 +568,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} それで、エディを・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} So that's why you need Eddy...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0057",
@@ -578,8 +578,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だが問題が一つある{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}But there is one problem.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0058",
@@ -588,8 +588,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}見ればわかると思うが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}As you can see,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0059",
@@ -598,8 +598,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この宇宙船は一人乗りだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "this spaceship seats only one.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0060",
@@ -608,8 +608,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}じゃ、誰か一人だけ{br}月に行くってことですか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Then only one of us can go to the Moon?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0061",
@@ -618,8 +618,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} そうなるな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} That is correct.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0062",
@@ -628,8 +628,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}だったら話は早い{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Then this is simple.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0063",
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺が行きます！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I will go!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0064",
@@ -648,8 +648,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0065",
@@ -658,8 +658,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}おい、ちょっと待て{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Hey, hold on.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0066",
@@ -668,8 +668,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ここと違って何があるのか解らないなら{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's not like here. If we don't know what's up there,{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0067",
@@ -678,8 +678,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺が行こう！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "then I'll go!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0068",
@@ -688,8 +688,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ゼグ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Zeg!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0069",
@@ -698,8 +698,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}お前たちは若い・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}You're all young...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0070",
@@ -708,8 +708,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}これからの未来をお前たちのような{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}If young people like you don't{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0071",
@@ -718,8 +718,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "若い連中が引っ張って行かなくてどうする{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "lead the way into the future, who will?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0072",
@@ -728,8 +728,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} しかし！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} But!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0073",
@@ -738,8 +738,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 俺が行く！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} I'm going!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0074",
@@ -758,8 +758,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ゼグはまだ娘さんの行方が{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Zeg, you still don't know{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0076",
@@ -768,8 +768,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "つかめてないだろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "where your daughter is, right?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0077",
@@ -778,8 +778,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} それは・・・・・・{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} That's...{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0078",
@@ -788,8 +788,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だが！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But still!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0079",
@@ -798,8 +798,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}それに・・・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}And...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0080",
@@ -808,8 +808,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "セイ、俺あんたのこと好きじゃなかったぜ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sei, I never liked you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0081",
@@ -818,8 +818,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ああ、わかっている{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yeah, I know.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0082",
@@ -828,8 +828,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} でも・・・今は嫌いじゃない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} But... I don't hate you now.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0083",
@@ -848,8 +848,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お前は守らなくちゃいけない人がいるだろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You've got someone you have to protect, right?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0085",
@@ -858,8 +858,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} それは、お前だって！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Well, so do you!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0086",
@@ -868,8 +868,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺は・・・・・ルマとの約束が{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I... My promise to Ruma...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0087",
@@ -878,8 +878,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "守れなかった・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I couldn't keep it...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0088",
@@ -888,8 +888,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あいつの為にも決着をつけたいんだ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I want to settle this for her sake, too{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0089",
@@ -898,8 +898,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・・・俺の手で・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...with my own hands...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0090",
@@ -908,8 +908,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} ユウキ君・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Yuki-kun...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0091",
@@ -918,8 +918,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ミユ・・・ごめん・・・俺・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Miyu... I'm sorry... I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0092",
@@ -928,8 +928,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ミユ{color:0F}{nl} {indent}ううん、いいの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Miyu{color:0F}{nl} {indent}No, it's okay.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0093",
@@ -938,8 +938,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}わたし待ってる・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}I'll be waiting...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0094",
@@ -948,8 +948,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキ君が帰ってくるの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "for you to come back, Yuki-kun.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0095",
@@ -958,8 +958,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}セーフティロック解除、リフトオフ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} {indent}Safety locks released, lift-off.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0096",
@@ -968,8 +968,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "進路クリア{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Path clear.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0097",
@@ -978,8 +978,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "システム１番から４３番まで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Systems 1 through 43,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0098",
@@ -988,8 +988,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "オールグリーン{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "all green.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0099",
@@ -998,8 +998,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "発進準備完了です{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Ready for launch.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0100",
@@ -1008,8 +1008,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} いいか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Ready?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0101",
@@ -1018,8 +1018,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ああ、いつでも{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} Yeah, anytime.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0102",
@@ -1028,8 +1028,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}発進カウントはじめろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Begin the launch countdown.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0103",
@@ -1038,8 +1038,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} １０秒前・・９・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} 10 seconds... 9...{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0104",
@@ -1048,8 +1048,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{clear}{color:0E}オペレーター{color:0F}{nl} 発進一時中止{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Operator{color:0F}{nl} Launch on hold.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0105",
@@ -1058,8 +1058,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} どうした！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} What is it!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0106",
@@ -1068,8 +1068,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} 上空より、落下物多数！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} Multiple objects falling from the sky!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0107",
@@ -1078,8 +1078,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 発進急がせろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Speed up the launch!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0108",
@@ -1088,8 +1088,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 奴等か、俺も戦う！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Is it them? I'll fight too!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0109",
@@ -1098,8 +1098,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} こっちは任せておけ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Leave this to us.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0110",
@@ -1108,8 +1108,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 行くぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Let's go!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0111",
@@ -1118,8 +1118,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} おい、なんで奴があんなにいるんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Hey, why are there so many of that thing?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0112",
@@ -1128,8 +1128,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} やっかいだな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} What a nuisance.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0113",
@@ -1138,8 +1138,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}どうした、なにがおこってる！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What is it!? What's going on!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0114",
@@ -1148,8 +1148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "教えろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tell me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0115",
@@ -1158,8 +1158,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あんたは黙って待機してなさい{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Look, you just shut up and stand by.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0116",
@@ -1168,8 +1168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こっちはお客さんの対応で忙しいんだから{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We've got our hands full with guests out here.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0117",
@@ -1178,8 +1178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい、なにが！・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Hey, what's going...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0118",
@@ -1188,8 +1188,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユウキの発進まで時間を稼ぐぞ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} We'll buy time until Yuki launches.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0119",
@@ -1198,8 +1198,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 任せろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Leave it to me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND1:0120",
@@ -1208,8 +1208,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 来る！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Here they come!{page}{end}",
+   "status": "done"
   }
  ]
 }

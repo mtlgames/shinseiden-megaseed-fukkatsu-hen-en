@@ -8,8 +8,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ミユ大丈夫か、どうして奴等に？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Miyu, are you okay? How'd they get hold of you?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0001",
@@ -18,8 +18,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}ユウキ君達がいなくなってから{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}After you two disappeared, Yuki-kun...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "私、イン石の落ちた所へ通ってたの・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I kept going to the place where the meteorite fell...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0003",
@@ -38,8 +38,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}そしたらあの人たちが現れて・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Then those people showed up...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキ君のことを言ってたから・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "They were talking about you, Yuki-kun, so I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0005",
@@ -58,8 +58,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なぜそんなことを！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Why'd you do something like that!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0006",
@@ -68,8 +68,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}なぜって・・・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Why...?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だってわたし・・・わたし・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Because I... I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0008",
@@ -88,8 +88,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} まぁ、ルマちゃんじゃなくて残念だったな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Well, it's a shame it wasn't Ruma-chan.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0009",
@@ -98,8 +98,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} ルマちゃんってやっぱり、そうなのね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Ruma-chan... So it was true after all.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なにか知ってるのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Do you know something!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0011",
@@ -118,8 +118,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}ごめんなさい、直接は逢えなかったけど{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}I'm sorry. I never got to see her myself,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あの人達が話をしているのは聞いたわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but I did hear those people talking.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0013",
@@ -138,8 +138,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} あいつらなんて言ってた！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What did they say!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0014",
@@ -148,8 +148,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}メガシードの適性はある{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}That she has the aptitude for the Megaseed,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あとは投与の準備をするだけだ・・・とか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and all that's left is to prepare the injection... or something.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}奴等ルマになにをするつもりなんだ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What are they gonna do to Ruma!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・ぐずぐずしてる時間はないな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...There's no time to sit around.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0018",
@@ -188,8 +188,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}再会の挨拶はそれぐらいでいいだろう{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}I think that's enough of a reunion for now.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "悪いがミユさん・・・でしたっけ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry about this... It was Miyu-san, wasn't it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0020",
@@ -208,8 +208,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} ええ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Yes.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0021",
@@ -218,8 +218,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 我々と一緒に来てもらいますか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Would you come along with us?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0022",
@@ -228,8 +228,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}それって・・・・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Do you mean...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキ君と一緒にってことですか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "together with Yuki-kun?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0024",
@@ -248,8 +248,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} まぁ・・・そういうことになりますね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Well... I suppose that's what it comes to.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0025",
@@ -258,8 +258,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} わかりました、ご一緒させてください{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} I understand. Please let me come with you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0026",
@@ -268,8 +268,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}おい、ユイ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Hey, Yui.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "彼女をアサルト・コマンダーに乗せてくれ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Get her aboard the Assault Commander.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ええ、わかったわ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sure, got it.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "じゃ、こっちよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, it's this way.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0030",
@@ -308,8 +308,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} はい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} All right.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0031",
@@ -318,8 +318,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ゼグ、ちょっといいかな{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Zeg, got a second?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0032",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "なんで彼女を本部に？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Why are we taking her to Headquarters?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0033",
@@ -338,8 +338,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} そ、それはだな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} W-Well, you see...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0034",
@@ -348,8 +348,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}また奴等にねらわれるかもしれないし・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}They might come after her again...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "放って置くわけにはいかないからな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We can't just leave her on her own.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0036",
@@ -378,8 +378,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 戻るぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} We're heading back!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0038",
@@ -388,8 +388,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} お前の幼なじみのことなんだが・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} About that childhood friend of yours...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0039",
@@ -398,8 +398,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ミユがなにか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What about Miyu?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0040",
@@ -408,8 +408,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ああ、そのミユって子のことなんだが{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yeah, it's about her, this Miyu girl.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0041",
@@ -418,8 +418,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なにか問題でも？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Is there some kind of problem?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0042",
@@ -428,8 +428,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}俺達ジーンと接触した以上・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Now that she's been in contact with us at GENE...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0043",
@@ -438,8 +438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前と同じように・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "it's the same as it was with you...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0044",
@@ -448,8 +448,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "上層部が素直に彼女を帰すとは思えん{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I can't see the top brass just letting her go home.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0045",
@@ -458,8 +458,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} それって、どういうこと{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What's that supposed to mean?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0046",
@@ -468,8 +468,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ジーンは超国家間の秘密組織なんだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}GENE is a secret organization that stands above nations.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0047",
@@ -478,8 +478,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "最悪の場合記憶を操作されて・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Worst case, they'll tamper with her memory...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0048",
@@ -488,8 +488,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} そのことでしたら、心配ないです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} If that's what this is about, there's no need to worry.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0049",
@@ -498,8 +498,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ミユ！お前、聞いていたのかよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Miyu! You were listening!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0050",
@@ -508,8 +508,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}私のことでしたら心配無用です{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Please don't worry about me.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0051",
@@ -518,8 +518,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "私もここに置いて下さい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'd like you to let me stay here, too.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0052",
@@ -528,8 +528,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい、お前自分が何言ってるのか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Hey, do you even know{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0053",
@@ -538,8 +538,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "わかってるのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "what you're saying!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0054",
@@ -548,8 +548,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} ええ、わかってるわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Yes, I know.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0055",
@@ -558,8 +558,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} しかしだなぁ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yeah, but still...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0056",
@@ -568,8 +568,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 彼女がいいなら本部としては問題はない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} If she is willing, Headquarters has no objection.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0057",
@@ -578,8 +578,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} マリィ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Marie!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0058",
@@ -588,8 +588,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} バイドナーはまた彼女をねらってくる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Bydonor will come after her again.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0059",
@@ -598,8 +598,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} だけど・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} But...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0060",
@@ -608,8 +608,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}外よりも本部にいた方が安全だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}She is safer at Headquarters than outside.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0061",
@@ -618,8 +618,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}それに、ユウキも彼女がいると{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Besides, Yuki, having her here{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0062",
@@ -628,8 +628,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "何かと安心するだろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "should put your mind at ease in all sorts of ways.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0063",
@@ -638,8 +638,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な、な、何言ってんだ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W-What are you talking about!?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0064",
@@ -648,8 +648,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "別に、俺は・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's not like I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0065",
@@ -658,8 +658,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} ありがとうございます{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Thank you very much.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0066",
@@ -668,8 +668,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい、ミユ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Hey, Miyu!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0067",
@@ -678,8 +678,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前、おじさんやおばさん心配しないのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Won't your mom and dad worry?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0068",
@@ -688,8 +688,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} 父さんも母さんも・・あの人達に・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} My father and mother were both... Those people...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0069",
@@ -698,8 +698,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} まさか奴らに！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Don't tell me they got them!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0070",
@@ -718,8 +718,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} そうか・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} I see...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0072",
@@ -728,8 +728,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}ねぇ、ユウキ君{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Hey, Yuki-kun?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0073",
@@ -738,8 +738,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あのマリィさんて言う人素敵な人よね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That Marie-san is a wonderful person, isn't she?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0074",
@@ -748,8 +748,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ああ、奇麗な人だよな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Yeah, she's really beautiful.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0075",
@@ -758,8 +758,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}私は、素敵な人って言っただけで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}I only said she was a wonderful person.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0076",
@@ -768,8 +768,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奇麗な人とは言ってないけど{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I never said anything about beautiful.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0077",
@@ -778,8 +778,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} え・・・そうだっけ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Huh...? You didn't?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0078",
@@ -788,8 +788,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}もう！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Honestly!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0079",
@@ -798,8 +798,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・これからよろしくね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...I'll be counting on you from now on, okay?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_4:0080",
@@ -808,8 +808,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ああ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Yeah.{page}{end}",
+   "status": "done"
   }
  ]
 }

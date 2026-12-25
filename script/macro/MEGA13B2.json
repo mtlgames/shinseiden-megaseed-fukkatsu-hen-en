@@ -8,8 +8,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 銃声！あっちだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} A gunshot! That way!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0001",
@@ -18,8 +18,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なにしてるんだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What are you doing?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0002",
@@ -28,8 +28,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 一体なにがあったんです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} What on earth happened?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0003",
@@ -38,8 +38,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}お兄ちゃん、助けて！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}Onii-chan, help me!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この人がいきなり銃を向けて！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "She pointed a gun at me out of nowhere!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0005",
@@ -58,8 +58,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} だまされるな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Do not be fooled!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な、なんだよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W-What is this?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "どうしてだよ、説明しろよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Why? Explain yourself!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0008",
@@ -88,8 +88,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いいか、ユウキ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Listen, Yuki.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつの姿はお前の妹だが、中身は別だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "She looks like your sister, but inside is someone else!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} お兄ちゃん助けて！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} Onii-chan, help me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0012",
@@ -128,8 +128,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} やめろ、近づくな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Stop! Stay away from her!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 今だルマ、逃げろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Now, Ruma! Run!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0014",
@@ -148,8 +148,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}やめるんだ、ユウキ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Stop it, Yuki.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつは！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "She is!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} いやぁぁぁぁぁぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} Nooooo!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0018",
@@ -188,8 +188,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 待て！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Wait!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なにするんだ、本気かよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What are you doing!? Are you serious!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0020",
@@ -208,8 +208,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いいか、あの子はもうお前の妹じゃない{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Listen. That girl is no longer your sister.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今やらなければ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If we don't do it now...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} うるせぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Shut up!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0023",
@@ -238,8 +238,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} セイ、ユウキを追うんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Sei, go after Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0024",
@@ -248,8 +248,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} いったいなにが{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} What is going on?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0025",
@@ -258,8 +258,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}説明は後だ、ユウキが危ない！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}I will explain later. Yuki is in danger!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "早く追え！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Go after him, quickly!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0027",
@@ -278,8 +278,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}どうしてです・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Why...?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキの妹さんになにがあったんですか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What happened to Yuki's sister?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B2:0029",

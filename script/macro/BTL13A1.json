@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 レオを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Leo{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0004",
@@ -48,8 +48,8 @@
    "speaker": "レオ",
    "box": "dialogue",
    "jp": "{color:0E}レオ{color:0F}{nl} ・・・申し訳ありませんアルマ様！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Leo{color:0F}{nl} ...Forgive me, Alma-sama!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0005",
@@ -58,8 +58,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}くっ、さすがはメガシード{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Ngh, Megaseed is as strong as they say.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だが、これを見てもまだ攻撃できるか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But can you still attack once you have seen this?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 見ろ！光が消えていく{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Look! The light's fading!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0008",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あ・・・あれは・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "T-That's...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あれは・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}That's...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Ruma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0012",
@@ -128,8 +128,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}なに！アルマが利用するって{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}What!? So when they said Alma would use her,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こういうことなのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "this is what they meant!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0014",
@@ -148,8 +148,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}この体はバイオファイターと同じ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}This body is the same as a Biofighter.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ＤＮＡを持つ、ならばわたしと融合可能だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It has their DNA, so it can fuse with me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} じゃ、ルマは！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Then Ruma's...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0017",
@@ -178,8 +178,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}ルマだと・・・そんな奴はもう存在しない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Ruma...? No such person exists anymore.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "わたしの復活の為に消えてもらった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "She had to vanish so that I could revive.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}貴様・・ルマを、ルマを！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You bastard... Ruma... You did that to Ruma!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ゆるさねぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll never forgive you!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} うぉぉぉぉぉ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Raaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0022",
@@ -228,8 +228,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}おっと、勘違いするな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Now, do not misunderstand.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "消えたといっても、この体の中に存在する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I said she vanished, but she still exists inside this body.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} くっ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ngh!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0025",
@@ -258,8 +258,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}どうする、ユウキ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}What do we do, Yuki!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "妹さんじゃ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If that's your sister...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0027",
@@ -278,8 +278,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・駄目だ・・・俺には出来ない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...It's no good... I can't do it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・駄目だ・・・俺には出来ない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...It's no good... I can't do it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0029",
@@ -298,8 +298,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}ふはははは無駄なことよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Fwa-ha-ha-ha! It is useless.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "例え攻撃できたところで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Even if you could attack,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前たちに勝ち目などない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "you would have no chance of winning.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0032",
@@ -328,8 +328,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} やめろ！やめるんだルマ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Stop! Stop it, Ruma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0033",
@@ -338,8 +338,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}なにを言っている{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}What are you saying?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "わたしはアルマだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I am Alma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0035",
@@ -358,8 +358,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} やめてくれルマ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Please stop, Ruma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0036",
@@ -368,8 +368,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}えーい、うるさい奴だ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Enough! What a noisy one you are.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0037",
@@ -378,8 +378,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それ以上、愚ろうすることはゆるさない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I will not allow you to mock me any further.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0038",
@@ -388,8 +388,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} うわぁぁぁぁぁぁぁぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Uwaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0039",
@@ -398,8 +398,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} お前も妹と同様消えるのよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} You will vanish too, just like your sister.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0040",
@@ -408,8 +408,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}うわぁぁぁぁぁ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Uwaaaah...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0041",
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ル・・・ルマー！！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "R-Rumaaaaa!!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0042",
@@ -428,8 +428,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} ふははは、消えろメガシード{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} Fwa-ha-ha-ha! Vanish, Megaseed.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0043",
@@ -438,8 +438,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}グァァァァ・・・ルマ・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Graaaah... Ruma...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0044",
@@ -448,8 +448,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマ・・・グッ・・・ルマァァァァァ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Ruma... Ngh... Rumaaaaa!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0045",
@@ -458,8 +458,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}・・・やめろ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}...Stop it...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0046",
@@ -468,8 +468,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・これはもう私のモノだ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is mine now...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0047",
@@ -478,8 +478,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "やめろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Stop it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0048",
@@ -488,8 +488,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ・・・・う・・・・ど・・どうしたんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} ...Ugh... W-What's happening?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0049",
@@ -498,8 +498,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ・・はぁ・・・はぁ・・なんか苦しんでる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Hah... hah... She looks like she's in pain.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0050",
@@ -508,8 +508,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}やめろ、わたしのモノだ・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Stop it. It is mine...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0051",
@@ -518,8 +518,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・や・・・め・・・ろ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "S... top... it...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0052",
@@ -528,8 +528,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・な・・・なんだ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...W-What's going on...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0053",
@@ -538,8 +538,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} ・・・お・・・お兄・・ちゃん・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} ...O... Onii... chan...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0054",
@@ -558,8 +558,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマ！ルマなのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Ruma! Is that you, Ruma!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0056",
@@ -568,8 +568,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}・・・や・・・やめろ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}...S-Stop it...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0057",
@@ -578,8 +578,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "わたしは・・・わたしは・・・アルマだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I am... I am... Alma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0058",
@@ -588,8 +588,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0059",
@@ -598,8 +598,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユウキ、今だ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yuki, now!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0060",
@@ -608,8 +608,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴を消し去れるのは俺達の力だけだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Our power is the only thing that can erase her.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0061",
@@ -618,8 +618,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ちから・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Power...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0062",
@@ -628,8 +628,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} そうだ、メガシードとしての力だけだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} That's right. Only our power as Megaseed.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0063",
@@ -638,8 +638,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}皮肉なもんだぜ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Talk about ironic.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0064",
@@ -648,8 +648,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こんな力いらないと思ってたのによ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "And here I thought I didn't need this power.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0065",
@@ -658,8 +658,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}お前達メガシードを消去し{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}I will erase you, Megaseed,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0066",
@@ -668,8 +668,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "わたしは完全復活を遂げる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and complete my revival!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0067",
@@ -678,8 +678,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} も、もう少しで・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} S-So close...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0068",
@@ -688,8 +688,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0069",
@@ -698,8 +698,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} く、力が・・・俺では力になれないのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Ngh, my strength... Am I no help at all?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0070",
@@ -708,8 +708,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... The rest is up to you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0071",
@@ -718,8 +718,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}I'm the one...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A1:0072",
@@ -728,8 +728,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "who has to stay strong...{page}{end}",
+   "status": "done"
   }
  ]
 }

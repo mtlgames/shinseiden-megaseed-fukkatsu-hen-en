@@ -8,8 +8,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} どうしたの？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} What's wrong?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0001",
@@ -18,8 +18,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} あ、ああ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Oh, y-yeah...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0002",
@@ -28,8 +28,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} セイさんの偽物が現れたこと{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Is it about Sei-san's fake showing up?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・まぁ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}...I guess.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺さぁ・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You know, I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0005",
@@ -68,8 +68,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}大変よ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Big trouble!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あんたの偽物が暴れているの！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "There's a fake of you on a rampage!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0008",
@@ -98,8 +98,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 急いで司令室へ来て！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Hurry to the command room!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}すぐ行く！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Be right there!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ったく、落ち込んでる暇なんてないな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Man, no time to even mope around.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 偽物って{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} So, this fake...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ああ、この間の奴だ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Yeah, it's the guy from the other day.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴は好き勝手に事件をおこしてる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "He's causing trouble however he likes.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} でも、黙っているわけにはいかないでしょ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} But we can't just stand by and watch, can we?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} そうだな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} True...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 俺・・・奴に勝てなかったから・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} I... couldn't beat him, so...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0018",
@@ -188,8 +188,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}別にお前を責めているわけじゃない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Nobody's blaming you.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺たちにも責任がある{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We're responsible for this, too.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0020",
@@ -208,8 +208,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}そうよ、ユウキに頼っていないで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}That's right, we can't keep leaning on Yuki.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "私たちだけでも倒してみせるわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We'll beat him even if it's just us, you'll see.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0022",
@@ -228,8 +228,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}オ前ハ、超獣戦士バイオファイター{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}YOU ARE A SUPER BEAST WARRIOR, A BIOFIGHTER.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "自信ヲ持テ、ユウキ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "HAVE CONFIDENCE, YUKI.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・みんな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Everyone...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0025",
@@ -258,8 +258,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} 敵バイドナーは第１６番地区に現れました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} Bydonor forces have appeared in District 16.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0026",
@@ -268,8 +268,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}総員第一種戦闘配置！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}All hands to battle stations!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ジーン特殊部隊出動{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "GENE Special Unit, move out!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0028",
@@ -288,8 +288,8 @@
    "speaker": "一同",
    "box": "dialogue",
    "jp": "{color:0E}一同{color:0F}{nl} 了解！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Everyone{color:0F}{nl} Roger!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0029",
@@ -298,8 +298,8 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} 性懲りもなくまた来たのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Casanule{color:0F}{nl} Back again? You never learn, do you?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0030",
@@ -308,8 +308,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 俺がやられても、仲間がお前を倒す{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Even if you take me down, my friends will beat you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0031",
@@ -318,8 +318,8 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}仲間だと・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Casanule{color:0F}{nl} {indent}Friends, you say...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0032",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "所詮仲間なんて弱い連中の集まりだな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Friends are just a pack of weaklings, after all.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0033",
@@ -338,8 +338,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お前みたいな化け物になにがわかる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What would a monster like you know about it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0034",
@@ -348,8 +348,8 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}戯れ言を！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Casanule{color:0F}{nl} {indent}Nonsense!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08B2:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "やってしまえ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Finish them!{page}{end}",
+   "status": "done"
   }
  ]
 }

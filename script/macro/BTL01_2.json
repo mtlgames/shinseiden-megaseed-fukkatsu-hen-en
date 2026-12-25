@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ヴァリオラを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Variola{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} どうした、さっきの言葉は強がりかい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} What's wrong? Was that just tough talk before?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0005",
@@ -58,8 +58,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・ルマ・・・ルマ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Ruma... Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}安心したよ、バイオファイター{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}That's a relief, Biofighter.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "水中では私のほうが有利だね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Underwater, I'm the one with the advantage.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} グォォォォォ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Grrraaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}何っ、べ、別の形態変化だって？！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}What!? A-Another form change!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0010",
@@ -108,8 +108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "冗談じゃない、やはり覚醒している！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is no joke. He really has awakened!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ、ルマハ・・・ドコダ！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ruma... Where... Ruma!?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "オシエロ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tell me!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}誰が、お前に！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}Who'd tell you!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "どうせ、もう手遅れだ、あきらめな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's too late for her anyway. Give it up!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ウォォォォォ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Raaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} な、なに！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} W-What!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} ぐわぁぁぁぁぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} Uwaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0018",
@@ -188,8 +188,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}こ、これで・・終わりと・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} {indent}D-Don't you think...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お・・・思うなよ・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "th-this is the end...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0020",
@@ -208,8 +208,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} バイドナーに栄光あれ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} Glory to Bydonor!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0021",
@@ -218,8 +218,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・対象ハ反撃能力ニ欠ケル・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}...TARGET LACKS COUNTERATTACK CAPABILITY.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "水中カラノ直接攻撃ガ最モ有効{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "DIRECT ATTACK FROM UNDERWATER MOST EFFECTIVE.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0023",
@@ -238,8 +238,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・戦闘評価・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}...COMBAT EVALUATION...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "雑兵ニ対シテＢＰノ消費ガ多過ギル{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "TOO MUCH BP SPENT ON COMMON SOLDIERS.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ＢＰヲ温存セヨ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "SAVE BP...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0026",
@@ -268,8 +268,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ル、ルマ・・・待ってろ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} R-Ruma... Wait for me...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_2:0027",
@@ -278,8 +278,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   }
  ]
 }

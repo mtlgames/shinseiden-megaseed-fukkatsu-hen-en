@@ -8,8 +8,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}総員基地より脱出{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}All personnel, evacuate the base.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "レベルＥ以上は破壊し、奴等に渡すな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Destroy everything Level E and above. Do not let them have it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0002",
@@ -28,8 +28,8 @@
    "speaker": "ジーン隊員",
    "box": "dialogue",
    "jp": "{color:0E}ジーン隊員{color:0F}{nl} {indent}ここも、もう駄目です{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}GENE Member{color:0F}{nl} {indent}We can't hold out here, either.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "司令、早く脱出してください{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Commander, please get out now.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0004",
@@ -48,8 +48,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}わたしは最後でいい{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}I will go last.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "残っている所員を先に{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Get the remaining staff out first.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ジーン隊員",
    "box": "dialogue",
    "jp": "{color:0E}ジーン隊員{color:0F}{nl} はい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}GENE Member{color:0F}{nl} Yes, ma'am.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0007",
@@ -78,8 +78,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} セイ、どうした{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Sei, what is it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0008",
@@ -88,8 +88,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}マリィ、マシンナリー・マークと{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Marie, that story about the Machinery Mark{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシードの話は本当なんですか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and the Megaseed. Is it true?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0010",
@@ -108,8 +108,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・・本当だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} ...It is true.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0011",
@@ -118,8 +118,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}教えてください{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Please tell me.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺だけが奴らに操られるのは何故です{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Why am I the only one they can control?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0013",
@@ -148,8 +148,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユウキだけが完全な生命体だと言うのなら{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}If Yuki is the only complete life-form,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺のメガシードは一体何なんです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "then what exactly is my Megaseed?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0016",
@@ -178,8 +178,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユウキのメガシードと{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Is Yuki's Megaseed{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺のは違うんですか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "different from mine?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0019",
@@ -208,8 +208,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 答えてください、マリィ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Please answer me, Marie!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0021",
@@ -228,8 +228,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} 答えてやったらどうだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} Why don't you give him an answer?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0023",
@@ -238,8 +238,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} あんたは・・・なぜここに{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} You're... Why are you here?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0024",
@@ -248,8 +248,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}・・俺か・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}...Who, me...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0025",
@@ -258,8 +258,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}お前は確か三軍将の一人！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}I know you. You're one of the Three Generals!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "確か・・・{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Your name was...{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "キカンだったな！貴様が！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Kikan, wasn't it!? So it's you!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0028",
@@ -288,8 +288,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}本物の人間を利用して接触すれば{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}I figured if I used a real human to get close,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "貴様らも油断するだろう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "you lot would let your guard down.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0030",
@@ -308,8 +308,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そんなはずはない！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}That cannot be!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "チェックして反応は現れなかったのに！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We checked him, and there was no reaction!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0032",
@@ -328,8 +328,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}あたりめぇだろ、俺がそんなヘマするかよ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}'Course there wasn't. Ya think I'd slip up like that?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この男の身体に細胞変化を起こさせて{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I made the cells in this guy's body change{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "潜り込んでいたのさ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and crawled right in.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0035",
@@ -358,8 +358,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} くっ、そんな馬鹿な{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Ngh, that's absurd...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0036",
@@ -368,8 +368,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}まぁ、ミューソルジャーを支配する{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Well, I'm the one who rules the Mu-Soldiers.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0037",
@@ -378,8 +378,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ミューマスターの俺様だから可能だけどな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Only a Mu-Master like me could pull it off.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0038",
@@ -388,8 +388,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} キカン、貴様あぁぁぁ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Kikan, you baaaaastard!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0039",
@@ -398,8 +398,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}おっと、俺様の名誉の為に言っておくが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Whoa there. For the sake of my good name, lemme tell ya:{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0040",
@@ -408,8 +408,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この人間が言っていたことは本当だぜ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "what this human said was all true.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0041",
@@ -418,8 +418,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} くそぉぉぉぉ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Daaaaamn it!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0042",
@@ -428,8 +428,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}さて、お喋りが多くなっちまったが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Well, I've been yappin' too much already,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0043",
@@ -438,8 +438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつの正体も明かしてやったらどうだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but why don'tcha tell him what he really is, too?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0044",
@@ -458,8 +458,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} なら俺が教えてやる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} Then I'll tell him.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0046",
@@ -468,8 +468,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} やめて！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Stop it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0047",
@@ -478,8 +478,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}おめぇは俺達バイドナーが造り出した{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Us at Bydonor, we made ya.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0048",
@@ -488,8 +488,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ミューソルジャーなんだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're a Mu-Soldier.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0049",
@@ -518,8 +518,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}嘘だ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}That's a lie!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0052",
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "でたらめだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're making it up!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0053",
@@ -538,8 +538,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}まぁ、信じる信じないはお前の勝手だ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Well, believe it or don't, that's up to you.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0054",
@@ -548,8 +548,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺は忙しい身でな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Me, I'm a busy man.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0055",
@@ -558,8 +558,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}そろそろここも終わりだな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Looks like this place is about done for.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0056",
@@ -568,8 +568,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "じゃあな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "See ya.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0057",
@@ -578,8 +578,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ま、待て！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} W-Wait!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0058",
@@ -588,8 +588,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} マリィ・・・さっき奴が言ったことは{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Marie... What he said just now...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0059",
@@ -608,8 +608,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} マリィ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Marie!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0061",
@@ -618,8 +618,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}早く脱出してください・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Please get out of here quickly...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A2:0062",
@@ -628,8 +628,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺は奴を追います{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I am going after him.{page}{end}",
+   "status": "done"
   }
  ]
 }

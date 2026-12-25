@@ -12,8 +12,8 @@
    "code_refs": [],
    "box": "options",
    "jp": "モノラル{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Mono{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0069FC",
@@ -26,8 +26,8 @@
    "code_refs": [],
    "box": "options",
    "jp": "ステレオ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Stereo{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x006A08",
@@ -43,8 +43,8 @@
    ],
    "box": "options",
    "jp": "リスタート{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Restart{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x006A14",
@@ -57,8 +57,8 @@
    "code_refs": [],
    "box": "options",
    "jp": "カーソル{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Cursor{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x006A20",
@@ -71,8 +71,8 @@
    "code_refs": [],
    "box": "options",
    "jp": "音声切替{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sound{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x006A2C",
@@ -85,8 +85,8 @@
    "code_refs": [],
    "box": "options",
    "jp": "文字速度{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Text Speed{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090258",
@@ -99,8 +99,8 @@
    "code_refs": [],
    "box": "options_val",
    "jp": "おそい{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Slow{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090260",
@@ -113,8 +113,8 @@
    "code_refs": [],
    "box": "options_val",
    "jp": "ふつう{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Normal{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090268",
@@ -127,8 +127,8 @@
    "code_refs": [],
    "box": "options_val",
    "jp": "はやい{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Fast{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090270",
@@ -141,8 +141,8 @@
    "code_refs": [],
    "box": "options_val",
    "jp": "斜め{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Diagonal{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090278",
@@ -183,8 +183,8 @@
    "code_refs": [],
    "box": "options_val",
    "jp": "セーブ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Save{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090290",
@@ -197,8 +197,8 @@
    "code_refs": [],
    "box": "options_val",
    "jp": "いいえ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "No{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090298",
@@ -211,8 +211,8 @@
    "code_refs": [],
    "box": "options_val",
    "jp": "はい{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Yes{end}",
+   "status": "done"
   }
  ]
 }

@@ -22,6 +22,8 @@ from skill import SCRIPTS
 BOXES = ROOT / "docs/boxes.tsv"
 TEXT = ROOT / "work/qa/TEXT.tsv"
 HUD_ROW, BRACKETS = 128, 18     # "name (terrain)": the space and the brackets are fixed 6 px letters
+EXE_BASE = 0x8000F800           # RAM address of the program file's first byte
+NAME_PTRS, NAME_COUNT, TYPE_PTRS = 0x75A30, 45, 0x75AE4     # its pointers to unit names and movement types
 SKIPPED = {
     # docs/decisions.md D10, docs/re/exe.md
     "debug_log": "the developers' loading message",
@@ -47,6 +49,22 @@ def jp_px(text):
 def en_px(text):
     """Width of the longest English line, numbers at their widest."""
     return max(entext.line_px(re.sub(r"%(\d*)[a-zA-Z]", lambda m: "4" * int(m[1] or 1), text)))
+
+
+def hud_pairs():
+    """{(file offset of a name's pointer, of a movement type's pointer)}: the pairs a battle can show.
+
+    The program's unit table (80020DB8: unit at byte 0, type at 13) and form table (800217A8: unit at 0, type at 11).
+    """
+    exe = (insert.TREE / insert.EXE_PATH).read_bytes()
+    out = set()
+    for ram, size, at in ((0x8001786C, 0x20, 13), (0x80017ECC, 0x1C, 11)):
+        row = ram - EXE_BASE
+        while exe[row] != 0xFF:
+            if exe[row] < NAME_COUNT:
+                out.add((NAME_PTRS + 4 * exe[row], TYPE_PTRS + 4 * exe[row + at]))
+            row += size
+    return out
 
 
 def plain(text):
@@ -81,7 +99,6 @@ def main():
     ap.add_argument("--marker", action="store_true")
     a = ap.parse_args()
     limits, bad, rows, counts = boxes(), [], [], {}
-    names, types = [], []
     for ident, group, jp, en in strings():
         counts[group] = counts.get(group, 0) + 1
         if group in SKIPPED:
@@ -93,12 +110,13 @@ def main():
         # the original breaks its own lines at the box's edge: 240, 8 px past where English stops
         if jp_px(jp) > limit and group not in entext.WRAPPED:
             bad.append(f"{ident}: the Japanese is {jp_px(jp)} px, {group} is measured as {limit}")
-        if group in ("char_name", "unit_name", "move_type"):
-            (types if group == "move_type" else names).append(en_px(en) if en else 0)
         if en and en_px(en) > limit:
             bad.append(f"{ident}: {en_px(en)} px, {group} holds {limit}")
-    if any(names) and any(types) and max(names) + max(types) + BRACKETS > HUD_ROW:
-        bad.append(f"the longest name ({max(names)} px) and terrain type ({max(types)}) don't fit one {HUD_ROW} px row")
+    said = {int(at, 16): e["en"].replace("{end}", "") for _, e in insert.entries() if e["en"] for at in e["ptrs"]}
+    for row in {f"{said[a]}|{said[b]}" for a, b in hud_pairs() if a in said and b in said}:
+        px = en_px(row.replace("|", "")) + BRACKETS
+        if px > HUD_ROW:
+            bad.append(f"{row}: the name and movement type take {px} px of one {HUD_ROW} px row")
     TEXT.parent.mkdir(parents=True, exist_ok=True)
     TEXT.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
     print("\n".join(bad[:40]))

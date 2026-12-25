@@ -8,8 +8,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} あなたがやったの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Was this your doing?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0001",
@@ -18,8 +18,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} なんのことだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} What are you referring to?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0002",
@@ -28,8 +28,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}とぼけないで{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Don't play dumb.{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "、セイのことよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I mean Sei.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "覚醒させたんでしょ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You made him awaken, didn't you?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0005",
@@ -58,8 +58,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}・・なんだ、君なら喜んでいると思ったが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}...Oh? I thought you would be pleased.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ちがうのか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Was I wrong?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0007",
@@ -78,8 +78,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}あたりまえよ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Of course you were.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あの子をこれ以上苦しませるつもり{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Do you want to make that child suffer even more?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いっそあのまま眠っていた方が幸せだわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "He'd have been happier left asleep.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0010",
@@ -108,8 +108,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}戦力は多い方が良い{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}The more fighters we have, the better.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "三軍将が居なくなったとはいえ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The Three Generals may be gone,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まだ奴がいる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but that one is still out there.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0013",
@@ -138,8 +138,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}大丈夫、この間のブレスオーとの戦いで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}It's all right. The battle with Breth-O{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "データが残っていたわ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "left us its data.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これで奴も終わりよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is the end for that one too.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0016",
@@ -168,8 +168,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} ・・・そうかな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} ...I wonder.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0017",
@@ -178,8 +178,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} まだなにか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Is there something else?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0018",
@@ -188,8 +188,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}気づかないか{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}Have you not noticed?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマという少女が奴等にさらわれ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The girl named Ruma was taken by them...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そして戻ってきた{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and then she came back.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0021",
@@ -218,8 +218,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} まさか！そんなはずないわ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} No! That can't be!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0022",
@@ -228,8 +228,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}考えすぎかもしれんが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}Perhaps I am overthinking it,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "君も同じ目にあってるではないか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but the same thing happened to you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0024",
@@ -248,8 +248,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}それは・・・もし、本当なら{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}That's... If it's true,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキには辛い戦いになる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "this will be a painful battle for Yuki.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0026",
@@ -268,8 +268,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}・・・あのメガシードを受け継いだ少年か{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}...The boy who inherited the Megaseed?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシードを受け継ぐ者は皆{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Do all who inherit the Megaseed{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "同じ運命を辿るのか・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "follow the same fate...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0029",
@@ -298,8 +298,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}結果は見えているとでも？{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Are you saying the outcome is already clear?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "なら、あの子になんて言えばいいの？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Then what am I supposed to tell that child?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0031",
@@ -318,8 +318,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} 仕方がないことだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} That is how it must be.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0032",
@@ -328,8 +328,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そんなこと！わかってる{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}I know! I know that.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それが人類、いえ地球の為だという事を！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's for humanity... no, for the Earth!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "でも！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But still!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0035",
@@ -358,8 +358,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}いいか、もし奴が動きだしたら{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}Listen. If that one begins to move,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0036",
@@ -368,8 +368,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "どうなるかわかっているはずだ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "you know what will happen.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0037",
@@ -378,8 +378,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "人は・・・・・・{pause}人でいられなくなる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "People...{pause} will no longer be people.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0038",
@@ -398,8 +398,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}一時の感情に流され{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}Will you be swept away by a moment's emotion{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0040",
@@ -408,8 +408,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "大局を見失ってどうする{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and lose sight of the larger picture?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0041",
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "君はそれで過去と同じ過ちをするつもりか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Do you intend to repeat the mistake of your past?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0042",
@@ -428,8 +428,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そんなつもりは・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}I don't mean to...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0043",
@@ -438,8 +438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ただ、あんなことは私だけで十分・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's just... No one but me should go through that...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0044",
@@ -448,8 +448,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} 後悔しているのか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} Do you regret it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0045",
@@ -458,8 +458,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いいえ、むしろ感謝しているわ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}No. If anything, I'm grateful.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0046",
@@ -468,8 +468,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴等に復讐出来るのだから{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Now I can take revenge on them.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0047",
@@ -478,8 +478,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}わたしだ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}This is Marie.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0048",
@@ -488,8 +488,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・・そうか・・・わかった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...I see... Understood.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0049",
@@ -498,8 +498,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 彼女が気がついたそうよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} They say she's come to.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0050",
@@ -508,8 +508,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}歴史は繰り返される・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}History repeats itself...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0051",
@@ -518,8 +518,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "よくある言い回しだが、それを忘れるな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "A common enough phrase, but do not forget it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0052",
@@ -538,8 +538,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 大丈夫なのか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Are you okay?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0054",
@@ -548,8 +548,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}もう、心配性なんだから{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}Geez, you're such a worrywart.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0055",
@@ -558,8 +558,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "大丈夫だって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm fine, okay?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0056",
@@ -568,8 +568,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 失礼するよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Excuse me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0057",
@@ -578,8 +578,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} ルマちゃん、大丈夫！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Ruma-chan, are you okay!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0058",
@@ -588,8 +588,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} ミユさん、なんでここに{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} Miyu-san, why are you here?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0059",
@@ -598,8 +598,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}あたしもユウキ君同様{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Just like Yuki-kun,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0060",
@@ -608,8 +608,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ここでお世話になってるの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm being looked after here.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0061",
@@ -618,8 +618,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} お兄ちゃん・・・も？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} Onii-chan... too?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0062",
@@ -628,8 +628,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ああ、後で説明する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Yeah, I'll explain later.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0063",
@@ -638,8 +638,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}感動の再会を邪魔して悪いんだが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Sorry to spoil such a touching reunion,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0064",
@@ -648,8 +648,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "彼女に聞きたいことがある{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but there's something I want to ask her.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0065",
@@ -658,8 +658,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} あたしに・・・ですか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} Ask... me?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0066",
@@ -668,8 +668,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}バイドナーに囚われている間{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}While Bydonor was holding you,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0067",
@@ -678,8 +678,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴らは君に何か言っていなかったか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "did they say anything to you?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0068",
@@ -688,8 +688,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} 何か・・・ですか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} Like... what?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0069",
@@ -698,8 +698,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}そう・・・適正がどうしたとか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Well... something about aptitude,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0070",
@@ -708,8 +708,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "素質があるとか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "or having the right makings...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0071",
@@ -718,8 +718,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} セイ、何が言いたい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Sei, what are you getting at!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0072",
@@ -728,8 +728,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユウキ、気持ちはわかる{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yuki, I know how you feel.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0073",
@@ -738,8 +738,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だが・・・・・・非常に重要なことだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But... this is extremely important.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0074",
@@ -748,8 +748,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}・・・さぁ・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}...I'm not sure...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0075",
@@ -758,8 +758,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お兄ちゃんが襲われた後の記憶が{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "After Onii-chan was attacked,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0076",
@@ -768,8 +768,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あんまりなくって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I don't remember all that much...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0077",
@@ -778,8 +778,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} そうか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I see...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0078",
@@ -788,8 +788,8 @@
    "speaker": "アナウンス",
    "box": "dialogue",
    "jp": "{color:0E}アナウンス{color:0F}{nl} {indent}敵バイドナー戦闘員多数接近！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Announcement{color:0F}{nl} {indent}Large number of enemy Bydonor fighters approaching!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0079",
@@ -798,8 +798,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ジーン特殊部隊はただちに戦闘態勢へ移行{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "GENE Special Unit, move to battle readiness at once.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0080",
@@ -808,8 +808,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}やつら、ここの場所を！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}They've found this place!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0081",
@@ -818,8 +818,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "やはりブレスオーの奴が・・・{pause}いくぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "So Breth-O did...{pause} Let's go!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0082",
@@ -828,8 +828,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ、ごめん・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ruma, I'm sorry...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0083",
@@ -838,8 +838,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "全てを説明する時間がないんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "There's no time to explain everything.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0084",
@@ -848,8 +848,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}お兄ちゃん・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}Onii-chan...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0085",
@@ -858,8 +858,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あたしは大丈夫よ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll be fine...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0086",
@@ -868,8 +868,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} 私がルマちゃんを見てるから{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} I'll watch over Ruma-chan.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0087",
@@ -878,8 +878,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そうか・・・{pause}でも・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Okay...{pause} But...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0088",
@@ -888,8 +888,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "わかった、行って来る{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "All right. I'm off.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B1:0089",
@@ -898,8 +898,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} すぐ戻るから{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} I'll be right back.{page}{end}",
+   "status": "done"
   }
  ]
 }

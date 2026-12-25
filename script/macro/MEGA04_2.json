@@ -8,8 +8,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}・・・落下ノ衝撃ニヨル損傷アリ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}...DAMAGE FROM IMPACT OF FALL...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "機能一部故障・・・目的遂行ニ問題ナシ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "PARTIAL MALFUNCTION... NO EFFECT ON OBJECTIVE.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0002",
@@ -28,8 +28,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}ブレスオー様、お迎えにまいりました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} {indent}Breth-O-sama, we have come to escort you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0003",
@@ -48,8 +48,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} 我らバイドナーの三軍将がお待ちです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} The Three Generals of Bydonor await you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0005",
@@ -58,8 +58,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} バイドナー検索・・・メモリーサーチ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} QUERY: BYDONOR... SEARCHING MEMORY.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}該当スル名称ノ存在・・ナシ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}MATCHING DESIGNATION... NONE.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "排除スル！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "ELIMINATING!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0008",
@@ -98,8 +98,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ランドベクター{color:0F}{nl} そ、そんな・・・馬鹿な！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Land Vector{color:0F}{nl} N-No... Impossible!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} 貴様、なにをする！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} You! What are you doing!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} 障害物排除！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} ELIMINATING OBSTACLE!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} 我々が障害とでも言うのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} Do you call us an obstacle!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}最優先事項・・・バイオファイター消去{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}TOP PRIORITY... ERASE BIOFIGHTER.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "障害物、排除{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "ELIMINATING OBSTACLE.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0015",
@@ -158,8 +158,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} くっ・・・勝手にしろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} Ngh... Do as you please, then!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} いいのですかラクロス様{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} Is this all right, Lakross-sama?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}三軍将にはワシの方から言っておく{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} {indent}I shall inform the Three Generals myself.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前達は、バイオファイター抹殺だけに{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You will think of nothing but destroying the Biofighters.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "集中しろ、よいな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Is that clear?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0020",
@@ -208,8 +208,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} 了解しました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} Understood!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0021",
@@ -218,8 +218,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}見せてもらおうか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} {indent}Now, let us see{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンの実力ってやつをな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "what this machine can truly do!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_2:0023",
@@ -238,8 +238,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}ターゲット・インサイト{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}TARGET IN SIGHT.{page}{end}",
+   "status": "done"
   }
  ]
 }

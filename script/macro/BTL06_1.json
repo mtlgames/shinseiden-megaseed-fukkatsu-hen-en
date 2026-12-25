@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ベクターを全て倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat all Vectors{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL06_1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL06_1:0004",
@@ -48,8 +48,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}あんたの相手はあたしじゃないのよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}I'm not the one you're up against, darling.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL06_1:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ちゃんと戦ってデータを残しなさい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Now fight properly and leave me some good data.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL06_1:0006",
@@ -68,8 +68,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}死に急がなくても{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}There's no need to be in such a rush to die.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL06_1:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "とっておきのデザートで殺してあげるわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll kill you with a very special dessert.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL06_1:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマを返せぇぇぇぇぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Give Ruma baaaaack!{page}{end}",
+   "status": "done"
   }
  ]
 }

@@ -8,8 +8,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} こんなところでなにを？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} What are you doing out here?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND4:0001",
@@ -18,8 +18,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}空に・・・・流れ星が出ていたんで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}There was a shooting star... in the sky,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND4:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "願い事をしていたんです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "so I was making a wish.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND4:0003",
@@ -38,8 +38,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 何を祈ったの{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} What did you wish for?{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND4:0004",
@@ -48,8 +48,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ミユ{color:0F}{nl} {indent}みんなが・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Miyu{color:0F}{nl} {indent}That everyone...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND4:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキ君が・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "that Yuki-kun...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND4:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "無事に帰ってこれますようにって{end}",
-   "en": "",
-   "status": "todo"
+   "en": "would come home safely.{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND4:0007",
@@ -78,8 +78,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}マリィ{color:0F}{nl} そうか・・・・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Marie{color:0F}{nl} I see...{end}",
+   "status": "done"
   }
  ]
 }

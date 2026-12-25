@@ -8,8 +8,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}スデニ最終データ転送・・・完了シテイル{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}FINAL DATA ALREADY TRANSFERRED... COMPLETE.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・無駄ダ・・オ前達ニ明日ハナイ{br} {end}",
-   "en": "",
-   "status": "todo"
+   "en": "...USELESS... NO TOMORROW FOR YOU.{br} {end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・最後ノ審判ハ下サレタ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "THE LAST JUDGMENT HAS BEEN PASSED.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0003",
@@ -38,8 +38,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 黙れ！機械野郎！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Shut up, you damn machine!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユイ{color:0F}{nl} {indent}どこにデータを転送したの{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yui{color:0F}{nl} {indent}Where did you send the data?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それも何のデータを！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "And what data was it!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0006",
@@ -68,8 +68,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 確か・・アルマ・・奴に送ったのかも{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Maybe... Alma... It may have sent it there.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} じゃあルマもそこにいるのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} So Ruma's there too!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0008",
@@ -88,8 +88,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ああ、かもしれん{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Yeah, maybe.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だが、場所はもう分かっている{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But we already know the place.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}今度はあたし達がバイドナーの基地を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Now Bydonor's base is the one{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "攻撃する番ね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we get to attack.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}やっと・・・逢える・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Finally... I can see her...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B1:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイドナーの野郎ぜってぇゆるさねぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll never forgive those Bydonor bastards!{page}{end}",
+   "status": "done"
   }
  ]
 }

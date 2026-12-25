@@ -8,8 +8,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ただいま戻りました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} We're back.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0001",
@@ -18,8 +18,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} なんとか間に合ったな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} It seems you made it just in time.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0002",
@@ -28,8 +28,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ええ、ですが・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Yes, but...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0003",
@@ -38,8 +38,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}新たな敵です、マリィ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}There is a new enemy, Marie.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "魔神ブレスオーとかいう奴が・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It is called Breth-O, the Machine God...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0005",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴が本格的に我々を消しに来た・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "So it has come to wipe us out in earnest...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ちょ、ちょっといいかな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}H-Hey, can I ask something?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ゼグ達の格好・・・あれって？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That stuff Zeg and Yui had on... What was it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0009",
@@ -98,8 +98,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}ジーンが開発した{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}A weapon developed by GENE{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0010",
@@ -108,8 +108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "対ミューソルジャー兵器マシン・スーツ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "for use against Mu-Soldiers. The Machine Suit.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0011",
@@ -118,8 +118,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}戦闘能力を飛躍的に増大させることで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}It vastly increases the wearer's combat ability,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "貴方達バイオファイターをサポートする{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "in order to support you Biofighters.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0013",
@@ -138,8 +138,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・だけどあいつには通用しなかったな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...It didn't work on that thing, though.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0014",
@@ -148,8 +148,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} どういうこと？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} What do you mean?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0015",
@@ -158,8 +158,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}今度の敵には通用しないんです{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}It has no effect on this new enemy.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "最悪なのは、俺達バイオファイターも・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Worst of all, even we Biofighters...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0017",
@@ -178,8 +178,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} なんですって！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} What did you say!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0018",
@@ -188,8 +188,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}司令、Ｃ４８地区でバイドナー出現！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} {indent}Commander, Bydonor has appeared in Area C48!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "敵ミューソルジャー確認、戦闘員多数！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Enemy Mu-Soldier confirmed, along with numerous troops!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0020",
@@ -208,8 +208,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} たぶん奴だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} It's probably him!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0021",
@@ -218,8 +218,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} あのミューソルジャーの野郎か！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} That damn Mu-Soldier, huh!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0022",
@@ -228,8 +228,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 行くぞ、みんな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Let's go, everyone!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0023",
@@ -238,8 +238,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} 無茶だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} That's crazy!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0024",
@@ -248,8 +248,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 俺達が行かなくてどうする{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} If we don't go, who will?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あ、待ってよ！あたしも行く！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Ah, wait up! I'm coming too!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0026",
@@ -268,8 +268,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、行くぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki, let's go!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0027",
@@ -288,8 +288,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 妹さんを助けるんだろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} You're going to save your sister, aren't you?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0029",
@@ -298,8 +298,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・ああ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Yeah.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0030",
@@ -308,8 +308,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 心配するな、お前らをやらせはせんよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Don't worry. I won't let them get any of you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0031",
@@ -318,8 +318,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ゼグ・・・あんた・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Zeg... You...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0032",
@@ -328,8 +328,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} あんな思いは二度とごめんだからな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} I never want to go through that again...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0033",
@@ -338,8 +338,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} バイドナー！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Bydonor!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0034",
@@ -348,8 +348,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}バカな奴等だ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} {indent}What fools.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "無駄とわかっていてなぜ来るかの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Why do you come, when you know that it is useless?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0036",
@@ -368,8 +368,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} ほう、こいつらがそうか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} Huh, so these are the ones?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0037",
@@ -378,8 +378,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} キカン様、このラクロスにお任せを{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} Kikan-sama, leave this to me, Lakross.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0038",
@@ -388,8 +388,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}ああ、バイオファイターの実力{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Yeah, let's see what these Biofighters{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0039",
@@ -398,8 +398,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "見せてもらおう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "can really do.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0040",
@@ -408,8 +408,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} ターゲット・・バイオファイター・・確認{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} TARGET... BIOFIGHTER... CONFIRMED.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0041",
@@ -418,8 +418,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} き、貴様ブレスオー！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} Y-You! Breth-O!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0042",
@@ -428,8 +428,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}お前さんが、あのバイオハンターか{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}So you're that Biohunter, huh?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_4:0043",
@@ -438,8 +438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まぁいい、こちらも勝手にやらせてもらう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Eh, whatever. We're gonna do as we like too.{page}{end}",
+   "status": "done"
   }
  ]
 }

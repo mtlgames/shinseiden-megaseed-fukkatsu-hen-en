@@ -8,8 +8,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} エディどうだ？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} How's it look, Eddy?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0001",
@@ -18,8 +18,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} ユウキ・・・駄目ダ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} YUKI... IT IS NO GOOD.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0002",
@@ -28,8 +28,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} マリィ達はどうしたのかしら？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} I wonder what happened to Marie and the others?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0003",
@@ -38,8 +38,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}姿は見えないな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}There's no sign of them.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この中にも見あたらないぞ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "They're not in here, either.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0005",
@@ -58,8 +58,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}これだけ探しても見つからないって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}We've searched this much and still can't find them...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0006",
@@ -68,8 +68,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}まだ奴等との戦闘はあるんだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}There's more fighting with Bydonor to come.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "とにかくマリィ達を探そう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Anyway, let's look for Marie and the others.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} マリィー！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Marie!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ミユちゃーん、返事してー！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Miyu-chan! Answer me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 奴等、絶対にゆるさねぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} I'll never forgive those bastards!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0011",
@@ -118,8 +118,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} ふ、無駄なあがきを{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} Heh, still strugglin' for nothing.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0012",
@@ -128,8 +128,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} まぁ、奴にしては良くやったほうだけどね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} Well, considering who it was, not a bad job.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0013",
@@ -138,8 +138,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} 三軍将のキカン{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} Kikan, one of the Three Generals.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0014",
@@ -148,8 +148,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} 同じく、リグナ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} And likewise, Ligna.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0015",
@@ -158,8 +158,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} くっ！こんな時に{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Damn! At a time like this...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0016",
@@ -168,8 +168,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} こんな時だから来たのさ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} We came because it is a time like this.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイは！セイを返して！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Where's Sei!? Give Sei back!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0018",
@@ -188,8 +188,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} あきらめるんだね！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} You had best give up!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0019",
@@ -198,8 +198,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}しかし・・さすがだな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Gotta say, though... not bad.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "変身までしたミンを倒すとはなぁ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Ya beat Min, even transformed and all.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} いいかげん観念して、ルマを返しやがれ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Just give up already and hand Ruma over, damn it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0022",
@@ -228,8 +228,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}お前の妹か・・ミンの奴が管轄だったな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Your sister, huh... Min was in charge of that.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "最後を飾る立派な業績を残していったぞ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Left behind one hell of a final achievement, too.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマになにをした！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What did you do to Ruma!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0025",
@@ -258,8 +258,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} 教えるわけにはいかんな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} Can't tell ya that.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0026",
@@ -268,8 +268,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お前らぁぁぁぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You bastaaaards!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0027",
@@ -278,8 +278,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}わかってねぇな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Ya just don't get it.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10B1:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "無駄なんだよ！おめぇらじゃなぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's useless! Not a thing the likes of you can do!{page}{end}",
+   "status": "done"
   }
  ]
 }

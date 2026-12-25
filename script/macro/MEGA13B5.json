@@ -8,8 +8,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 今度こそ脱出だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} This time, we escape for real!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0001",
@@ -18,8 +18,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ああ、しかし出口が・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yeah, but the exit's...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0002",
@@ -28,8 +28,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} こんなもんじゃびくともしない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} This isn't enough to make it budge!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！どうする！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei! What do we do!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0004",
@@ -48,8 +48,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} くそぉぉぉぉぉ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Damn iiiiit!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0005",
@@ -58,8 +58,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} みんな、無事か！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Is everyone all right!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0006",
@@ -68,8 +68,8 @@
    "speaker": "一同",
    "box": "dialogue",
    "jp": "{color:0E}一同{color:0F}{nl} マリィ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Everyone{color:0F}{nl} Marie!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0007",
@@ -78,8 +78,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} さぁ、ぼやぼやしてないで脱出する！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Come on, stop dawdling and get out!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0008",
@@ -88,8 +88,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 行くぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Let's go!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ユウキ、行こう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Yuki, come on, let's go.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・いやだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...No.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0011",
@@ -118,8 +118,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユウキ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺は・・・ルマを助けられなかった・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I... couldn't save Ruma...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "約束したのに・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "And I promised...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0014",
@@ -148,8 +148,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} お前ルマちゃんが言ったこと忘れたのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Did you forget what Ruma-chan said!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ルマが言ったこと・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...What Ruma said...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0016",
@@ -168,8 +168,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} そうだ、彼女の死を無駄にするのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} That's right! Are you going to let her death be for nothing!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ルマ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0018",
@@ -188,8 +188,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 時間がない{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} There is no time.{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "、急いでくれ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Hurry!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0020",
@@ -208,8 +208,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}さぁ、立て{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Come on, get up.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "立つんだユウキ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "On your feet, Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ああ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Yeah.{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "、わかった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Okay.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0024",
@@ -248,8 +248,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}辛い戦いでしたが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}It was a painful battle,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これで・・・終わりですね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but with this... it is over, isn't it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0026",
@@ -268,8 +268,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}残念だが・・・それはちがう{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Unfortunately... it is not.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まだ戦いは終わってはいない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The battle has not ended yet.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 終わりじゃないってどういうことだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What do you mean, it's not over!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0029",
@@ -298,8 +298,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}今倒したのはメイザース本体ではない{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}What you just defeated was not Meysarth's main body.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・残念だが・・端末の一つにすぎない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...Unfortunately, it was only one of its terminals.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0031",
@@ -318,8 +318,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 端末って、あれが・・・ですか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} A terminal...? That thing was!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0032",
@@ -328,8 +328,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} そうだ、本体は別にある{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yes. The main body is elsewhere.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0033",
@@ -338,8 +338,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 本体ってなんだよ、別にあるってどこに！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What do you mean, main body!? Elsewhere where!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0034",
@@ -348,8 +348,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}メイザース本体の場所は・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}The place where Meysarth's main body lies is...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "月だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the Moon!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B5:0036",

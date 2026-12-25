@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ベクターを全て倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat all Vectors{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキかセイが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki or Sei falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい、お前{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Hey, you.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今日こそ逃がさないぞ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're not getting away this time.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0006",
@@ -68,8 +68,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}お前達、まだ自分の置かれている{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Don't you darlings understand yet{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "状況がわからないの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "what sort of position you're in?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} どういうことだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What do you mean?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0009",
@@ -98,8 +98,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}こういうことよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}I mean this.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0010",
@@ -108,8 +108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "リグナ！やってちょうだい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Ligna! Be a dear and do it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0011",
@@ -118,8 +118,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} ＯＫ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} OK!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} あれは！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} That's...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0013",
@@ -138,8 +138,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あの笛を吹かせてはだめ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Don't let her play that flute!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "セイが！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sei will...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0015",
@@ -158,8 +158,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ウォォォォォォ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Grrraaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0016",
@@ -168,8 +168,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}ほほほほほ、いい気味よ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Oh-ho-ho-ho! It simply serves you right.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "仲間に殺されな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Be killed by your own friend!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0018",
@@ -188,8 +188,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ちっ、汚い奴{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Tch, you dirty bastard.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0019",
@@ -198,8 +198,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} さぁやっておしまい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Now, finish them off!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0020",
@@ -208,8 +208,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ウォォォォォ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Grrraaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイお願い、やめて！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei, please, stop!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0022",
@@ -228,8 +228,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ウウウウ・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Grrr...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0023",
@@ -238,8 +238,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} あの野郎の笛だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} It's that damn flute of hers!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0024",
@@ -248,8 +248,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} くっ、なにやってるミン！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Ngh, what are you doing, Min!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0025",
@@ -258,8 +258,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} ゆ、油断したわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} I-I let my guard down.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0026",
@@ -268,8 +268,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} セイ、早くこいつらをやっておしまい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Sei, hurry up and finish them off!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0027",
@@ -278,8 +278,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ウォォォォォ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Grrraaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0029",
@@ -298,8 +298,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} させるか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Oh no, you don't!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0030",
@@ -308,8 +308,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} くっ、この辺が潮時か{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Ngh, time to withdraw, I suppose.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0031",
@@ -318,8 +318,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} あとは、セイとベクターに任せたわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} I'll leave the rest to Sei and the Vectors.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0032",
@@ -328,8 +328,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ウぅぅぅぅぅ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Grrr...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0033",
@@ -338,8 +338,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマを返せぇぇぇぇぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Give Ruma baaaaack!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0034",
@@ -348,8 +348,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0035",
@@ -358,8 +358,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} すまない・・・俺は・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I'm sorry... I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0036",
@@ -368,8 +368,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまない・・・撤退する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... I'm pulling out.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0037",
@@ -378,8 +378,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}I'm the one...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A1:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "who has to stay strong...{page}{end}",
+   "status": "done"
   }
  ]
 }

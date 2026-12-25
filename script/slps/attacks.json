@@ -27,8 +27,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ソニックブラスター{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sonic Blaster{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007828",
@@ -41,8 +41,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "グランドパイル{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Ground Pile{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007838",
@@ -55,8 +55,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "スピアスラスト{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Spear Thrust{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007848",
@@ -69,8 +69,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ホイールスピンクラッシュ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Wheel Spin Crash{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007864",
@@ -83,8 +83,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "トルネードアロー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tornado Arrow{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007878",
@@ -97,8 +97,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "バタフライストリーム{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Butterfly Stream{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007890",
@@ -111,8 +111,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "サモンサラマンダー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Summon Salamander{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0078A4",
@@ -125,8 +125,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "フレアーサークル{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Flare Circle{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0078B8",
@@ -139,8 +139,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "プラズマキャノン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Plasma Cannon{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0078CC",
@@ -153,8 +153,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "モーメントブレイド{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Moment Blade{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0078E0",
@@ -167,8 +167,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ツインローマブラスター{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Twin Roma Blaster{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0078F8",
@@ -181,8 +181,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ジャンプエルボーアタック{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Jump Elbow Attack{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007914",
@@ -196,8 +196,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "Ｖツインコンボ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "V Twin Combo{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007924",
@@ -211,8 +211,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "オーバーヘッドクロス{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Overhead Cross{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x00793C",
@@ -225,8 +225,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ダンシングショット{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Dancing Shot{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007950",
@@ -239,8 +239,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "グラビティホール{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Gravity Hole{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007964",
@@ -253,8 +253,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ライトニングボルト{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Lightning Bolt{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007978",
@@ -267,8 +267,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "アースウエイブ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Earth Wave{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007988",
@@ -281,8 +281,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "エナジーナックル{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Energy Knuckle{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x00799C",
@@ -295,8 +295,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "スピリットボマー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Spirit Bomber{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0079B0",
@@ -309,8 +309,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "コークスクリュー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Corkscrew{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0079C4",
@@ -324,8 +324,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ソニックウイング{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sonic Wing{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0079D8",
@@ -338,8 +338,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "アースブロウ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Earth Blow{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0079E8",
@@ -352,8 +352,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "サイレントフェザー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Silent Feather{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0079FC",
@@ -366,8 +366,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "テアクロー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tear Claw{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007A08",
@@ -380,8 +380,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "アイアンクロー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Iron Claw{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007A18",
@@ -394,8 +394,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ファイバード{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Firebird{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007A28",
@@ -408,8 +408,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "フローズンウエイブ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Frozen Wave{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007A3C",
@@ -422,8 +422,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "スクリューウエイブ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Screw Wave{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007A50",
@@ -437,8 +437,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ローリングドロップ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Rolling Drop{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007A64",
@@ -451,8 +451,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "スパイラルアッパー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Spiral Upper{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007A78",
@@ -465,8 +465,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ダッシュアッパー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Dash Upper{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007A8C",
@@ -479,8 +479,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "デストロイドキヤノン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Destroid Cannon{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007AA4",
@@ -493,8 +493,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "リベットガン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Rivet Gun{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007AB4",
@@ -507,8 +507,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "アームパンチ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Arm Punch{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007AC4",
@@ -521,8 +521,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ギガブラスター{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Giga Blaster{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007AD4",
@@ -535,8 +535,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "メガショット{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Mega Shot{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007AE4",
@@ -549,8 +549,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "エンジェルショット{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Angel Shot{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007AF8",
@@ -563,8 +563,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "エンジェルブラスト{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Angel Blast{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007B0C",
@@ -577,8 +577,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ベクターハープーン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Vector Harpoon{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007B20",
@@ -592,8 +592,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ベクターショット{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Vector Shot{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007B34",
@@ -608,8 +608,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ベクターパンチ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Vector Punch{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007B44",
@@ -622,8 +622,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "バスターハウンド{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Buster Hound{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007B58",
@@ -636,8 +636,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ドリルワイア{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Drill Wire{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007B68",
@@ -650,8 +650,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "タグピアッシング{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tag Piercing{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007B7C",
@@ -664,8 +664,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ロークデッドリー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Rogue Deadly{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007B90",
@@ -678,8 +678,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "バスターファング{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Buster Fang{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007BA4",
@@ -692,8 +692,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ウイングバルカン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Wing Vulcan{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007BB8",
@@ -706,8 +706,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "サンドクラッシュ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sand Crash{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007BCC",
@@ -720,8 +720,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "アースクエイク{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Earthquake{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007BDC",
@@ -734,8 +734,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ヘビースマッシュ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Heavy Smash{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007BF0",
@@ -748,8 +748,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ソニックウエイブ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sonic Wave{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007C04",
@@ -762,8 +762,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ブラッディフライト{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Bloody Flight{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007C18",
@@ -776,8 +776,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ダークネイル{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Dark Nail{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007C28",
@@ -790,8 +790,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "スクリューランス{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Screw Lance{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007C3C",
@@ -804,8 +804,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "貫く光線{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Piercing Ray{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007C48",
@@ -818,8 +818,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ボディアタック{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Body Attack{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007C58",
@@ -833,8 +833,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "オーラブレード{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Aura Blade{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007C68",
@@ -847,8 +847,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ヘブンズゲート{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Heaven's Gate{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007C78",
@@ -861,8 +861,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ソウルジェノサイド{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Soul Genocide{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007C8C",
@@ -875,8 +875,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ソウルドレイン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Soul Drain{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007C9C",
@@ -889,8 +889,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "デモンロアー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Demon Roar{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007CAC",
@@ -903,8 +903,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ヘルストーム{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Hellstorm{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007CBC",
@@ -917,8 +917,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ダイヤモンドダスト{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Diamond Dust{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007CD0",
@@ -931,8 +931,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "サイドワインダー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sidewinder{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007CE4",
@@ -945,8 +945,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ヘルブレイク{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Hell Break{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007CF4",
@@ -959,8 +959,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ブラッディネイル{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Bloody Nail{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007D08",
@@ -973,8 +973,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ブラッディボール{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Bloody Ball{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007D1C",
@@ -987,8 +987,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "パワーバスター{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Power Buster{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007D2C",
@@ -1001,8 +1001,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ジェノサイドブラスター{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Genocide Blaster{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007D44",
@@ -1015,8 +1015,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ヘルショット{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Hell Shot{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007D54",
@@ -1030,8 +1030,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "マッドアーム{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Mad Arm{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007D64",
@@ -1044,8 +1044,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ガトリング{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Gatling{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007D70",
@@ -1058,8 +1058,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ヒーリング{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Healing{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007D7C",
@@ -1072,8 +1072,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ＢＮショット{end}",
-   "en": "",
-   "status": "todo"
+   "en": "BN Shot{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007D8C",
@@ -1086,8 +1086,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "マイトスタッフ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Might Staff{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007D9C",
@@ -1100,8 +1100,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "レーザーナイフ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Laser Knife{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007DAC",
@@ -1115,8 +1115,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "マシンブラスト{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Machine Blast{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007DBC",
@@ -1129,8 +1129,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "レーザーブレイド{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Laser Blade{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007DD0",
@@ -1144,8 +1144,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ハンドガン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Handgun{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007DDC",
@@ -1158,8 +1158,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ワイルドインパルス{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Wild Impulse{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007DF0",
@@ -1172,8 +1172,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ソウルブロー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Soul Blow{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007E00",
@@ -1186,8 +1186,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ニードルストローク{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Needle Stroke{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007E14",
@@ -1200,8 +1200,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "トルネードブレイク{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tornado Break{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007E28",
@@ -1214,8 +1214,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "バイオブロー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Bio Blow{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007E38",
@@ -1228,8 +1228,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "フェザーバルカン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Feather Vulcan{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007E4C",
@@ -1242,8 +1242,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ヘビーナックル{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Heavy Knuckle{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007E5C",
@@ -1256,8 +1256,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "メガクラッシュ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Mega Crash{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007E6C",
@@ -1270,8 +1270,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ヒーリングボール{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Healing Ball{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007E80",
@@ -1284,8 +1284,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "リフレクトカウント{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Reflect Count{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007E94",
@@ -1298,8 +1298,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "フライファング{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Fly Fang{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007EA4",
@@ -1312,8 +1312,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "フェザーショット{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Feather Shot{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007EB8",
@@ -1326,8 +1326,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ウイングクロー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Wing Claw{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007EC8",
@@ -1340,8 +1340,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ライトニングコンボ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Lightning Combo{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007EDC",
@@ -1354,8 +1354,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ウォーターシャフト{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Water Shaft{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007EF0",
@@ -1368,8 +1368,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "バスターフィン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Buster Fin{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007F00",
@@ -1382,8 +1382,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ウォータパンチ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Water Punch{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007F10",
@@ -1396,8 +1396,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ニードルスパイク{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Needle Spike{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007F24",
@@ -1410,8 +1410,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "ハイキック{end}",
-   "en": "",
-   "status": "todo"
+   "en": "High Kick{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007F30",
@@ -1424,8 +1424,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "スピニングキック{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Spinning Kick{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007F44",
@@ -1438,8 +1438,8 @@
    "code_refs": [],
    "box": "attack_name",
    "jp": "バイオクラッシュ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Bio Crash{end}",
+   "status": "done"
   }
  ]
 }

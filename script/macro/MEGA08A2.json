@@ -8,8 +8,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} ぐわぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} Gwah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0001",
@@ -18,8 +18,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} うっ・・・くっ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ugh... Ngh...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0002",
@@ -28,8 +28,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユウキ、ここは一旦引き上げるぞ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yuki, we're pulling back for now!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ゼグ、ユウキを連れて行ってくれ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Zeg, take Yuki with you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} セイお前は？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} What about you, Sei?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0005",
@@ -58,8 +58,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ここは何とか俺が食い止める{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}I'll hold the line here somehow.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "早く行け！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Hurry up and go!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0007",
@@ -78,8 +78,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ・・・わかった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} ...All right.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ、待ってるからね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei, I'll be waiting for you, okay?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0009",
@@ -98,8 +98,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ああ、すぐ行く{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yeah, I'll be right behind you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0010",
@@ -108,8 +108,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} 待て！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} Wait!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0011",
@@ -118,8 +118,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} お前の相手は俺だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} You're up against me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0012",
@@ -128,8 +128,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}お前は・・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}You...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "何故我々の邪魔をする{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Why do you get in our way?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0014",
@@ -148,8 +148,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}前にも別の奴に言ったが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}I told another one of you this before,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイターの役目だからさ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but it's what a Biofighter is for.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0016",
@@ -168,8 +168,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}バイオファイターだと？！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}A Biofighter!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "貴様が？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0018",
@@ -188,8 +188,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}笑わせるな{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}Don't make me laugh.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "本物のバイオファイターでないことは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That you're no real Biofighter{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "知っているぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is something I know full well!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0021",
@@ -218,8 +218,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}俺が本物じゃない・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}I'm not a real one...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "確か・・前にもそう言った奴がいた・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Come to think of it... someone else told me that, too...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0023",
@@ -238,8 +238,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}貴様は・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}You...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そう、我々の仲間と言った方がふさわしい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, it would be more fitting to call you one of us.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0025",
@@ -258,8 +258,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}仲間だと？！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}One of you!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0026",
@@ -268,8 +268,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}冗談じゃない！！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}You must be joking!!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺をお前ら化け物と一緒にするなっ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Don't lump me in with you monsters!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0028",
@@ -288,8 +288,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}俺にはわかる{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}I can tell.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "貴様は我々と同じモノだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You are the same thing we are.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0030",
@@ -308,8 +308,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} くだらない、動揺させようとしても無駄だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Ridiculous. You're wasting your time trying to rattle me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0031",
@@ -318,8 +318,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}まぁいい、よく考えてみることだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}Very well. But give it some careful thought:{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0032",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "なぜ貴様だけが操られるのかをな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "why is it that only you can be controlled...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0033",
@@ -338,8 +338,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} なんだと・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} What did you say...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0034",
@@ -348,8 +348,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} 今回は同じ仲間として見逃してやる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} I'll let you go this time, as one of our own!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0035",
@@ -358,8 +358,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} うるさい！俺はバイオファイターだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Shut up! I'm a Biofighter!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0036",
@@ -368,8 +368,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}バイオファイター同士で戦う姿が{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}Biofighter against Biofighter...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0037",
@@ -378,8 +378,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "目に浮かぶわ！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I can just picture it now!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA08A2:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ふはははははははははははは！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Fwa-ha-ha-ha!!{page}{end}",
+   "status": "done"
   }
  ]
 }

@@ -168,3 +168,16 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - 兄妹, 兄弟: brother and sister; Byuk is the elder brother, Fal the younger sister.
 - サンプル: specimen. 訓練場: training hall. 格納庫: hangar. 自爆装置: self-destruct.
 - ターゲット・インサイト: TARGET IN SIGHT. タイムリミット, 限界時間: time limit.
+- レーザー砲: laser cannon. 麻酔銃: tranquilizer gun. ＭＭＡＳ装置: MMAS device. カプセル: capsule. 電磁層: electromagnetic layer.
+- 諜報部, 情報部: intelligence division. 開発部: development team; 兵器開発部: weapons development. 特殊部隊: Special Unit.
+- 射撃場: shooting range. 解析ステーション: analysis station. 特殊防壁: special protective barrier. 研究室Ｄ０４: Lab D04.
+- Ｃ１３ブロック: Block C13; Ｂ２１ポイント, ポイントＦ１７: Point B21, Point F17; Ｎｏ１３: No. 13; Ｐ４レベル: P4-level.
+- ジーン特殊部隊出動: "GENE Special Unit, move out!" 第１種警戒体制: "All hands on Level 1 alert!" 応答願います: "Please come in."
+- 変身: transform; 強制変身モード: forced transformation mode; 変身拒否反応: transformation rejection response.
+- 情報体: body of information. 本体 (Meysarth's): main body. 裏の第８レポート: secret Eighth Report. 報道管制: press blackout.
+- メガシード消去プロジェクト / プログラム: MEGASEED ERASURE PROJECT / PROGRAM. 消去命令: an order to erase.
+- 魔術: magic; 魔法陣: magic circle; イケニエ: sacrifice; 悪魔 (Ligna's true form): demon. 宿敵: sworn enemy.
+- 完全な生命体: complete life-form. 第２世代バイオテクノロジー: second-generation biotechnology.
+- 保険 (Yui's role): insurance; 監視役: the one who watches Sei.
+- Forms on the unit screen: 素体 Host Body, 高速 High-Speed, 水中 Underwater, 究極 Ultimate. 地形効果: Terrain. 前半 / 後半: Part 1 / Part 2.
+- ぷははは (Zeg): Bwa-ha-ha-ha! 機械野郎: damn machine. ロボット君: Robot-kun.

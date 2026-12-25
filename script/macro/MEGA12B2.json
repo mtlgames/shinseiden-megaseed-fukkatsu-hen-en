@@ -8,8 +8,8 @@
    "speaker": "アナウンス",
    "box": "dialogue",
    "jp": "{color:0E}アナウンス{color:0F}{nl} 地下炉心がまもなく臨界点に達します！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Announcement{color:0F}{nl} The underground reactor core will soon reach criticality!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0001",
@@ -18,8 +18,8 @@
    "speaker": "アナウンス",
    "box": "dialogue",
    "jp": "{color:0E}アナウンス{color:0F}{nl} {indent}基地内にいるすべての作業員及び{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Announcement{color:0F}{nl} {indent}All workers and personnel inside the base,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "関係者は至急脱出してください{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "please evacuate immediately.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0003",
@@ -38,8 +38,8 @@
    "speaker": "アナウンス",
    "box": "dialogue",
    "jp": "{color:0E}アナウンス{color:0F}{nl} 繰り返します{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Announcement{color:0F}{nl} We repeat.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}なんでだよ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}But why?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ブレスオーは居なくなったのに！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Breth-O's gone!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0006",
@@ -68,8 +68,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}奴はメインコンピュータに{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}It planted a virus{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ウイルスを仕組んだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "in the main computer.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0008",
@@ -88,8 +88,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}コンピュータ自体を破壊しなくては{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Unless we destroy the computer itself,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "間に合わない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we will not make it in time!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}了解しました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Understood.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} でもここからじゃ、時間が！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} But from here, there's not enough time!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}あきらめるな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Don't give up.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "コンピュータルームへ行くぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We're heading for the computer room!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ドアが！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} The door!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0015",
@@ -158,8 +158,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 俺達を行かせないつもりか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} So it doesn't mean to let us through.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ゼグ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Zeg!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} こっちからも！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Over here too!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0018",
@@ -188,8 +188,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} こちら側から脱出するぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} We'll get out this way!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 駄目だ、囲まれた！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} No good, we're surrounded!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0020",
@@ -208,8 +208,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こいつらまだ動いてるのかよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} These things are still moving?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0021",
@@ -218,8 +218,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ああ、メインコンピュータを止めない限り{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Yeah. Unless we stop the main computer,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつらも止まらない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "they won't stop either.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0023",
@@ -238,8 +238,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なにか方法がないのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Isn't there some way?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}中枢部は一つのブロックとして{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}The core is its own block,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "独立している{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "independent of the rest.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0026",
@@ -268,8 +268,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}電源を落としても{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Even if we cut the power,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "緊急発電装置で稼働する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "it'll run on the emergency generators.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 直接破壊するしかないってことか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} So we've gotta smash it directly, huh?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0029",
@@ -298,8 +298,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 行きましょう！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Let's go!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B2:0030",
@@ -308,8 +308,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} この数だ、気をつけろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} There's a lot of them. Be careful!{page}{end}",
+   "status": "done"
   }
  ]
 }

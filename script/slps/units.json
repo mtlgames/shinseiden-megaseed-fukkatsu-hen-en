@@ -12,8 +12,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "ジーンの隊員{end}",
-   "en": "",
-   "status": "todo"
+   "en": "GENE Member{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007F68",
@@ -26,8 +26,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "レーザー砲{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Laser Cannon{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007F74",
@@ -40,8 +40,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "ＭＭＡＳ装置{end}",
-   "en": "",
-   "status": "todo"
+   "en": "MMAS Device{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007F84",
@@ -55,8 +55,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "椅子の人{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Person in Chair{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007F90",
@@ -73,8 +73,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "倒れている人{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Fallen Person{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007FA0",
@@ -87,8 +87,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "アルマ親衛隊{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Alma's Guard{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007FB0",
@@ -101,8 +101,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "スカイベクター{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sky Vector{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007FC0",
@@ -115,8 +115,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "シーベクター{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sea Vector{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007FD0",
@@ -129,8 +129,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "ランドベクター{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Land Vector{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007FE0",
@@ -143,8 +143,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "サイトメガロ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Cytomegalo{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x007FF0",
@@ -157,8 +157,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "キャサヌール{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Casanule{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x008000",
@@ -171,8 +171,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "ハンターン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Hantern{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x00800C",
@@ -185,8 +185,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "ラクロス{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Lakross{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x008018",
@@ -199,8 +199,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "ミクソーマ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Miksoma{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x008024",
@@ -213,8 +213,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "クロイツフェルト{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Kreuzfeld{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x008038",
@@ -227,8 +227,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "ヴァリオラ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Variola{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x008044",
@@ -243,8 +243,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "メイザース{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Meysarth{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x008050",
@@ -259,8 +259,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "ブレスオー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Breth-O{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x00805C",
@@ -273,8 +273,8 @@
    "code_refs": [],
    "box": "unit_name",
    "jp": "Ａ・コマンダー{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Assault Commander{end}",
+   "status": "done"
   }
  ]
 }

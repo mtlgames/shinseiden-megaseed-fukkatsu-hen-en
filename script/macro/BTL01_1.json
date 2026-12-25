@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ベクターを４体以上倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat 4 or more Vectors{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_1:0004",
@@ -48,8 +48,8 @@
    "speaker": "ロボット",
    "box": "dialogue",
    "jp": "{color:0E}ロボット{color:0F}{nl} {indent}・・・対象ノ生命力低下・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Robot{color:0F}{nl} {indent}...TARGET'S VITALITY FALLING.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_1:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシード保存ニハ回復ガ有効・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "RECOVERY EFFECTIVE FOR PRESERVING MEGASEED...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_1:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "優先オプションヲ{color:0A}ヒーリング{color:0F}ニ変更{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "CHANGING PRIORITY OPTION TO {color:0A}HEALING{color:0F}.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ロボット",
    "box": "dialogue",
    "jp": "{color:0E}ロボット{color:0F}{nl} {indent}・・・対象ノ精神力、急激ニ消耗・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Robot{color:0F}{nl} {indent}...TARGET'S MENTAL STRENGTH DRAINING RAPIDLY.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_1:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ＢＰノ消費ヲ抑エヨ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "CONSERVE BP...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_1:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ＢＰノ消費ヲ抑エヨ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "CONSERVE BP...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ロボット",
    "box": "dialogue",
    "jp": "{color:0E}ロボット{color:0F}{nl} {indent}・・・戦況分析・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Robot{color:0F}{nl} {indent}...ANALYZING BATTLE SITUATION...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_1:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "現状デハ攻勢ガ最適ト判断{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "OFFENSIVE JUDGED OPTIMAL AT PRESENT.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_1:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "必殺技ノ使用ヲ薦メル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "USE OF SPECIAL MOVES RECOMMENDED.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_1:0013",
@@ -138,8 +138,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ど、どうして、俺が・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} W-Why me...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL01_1:0014",
@@ -148,8 +148,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   }
  ]
 }

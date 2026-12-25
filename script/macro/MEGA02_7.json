@@ -8,8 +8,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} 急げ、ミン様に報告だ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} Hurry! Report to Min-sama!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0001",
@@ -18,8 +18,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}わ、わたしの・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}M-My...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "かわいいミューソルジャーが・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "my sweet little Mu-Soldier...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0003",
@@ -38,8 +38,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}残念だったな{pause}、さぁ、どうする{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}What a shame.{pause} So, what will you do now?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0004",
@@ -48,8 +48,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}くっくくくく、面白い！{pause}面白いわ！{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Heh-heh-heh... Fascinating!{pause} Simply fascinating!{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "このままいけば・・・本物になる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "At this rate... you'll become the real thing!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・何を言ってる・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...What are you talking about?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0007",
@@ -78,8 +78,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}・・・将来が楽しみだわ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}...I do look forward to your future, darling.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "じゃあね、また逢いましょう！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Ta-ta! Let's meet again!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0009",
@@ -98,8 +98,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} ちっ、逃げたのか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} Tch, ran away, did you...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0010",
@@ -118,8 +118,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} おいおい、そんな厳しい目をするなよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} Come now, don't glare at me like that.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 俺達に何の用だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What do you want with us!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0013",
@@ -138,8 +138,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}ったく、助けてやったろ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}Good grief. I did save you, you know.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "感謝の一言ぐらいあってもいいだろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You could at least give me a word of thanks.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 誰も頼んじゃいない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Nobody asked you to.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0016",
@@ -168,8 +168,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}まったく、素直じゃないな・・・{pause}まぁいい{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}Honestly, you're not one to admit things...{pause} Oh well.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "本部に案内するよう言われてるんでね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I've been told to show you to headquarters.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0018",
@@ -188,8 +188,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 本部！何のだよ・・・・{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Headquarters!? Whose...?{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まさか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Don't tell me...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0020",
@@ -208,8 +208,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} 信用ないな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} You really don't trust me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あたりまえだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Of course I don't.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だいたい・・俺と{pause}・・同じ・・姿して{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I mean...{pause} you look the same... as me...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0023",
@@ -238,8 +238,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}かなり消耗が激しいな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}He's pretty badly drained.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "どうする、ロボット君？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What will it be, Robot-kun?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0025",
@@ -258,8 +258,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・ユウキ生存確率・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}...YUKI'S PROBABILITY OF SURVIVAL...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ＯＫ・・救助ヲ要請スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "OK... REQUESTING RESCUE.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0027",
@@ -278,8 +278,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}よし、商談成立{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}Good. We have a deal.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_7:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "じゃ案内するから、ついて来てくれ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll lead the way, so follow me.{page}{end}",
+   "status": "done"
   }
  ]
 }

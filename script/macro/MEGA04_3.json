@@ -8,8 +8,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} ちっ、邪魔が入りおったか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} Tch, we were interrupted...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_3:0001",
@@ -18,8 +18,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} こんなもんだろ、引くぞ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} That'll do. We're pulling out.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_3:0002",
@@ -28,8 +28,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} こ、これはキカン軍師{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} S-Strategist Kikan!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_3:0003",
@@ -38,8 +38,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} ブレスオーの奴が気になるな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} Somethin' bugs me about that Breth-O...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_3:0004",
@@ -48,8 +48,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}と、いいますと・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} {indent}Whatever do you mean...?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_3:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "やはり落下の衝撃で・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "So the shock of the fall did indeed...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_3:0006",
@@ -68,8 +68,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}それもあるが・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}That's part of it...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_3:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴ぁ俺達とは違うからな{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But that thing ain't the same as us.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_3:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まぁいい、行くぞ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Eh, whatever. Let's go.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_3:0009",
@@ -98,8 +98,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} はっ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} Yes, sir!{page}{end}",
+   "status": "done"
   }
  ]
 }

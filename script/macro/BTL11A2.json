@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 リグナを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Ligna{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキかセイが倒された場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki or Sei falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0004",
@@ -48,8 +48,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}この気配・・・まさか！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}This presence... It cannot be!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ぐずぐずはしていられない、最後の手段よ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I have no time to waste. This is my last resort.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 来るか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Bring it on!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0007",
@@ -78,8 +78,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}今夜は月が出ている{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}The moon is out tonight.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今こそあたしの本当の力を見せてあげる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Now I shall show you my true power!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0009",
@@ -98,8 +98,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}我が神メイザースよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Meysarth, my God!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0010",
@@ -108,8 +108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "全能なるその偉大な力で我を導きたまえ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Guide me with your great, almighty power!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}こ、これがこいつの本来の姿だって・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}T-This is her true form...?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まるで・・・神話に出てくる・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's like... something out of a myth...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0013",
@@ -138,8 +138,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}そう、古来より恐れられ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Yes. I have been feared since ancient times.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "下等な人間どもは私を見て叫ぶ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "When you lowly humans see me, you scream...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "悪魔とね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "\"Demon.\"{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}まだ、まだ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Not yet! I'm not done yet!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "黙ってやられるわけにはいかねぇんだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm not gonna just stand here and get beaten!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0018",
@@ -188,8 +188,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} メガシード消え去りな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Vanish, Megaseed!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ユイ、それに・・・セイお前か！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Yui, and... Sei, is that you!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0020",
@@ -208,8 +208,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ああ、俺もやっとメガシードになれたよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yeah. I've finally become Megaseed, too.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ったく、毎回おいしすぎるんだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Man, you always get the best entrances.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0022",
@@ -228,8 +228,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} ぐっ、メガシードが二人に{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Ngh, now there are two Megaseeds.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0023",
@@ -238,8 +238,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} だが、アルマ様が復活した今もう遅いわ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} But Alma-sama has revived. You are too late!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}アルマってなんだ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What is Alma!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "何が目的だ、答えろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What are you after!? Answer me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0026",
@@ -268,8 +268,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}我らの計画は既に最終段階！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Our plan is already in its final stage!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "後はお前達メガシードさえいなければ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If only you Megaseeds were not here!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0028",
@@ -288,8 +288,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}アルマ様が復活した今{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Now that Alma-sama has revived,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前たちに明日はこない・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "there is no tomorrow for you...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前達下等生物は・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You lower life-forms...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "消えて・・なくなるだけ・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "will only... vanish...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0032",
@@ -328,8 +328,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} くっ、くそぉぉぉぉぉっ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ngh, daaaaamn it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0033",
@@ -338,8 +338,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0034",
@@ -348,8 +348,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}冷静な・・・判断を失っては{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Lose your cool judgment...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・奴等に勝てない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and you can't beat them.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0036",
@@ -368,8 +368,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... The rest is up to you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0037",
@@ -378,8 +378,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}I'm the one...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A2:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "who has to stay strong...{page}{end}",
+   "status": "done"
   }
  ]
 }

@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ブレスオーを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Breth-O{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}オペレーション妨害排除{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}OPERATION OBSTRUCTED. ELIMINATING.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ターゲット確認{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "TARGET CONFIRMED.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0006",
@@ -68,8 +68,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}ターゲットだと{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Target?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ああ、バイオファイターのことかよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, ya mean the Biofighters.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前は奴を倒すためだけの存在だったな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Right, takin' them down is the only thing ya exist for.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}オペレーション確認{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}OPERATION CONFIRMED.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0010",
@@ -108,8 +108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイター削除実行{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "EXECUTING BIOFIGHTER DELETION.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ターゲット確認{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "TARGET CONFIRMED.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0012",
@@ -128,8 +128,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}割り込みは気にくわねえが・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}I don't like it buttin' in...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ここは一旦引くぞ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but we're pullin' out for now.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0014",
@@ -148,8 +148,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} キ、キカン軍師、しかしそれでは！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} S-Strategist Kikan! But if we do that...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0015",
@@ -158,8 +158,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}機械ってのは利用するもんだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Machines are there to be used.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺達の代わりに働いてもらおう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Let's have it do our work for us.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} はっ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} Yes, sir!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0018",
@@ -188,8 +188,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}今回は邪魔が入っちまったが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Somethin' got in our way this time,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "おかげで面白い考えが浮かんだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but it gave me a fun idea.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "じゃあな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "See ya!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0021",
@@ -218,8 +218,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}ターゲットロック{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}TARGET LOCKED.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "障害物ハ排除スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "ELIMINATING OBSTACLES.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0023",
@@ -238,8 +238,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 黙ってやられるかよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} As if we'd just stand here and take it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} オペレーション妨害、排除{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} OPERATION OBSTRUCTED. ELIMINATING.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}今度はあたし達もいるんだから{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Hey, you've got us to deal with this time,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "覚悟しなさいよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "so you'd better be ready!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0027",
@@ -278,8 +278,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} オペレーション妨害、排除{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} OPERATION OBSTRUCTED. ELIMINATING.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0028",
@@ -288,8 +288,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 俺たちジーンでお前を倒す！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} We're GENE, and we're going to take you down!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0029",
@@ -298,8 +298,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} 排除スル、排除スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} ELIMINATING. ELIMINATING.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0030",
@@ -308,8 +308,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} オペレーション続行危険アリ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} DANGER IN CONTINUING OPERATION.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0031",
@@ -318,8 +318,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} 優先事項シフト{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} SHIFTING PRIORITIES.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0032",
@@ -328,8 +328,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} やった・・・はずだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} We got it... I'm pretty sure.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0033",
@@ -338,8 +338,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 俺には無理だ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} I can't do this...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0034",
@@ -348,8 +348,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0035",
@@ -358,8 +358,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 後は頼んだぞ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I leave the rest to you...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0036",
@@ -368,8 +368,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} みんな・・・すまない・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Everyone... I'm sorry...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL04_2:0037",
@@ -378,8 +378,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} そんな・・・あたし・・・まだ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} No... I'm... not done yet...{page}{end}",
+   "status": "done"
   }
  ]
 }

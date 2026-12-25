@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 １０ターン以内に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Within 10 turns,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "　　　　 ブレスオーを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "         defeat Breth-O{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0005",
@@ -58,8 +58,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} 無駄ダ、モウスグ爆発スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} FUTILE. EXPLOSION IS IMMINENT.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} うるせぇ！機械の分際で！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Shut up! You're just a machine!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0007",
@@ -78,8 +78,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}魔神メイザース様ガ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}WHEN MACHINE GOD MEYSARTH-SAMA{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "復活スレバ全テガ終ワル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "REVIVES, ALL WILL END.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 魔神メイザース・・・どういうことだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} The Machine God Meysarth... What does that mean?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0010",
@@ -108,8 +108,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 時間がない、急いでくれ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} There is no time. Hurry.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 世間話をしている時間はなさそうだな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Looks like we've got no time for small talk.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} さっさとこのおもちゃを壊しましょう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Let's hurry up and smash these toys.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}戦闘プログラム開始{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}BATTLE PROGRAM START.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシード破壊プログラム起動{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "MEGASEED DESTRUCTION PROGRAM ACTIVATED.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0015",
@@ -158,8 +158,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}もう時間がない！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}We are out of time!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "早くブレスオーを倒してくれ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Defeat Breth-O, quickly!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0017",
@@ -178,8 +178,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}基地は完全に乗っ取られた{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}The base has been taken over completely.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ジーンは終わりだ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "GENE is finished...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}コントロールプロセス終了{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}CONTROL PROCESS COMPLETE.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "破壊プロセスに移行する{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "SHIFTING TO DESTRUCTION PROCESS.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "任務完了{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "MISSION COMPLETE.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ま、まだ・・・俺には・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} N-Not yet... I still have...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0023",
@@ -238,8 +238,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... The rest is up to you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11B2:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 信じてる・・・絶対・・・勝つって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} I believe... you'll win... for sure...{page}{end}",
+   "status": "done"
   }
  ]
 }

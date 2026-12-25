@@ -8,8 +8,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} マリィ達は？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Where are Marie and the others?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0001",
@@ -18,8 +18,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}姿は見えないし{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}There's no sign of them,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この中にも見あたらないな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and I can't find them in here, either.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}セイ、お前が最後だったんだろ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Sei, you were the last one out, right?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マリィやミユは、どうしたんだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What happened to Marie and Miyu?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0005",
@@ -58,8 +58,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}俺はキカンを追って・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}I went after Kikan...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マリィ達はたぶん・・・{pause}脱出したと思う{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Marie and the others probably...{pause} got out, I think.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} てめぇ、それでも男かよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Damn you, and you call yourself a man!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ユウキ、あんたに言われたくないわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Yuki, you're the last person who should talk.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なんでだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What's that supposed to mean!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}やめないか、まだ奴等との戦闘はある{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Cut it out. We still have to fight them.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いがみあってどうする{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What good does it do to squabble?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} だって・・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} But...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0013",
@@ -138,8 +138,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} {indent}さすがバイオファイター{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} {indent}My, my, that's a Biofighter for you.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシードの実力発揮ってところ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The Megaseed showing what it can really do.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ミン！！お前っ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Min!! You!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0016",
@@ -168,8 +168,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} あのキカンを倒すとはね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Fancy you defeating Kikan, of all people.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}いいかげんあきらめて{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Give it up already{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマを返しやがれ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and hand Ruma back, damn it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0019",
@@ -198,8 +198,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}あきらめるのはそっちじゃなくて{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Oh no, darling, you're the ones who'll give up.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A1:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今度こそ手に入れてみせるから{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This time I'll have that Megaseed, just you watch.{page}{end}",
+   "status": "done"
   }
  ]
 }

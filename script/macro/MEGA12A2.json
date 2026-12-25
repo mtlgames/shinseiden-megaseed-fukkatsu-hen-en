@@ -8,8 +8,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}システム・・・エラー！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}SYSTEM... ERROR!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "エラー、エラー{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "ERROR. ERROR.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "え・・らー・・え・・・ぇ・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "ER... ROR... ER... R...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なんだ、こいつ急に止まりやがって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What the? It just stopped dead.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0004",
@@ -48,8 +48,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} どういうことだ？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} What's going on?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0005",
@@ -58,8 +58,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 死んだの？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Did it die?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} いや、正確には機能停止だな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} No. Strictly speaking, it's shut down.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ねぇ、だったらこいつからデータを{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Hey, then couldn't we pull some data{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "引き出せない？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "out of this thing?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} そうか、こいつの中からルマの場所を！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Right, Ruma's location is in there!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0010",
@@ -108,8 +108,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ちょっと待て、そう簡単に出来るのか{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Hold on. Is it really that easy?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それにキカンのようにワナかもしれん{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "And it could be a trap, like with Kikan.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 面白い考えだな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Interesting idea.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0013",
@@ -138,8 +138,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} まさか本気か{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} You can't be serious.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0014",
@@ -148,8 +148,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}大丈夫、心配するな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}It's all right, don't worry.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アサルト・コマンダーの装備で調べる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll examine it with the Assault Commander's gear.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0016",
@@ -168,8 +168,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} しかし！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} But...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}なに固いこと言ってんだよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Don't be such a stiff.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴等の事を知るチャンスじゃねぇかよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is our chance to learn about them!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}そうね、今まで奴等から攻撃受けてたけど{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Right. They've been attacking us all this time,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今度はこちらから打って出れるわね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but now we can go on the offensive.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0021",
@@ -218,8 +218,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} わかった、ゼグ準備してくれ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} All right. Zeg, set it up!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A2:0022",
@@ -228,8 +228,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 了解！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Roger!{page}{end}",
+   "status": "done"
   }
  ]
 }

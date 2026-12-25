@@ -8,8 +8,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}スデニ最終データ転送・・・完了シテイル{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}FINAL DATA TRANSFER... ALREADY COMPLETE.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・無駄ダ・・オ前達ニ明日ハナイ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "FUTILE... NO TOMORROW FOR YOU.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・最後ノ審判ハ下サレタ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "THE LAST JUDGMENT HAS BEEN PASSED.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0003",
@@ -38,8 +38,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 黙れ！機械野郎{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Shut up, you damn machine.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0004",
@@ -48,8 +48,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}奴はどこにデータを転送したんだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Where did it send the data?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それも何のデータを！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "And what data was it!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0006",
@@ -68,8 +68,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 確か・・アルマ・・奴に送ったのかも{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Maybe... Alma... It may have sent it there.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマが居る場所に！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} To where Ruma is!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0008",
@@ -88,8 +88,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ああ、かもしれん{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Yeah, could be.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だが、場所は奴から引き出してある{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But we've already got the location out of it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0010",
@@ -108,8 +108,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}態勢を立て直して{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}We regroup,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今度は俺達が奴等にお礼する番だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and then it's our turn to return the favor.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ・・・やっとお前に会える{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ruma... I can finally see you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0013",
@@ -138,8 +138,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}バイドナー！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Bydonor!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A4:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "絶対に許さねえからな！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll never forgive you!!{page}{end}",
+   "status": "done"
   }
  ]
 }

@@ -8,8 +8,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0001",
@@ -18,8 +18,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}お、お兄ちゃん・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}O-Onii-chan...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "その声はお兄ちゃんだよね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That voice... It's you, isn't it, Onii-chan?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ああ、助けに来たぞ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Yeah. I came to save you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} ・・・でも・・・あの姿・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} ...But... the way you looked...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0005",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あ、あれは・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "T-That was...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0007",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・ごめんなさい・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm sorry...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なにがだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What for?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}だって・・・その姿見て{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}Because... when I saw you like that...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・あたし・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・いいんだ・・・もう・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...It's okay... It doesn't matter now...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}お兄ちゃん！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}Onii-chan!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・あんまりあたしを待たせないでよね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...Don't keep me waiting so long, okay?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ごめん{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Sorry.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} ふふ・・・これであいこだね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} Hee hee... Now we're even.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0017",
@@ -178,8 +178,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}エディ・・・一つだけ教えてくれ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Eddy... Tell me just one thing.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アルマは本当に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Was Alma really{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイターだったのか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "a Biofighter?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0020",
@@ -208,8 +208,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} ・・・・カツテ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} ...LONG AGO...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0021",
@@ -218,8 +218,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}ファル ト ビューク ト言ウ兄妹ヲ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}I AWAKENED FAL AND BYUK, SISTER AND BROTHER,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイター トシテ 覚醒サセタ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "AS BIOFIGHTERS.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0023",
@@ -238,8 +238,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}ファル ハ メイザースニ 取リ込マレ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}FAL WAS ABSORBED BY MEYSARTH{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・アルマ ト ナッタ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...AND BECAME ALMA.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0025",
@@ -258,8 +258,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}ソシテ兄ノ ビューク ハ メガシードニ覚醒{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}HER BROTHER BYUK AWAKENED AS MEGASEED{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "敵トナッタ妹ト 戦ッタ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "AND FOUGHT THE SISTER WHO HAD BECOME HIS ENEMY.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0027",
@@ -278,8 +278,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}それって・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}But that's...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まるでユウキとルマちゃんみたいじゃ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That's just like Yuki and Ruma-chan.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0029",
@@ -298,8 +298,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}ビュークハ アルマヲ封印{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}BYUK SEALED ALMA AWAY,{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイドナーノ支配者 メイザース ニ挑ンデ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "CHALLENGED BYDONOR'S RULER, MEYSARTH,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・・・・共ニ 滅ビタ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...AND PERISHED TOGETHER WITH IT.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0032",
@@ -328,8 +328,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}一度・・・滅びただって{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}It perished once... you say?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴ら、そんな昔に存在していたのか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "So they've been around since way back then...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0034",
@@ -348,8 +348,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}シカシ メイザース ハ 長イ年月 ヲ 経テ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}BUT AFTER LONG YEARS, MEYSARTH{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "復活シタ・・・・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "REVIVED...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0036",
@@ -368,8 +368,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "私ノ センサーガ感知 再ビ地上ニ 降リタ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "MY SENSORS DETECTED IT. I CAME DOWN TO EARTH AGAIN.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0037",
@@ -378,8 +378,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} メイザースヲ 滅ボス タメニ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} TO DESTROY MEYSARTH...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0038",
@@ -388,8 +388,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} エディ・・・お前、一体{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Eddy... What the hell are you?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0039",
@@ -398,8 +398,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}私ハ メガシード ヲ 保存スル イレモノ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}TO PRESERVE THE MEGASEED, I WAS BUILT{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0040",
@@ -408,8 +408,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "トシテ 造ラレタ　ロボット・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "AS ITS CONTAINER. A ROBOT...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0041",
@@ -418,8 +418,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}君ハ １３人目 ノ バイオファイター{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}YOU ARE THE 13TH BIOFIGHTER{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0042",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・・ソシテ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...AND{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0043",
@@ -438,8 +438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシード発動ニ 成功シタ ３人目ノ男{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "THE THIRD MAN TO ACTIVATE THE MEGASEED.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0044",
@@ -448,8 +448,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} な、なんなんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} W-What the...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0045",
@@ -458,8 +458,8 @@
    "speaker": "アナウンス",
    "box": "dialogue",
    "jp": "{color:0E}アナウンス{color:0F}{nl} {indent}メンテナンスシステム中止{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Announcement{color:0F}{nl} {indent}Maintenance system halted.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0046",
@@ -468,8 +468,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "再起動プログラムローディング{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Loading restart program.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0047",
@@ -478,8 +478,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "カウントダウン・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Countdown...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0048",
@@ -488,8 +488,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "１０・・・９・・・８・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "10... 9... 8...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0049",
@@ -498,8 +498,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}なんかやばそうだな{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}This doesn't look good.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0050",
@@ -508,8 +508,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "早くここから脱出しよう！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Let's get out of here, fast!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0051",
@@ -518,8 +518,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 大丈夫か！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You okay!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0052",
@@ -528,8 +528,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} ええ、あたしは大丈夫{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} Yeah, I'm fine.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0053",
@@ -538,8 +538,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} いったいなにが！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What's going on!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0054",
@@ -548,8 +548,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} ・・・メイザース反応増大！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} ...MEYSARTH READING INCREASING!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0055",
@@ -558,8 +558,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}メイザース！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Meysarth!?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0056",
@@ -568,8 +568,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "おいエディ、メイザースって何だよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, Eddy, what's Meysarth?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0057",
@@ -578,8 +578,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}太古ノ昔ニ存在シタ文明ノ遺産{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}THE LEGACY OF A CIVILIZATION FROM THE ANCIENT PAST.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0058",
@@ -588,8 +588,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}優レタ科学技術ヲ持ッテイタガ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}IT HAD SUPERIOR SCIENCE AND TECHNOLOGY,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0059",
@@ -598,8 +598,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "滅ンデシマッタ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "BUT IT PERISHED.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0060",
@@ -608,8 +608,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 超古代文明ってやつか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} One of those super-ancient civilizations, huh?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0061",
@@ -618,8 +618,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}滅ビノ前ニ科学者達ニヨッテ造ラレタ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}BUILT BY ITS SCIENTISTS BEFORE THE END,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0062",
@@ -628,8 +628,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ソノ名ハ・・・魔神（ﾏｼﾝ）メイザース{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "ITS NAME IS... THE MACHINE GOD MEYSARTH.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0063",
@@ -638,8 +638,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} {indent}我の眠りを覚ます者どもよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} {indent}You who wake me from my slumber.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0064",
@@ -648,8 +648,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "神である我の眠りを覚ますことは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I am God. To wake me{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0065",
@@ -658,8 +658,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "万死に値する{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is a sin ten thousand deaths cannot pay for.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0066",
@@ -668,8 +668,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この地球にあだなす者どもよ愚か者よ・・・滅ぶがよい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Fools who would harm this Earth... perish!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0067",
@@ -678,8 +678,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0068",
@@ -698,8 +698,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}お、お兄ちゃん！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}O-Onii-chan!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0070",
@@ -718,8 +718,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} これは！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} What is this!?{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0072",
@@ -738,8 +738,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sei!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0074",
@@ -758,8 +758,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 俺達をどうするつもりだ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} What are you going to do to us!?{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A2:0076",

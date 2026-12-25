@@ -12,8 +12,8 @@
    "code_refs": [],
    "box": "save_prompt",
    "jp": "セーブをやり直しますか？{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Try saving again?{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0763A0",
@@ -35,8 +35,8 @@
    ],
    "box": "save_prompt",
    "jp": "セーブしてもいいですか？{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Is it OK to save?{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0763BC",
@@ -52,8 +52,8 @@
    ],
    "box": "save_prompt",
    "jp": "上書きしてもいいですか？{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Is it OK to overwrite?{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x076420",
@@ -77,8 +77,8 @@
    ],
    "box": "memcard_msg",
    "jp": "メモリーカードの空きブロックが足りません別のメモリーカードを使って下さい{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Not enough free blocks on the Memory Card. Please use another Memory Card.{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x07646C",
@@ -98,8 +98,8 @@
    ],
    "box": "memcard_msg",
    "jp": "メモリーカードに書き込み中{nl}メモリーカードを抜かないで下さい{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Writing to the Memory Card{nl}Do not remove the Memory Card{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0764A8",
@@ -115,8 +115,8 @@
    ],
    "box": "memcard_msg",
    "jp": "メモリーカードをチェックしています{nl}メモリーカードを抜かないで下さい{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Checking the Memory Card{nl}Do not remove the Memory Card{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0764EC",
@@ -132,8 +132,8 @@
    ],
    "box": "memcard_msg",
    "jp": "データのバージョンが違います{nl}このデータは使用できません{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The data is from a different version{nl}This data cannot be used{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x076524",
@@ -157,8 +157,8 @@
    ],
    "box": "memcard_msg",
    "jp": "セーブデータがありません{end}",
-   "en": "",
-   "status": "todo"
+   "en": "There is no save data{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x076540",
@@ -178,8 +178,8 @@
    ],
    "box": "memcard_msg",
    "jp": "メモリーカードが交換されました{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The Memory Card has been changed{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x07706C",
@@ -195,8 +195,8 @@
    ],
    "box": "memcard_title",
    "jp": "神聖伝メガシード{end}",
-   "en": "",
-   "status": "todo",
+   "en": "Shinseiden Megaseed{end}",
+   "status": "done",
    "notes": "PS1 memory card Shift-JIS title; keep SC\\x11\\x01 at 0x77068; inside 0x200-byte memcard header block starting at 80086868"
   },
   {
@@ -221,8 +221,8 @@
    ],
    "box": "memcard_msg",
    "jp": "メモリーカードが差されていません{end}",
-   "en": "",
-   "status": "todo"
+   "en": "No Memory Card is inserted{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x07728C",
@@ -242,8 +242,8 @@
    ],
    "box": "memcard_msg",
    "jp": "メモリーカードが壊れています{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The Memory Card is damaged{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0772AC",
@@ -259,8 +259,8 @@
    ],
    "box": "memcard_msg",
    "jp": "メモリーカードがフォーマット{nl}されていません{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The Memory Card{nl}is not formatted{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x0772D8",
@@ -276,8 +276,8 @@
    ],
    "box": "memcard_msg",
    "jp": "メモリーカードをフォーマットしますか？{nl}○（はい）×（いいえ）{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Format the Memory Card?{nl}Circle (Yes)  Cross (No){end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x077318",
@@ -293,8 +293,8 @@
    ],
    "box": "memcard_msg",
    "jp": "メモリーカードをフォーマットしました{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The Memory Card has been formatted{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x077340",
@@ -310,8 +310,8 @@
    ],
    "box": "memcard_msg",
    "jp": "メモリーカードのフォーマットに失敗しました{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Failed to format the Memory Card{end}",
+   "status": "done"
   }
  ]
 }

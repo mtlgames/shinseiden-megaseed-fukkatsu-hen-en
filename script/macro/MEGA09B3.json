@@ -8,8 +8,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}わたしが負けるなんて・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}How could I ever lose...?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "冗談よね・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is a joke, isn't it...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0002",
@@ -28,8 +28,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマは！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What about Ruma!?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマのことを教えろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tell me about Ruma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0004",
@@ -48,8 +48,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}あんたの・・妹・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Your... sister...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ふっ、あんたの妹は{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Hmph, your little sister's{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・の融合が成功して・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...fusion was a success, and...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0007",
@@ -78,8 +78,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}あ、あんたは・・・まさか・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Y-You're... It can't be...{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0008",
@@ -88,8 +88,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ミン{color:0F}{nl} アルマ様・・ひどい・・わたし・・ま・で{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Min{color:0F}{nl} Alma-sama... How cruel... Even... me...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 誰だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Who's there!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0010",
@@ -108,8 +108,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}余計なことをしゃべるんじゃない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Do not go blabbing about things you shouldn't.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "おしゃべりな奴は早死にするよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Chatterboxes die young.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0012",
@@ -128,8 +128,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} ふっ・・・もう遅いか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Hmph... Too late already, is it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0013",
@@ -138,8 +138,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}リグナかっ！！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}So it's you, Ligna!!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "逃げたんじゃないのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I thought you ran away.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0015",
@@ -158,8 +158,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}ふっ、お前たち人間を見ていると{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Hmph. When I watch you humans,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "わからない事ばかりでね{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "there is so much I fail to understand.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "戻って観察していたのさ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "So I came back to observe you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0018",
@@ -188,8 +188,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} セイ、こっちへおいで！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Sei, come here!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！待ってよ、セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei! Wait, Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0020",
@@ -208,8 +208,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} ユイとかいったね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} You are the one called Yui, yes?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0021",
@@ -218,8 +218,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}なぜあいつはお前の名を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}I cannot understand why{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "呼んでいたのか理解出来ない・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "he kept calling your name...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0023",
@@ -238,8 +238,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} さぁ、こっちへおいで{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Now, come here.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ちょっと！何してんのよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Hey! What do you think you're doing!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0025",
@@ -258,8 +258,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} なにをさわいでいる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} What is all this fuss?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0026",
@@ -268,8 +268,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} その手が邪魔なのよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} That hand of yours is in the way!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0027",
@@ -278,8 +278,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} おかしな事をいう・・・なぜ、お前が・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} What an odd thing to say... Why should you...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} そ、それは・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Th-That's because...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0029",
@@ -298,8 +298,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}人間の・・・感情というもの・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}So this is... human emotion...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・怒り・・というものか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...This is... what they call anger...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0031",
@@ -318,8 +318,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}う、うるさいわね、怒ってなんかないわよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sh-Shut up! I'm not angry or anything.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0032",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "とにかく離れなさいよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Look, just get away from him!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0033",
@@ -338,8 +338,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}お前に命令されるいわれはない！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}I take no orders from you!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しかし・・感情か・・理解出来ないね・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But... emotion... I do not understand it...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0035",
@@ -358,8 +358,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}この人間に接しただけで、どうして・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}All I did was touch this human, so why...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0036",
@@ -368,8 +368,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そうだ・・・これならどう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I know... How about this, then?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0037",
@@ -378,8 +378,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セ、セイ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}S-Sei!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いやーーーーーっ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Nooooo!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0039",
@@ -398,8 +398,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}ふははははは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Fwa-ha-ha-ha!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0040",
@@ -408,8 +408,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これが何だっていうんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What is supposed to be so special about this!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0041",
@@ -418,8 +418,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} あんたは絶対にあたしがぶっ倒す！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} I'm gonna take you down myself, I swear it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0042",
@@ -428,8 +428,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}くっくくく、覚えておくよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Heh-heh-heh, I will remember that.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0043",
@@ -438,8 +438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "さぁ、行くよ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Come, we are leaving.{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0044",
@@ -458,8 +458,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイ！待ってよセイ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sei! Wait, Sei!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0046",
@@ -468,8 +468,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・セイ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...Sei...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0047",
@@ -478,8 +478,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 奴等の仲間になったのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} So he's joined their side?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0048",
@@ -488,8 +488,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} あたし・・・信じない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} I... don't believe it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0049",
@@ -498,8 +498,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}・・・ユイ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}...Yui.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0050",
@@ -508,8 +508,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ミンが最期に言った言葉が気になるな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} What Min said at the end bothers me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0051",
@@ -518,8 +518,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 融合が成功って{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} About the fusion being a success?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0052",
@@ -528,8 +528,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}いったい何をしようとしているのかは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}I don't know what on earth{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0053",
@@ -538,8 +538,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "わからんが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "they're trying to do, but{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0054",
@@ -548,8 +548,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "時間がないことだけは確かだな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we're short on time. That much is certain.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09B3:0055",
@@ -568,8 +568,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ・・・セイ・・・あたし信じているから{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} ...Sei... I believe in you.{page}{end}",
+   "status": "done"
   }
  ]
 }

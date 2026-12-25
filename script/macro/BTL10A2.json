@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ミンを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Min{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} どうやら本来の姿に戻らないとダメね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Oh dear, it looks like I must go back to my true form.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0005",
@@ -58,8 +58,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お前も！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You too!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}本来の姿になると{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}My true form simply ruins{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "美しい私が台無しなんだけど{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "my beautiful looks,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あなた達を倒さなくちゃいけないし{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but I do have to defeat you darlings.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} ま、しょうがないわね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Oh, well. What can one do?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} うわぁぁぁぁぁぁ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Uwaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} ふぅ、どれ相手をしてあげる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Phew. Now then, let me take care of you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} くくくく、所詮圧倒的な力の前では無力ね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Heh-heh-heh... You're simply powerless before overwhelming might.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}強いモノが生き残り{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}The strong survive{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "弱いモノは死ぬ！当然よ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and the weak die! It's only natural, darling.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0015",
@@ -158,8 +158,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}さあ、死になさい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Now, die!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0016",
@@ -178,8 +178,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0018",
@@ -188,8 +188,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 大丈夫・・・か・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Are you... all right...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイどうして{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei, why...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0020",
@@ -208,8 +208,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 俺が・・いないと駄目・・そうだな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Looks like... you're no good... without me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0021",
@@ -218,8 +218,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} 今更裏切り者のあんたに何が出来るのよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} What can a traitor like you do at this point?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 裏切り者・・・なにいってんだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Traitor...? What are you talking about?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0023",
@@ -238,8 +238,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}あら、聞いてなかったの{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Oh, hasn't anyone told you?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつは我々が造ったミューソルジャーよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This one is a Mu-Soldier that we made.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0025",
@@ -258,8 +258,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} ま、調整途中で逃げ出した憶病者だけどね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Well, a coward who ran off in the middle of his adjustments.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0026",
@@ -268,8 +268,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}うるさい{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Be quiet.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺はお前を倒して本当の力を手に入れる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll defeat you and win true power.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0028",
@@ -288,8 +288,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}なら、あたしはお前達を倒して{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Then I'll defeat you lot,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシードを手に入れるまで{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and I won't stop until the Megaseed is mine.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0030",
@@ -308,8 +308,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} あたしが負けるなんて・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} To think that I could lose...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0031",
@@ -318,8 +318,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}でも・・・もう遅いわ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}But... it's too late...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0032",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アルマ様が復活なされた・・・今・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Alma-sama has revived... Now...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前たちに勝ち目はない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "you have no hope of winning.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0034",
@@ -348,8 +348,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} メガシードをこの手に・・したかった・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} I wanted... the Megaseed... in my hands...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0035",
@@ -358,8 +358,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマを返せぇぇぇぇぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Give Ruma baaaaack!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0036",
@@ -368,8 +368,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0037",
@@ -378,8 +378,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} すまない・・・俺は・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I'm sorry... I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0038",
@@ -388,8 +388,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまない・・・撤退する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... I'm pulling out.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0039",
@@ -398,8 +398,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}I'm the one...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10A2:0040",
@@ -408,8 +408,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "who has to stay strong...{page}{end}",
+   "status": "done"
   }
  ]
 }

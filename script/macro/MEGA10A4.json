@@ -8,8 +8,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} セイ、あの野郎が言っていたこと本当かよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Sei, is what that bastard said true?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0001",
@@ -18,8 +18,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ユウキ、あんたまだセイに文句あるの！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Yuki, you've still got a problem with Sei!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0002",
@@ -28,8 +28,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユイ、いいんだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yui, it's all right.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキ・・・奴が言ったことは本当だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Yuki... What Min said is true.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ほんとに・・ミューソルジャーなのかよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You're really... a Mu-Soldier?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0005",
@@ -58,8 +58,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}今は・・ちがう・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Not... anymore...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ジーンで開発出来たメガシードを・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The Megaseed that GENE managed to develop...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ、大丈夫！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei, are you okay!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0008",
@@ -88,8 +88,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ああ、まだ身体が完全じゃない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yeah. My body still isn't complete.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ミューソルジャーの後遺症かもしれない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It may be an aftereffect of being a Mu-Soldier.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}物好きだよな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You're a weird one, you know that?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こんな体になりたいなんて{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Wanting a body like this.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ユウキあんたねぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Yuki, you little...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0013",
@@ -138,8 +138,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ま、メガシードは俺がいるんだし{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Well, you've already got me for a Megaseed.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "先輩の俺に任せて寝てりゃいいんだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "So leave it to your senior here and go lie down.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0015",
@@ -158,8 +158,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユイ、奴はあれで心配してるのさ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yui, that's his way of showing he's worried.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} それにしたって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Even so...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0017",
@@ -178,8 +178,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}いいよ、十分わかってる{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}It's fine. I know that well enough.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それよりゼグ、ミンが最期に言った言葉{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "More to the point, Zeg, Min's last words...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0019",
@@ -198,8 +198,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}確か・・・アルマが復活って言ってたな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Right... Something about Alma having revived.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アルマってなんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What is this Alma?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0021",
@@ -218,8 +218,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}あいつ俺よりもそのことが気になるくせに{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}That's bothering him more than I am,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "無理しやがって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and he's putting on a brave face.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0023",
@@ -238,8 +238,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ああ、ユウキも変わってきた{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yeah. Yuki's changing, too.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 口の悪い所は変わらないけどね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} His mouth's as bad as ever, though.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A4:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} アルマ・・・アルマって一体・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Alma... What the hell is Alma...?{page}{end}",
+   "status": "done"
   }
  ]
 }

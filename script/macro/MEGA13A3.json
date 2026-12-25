@@ -8,8 +8,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} メ、メイザース{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} M-MEYSARTH.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0001",
@@ -28,8 +28,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}・・我は・・万物ノ創造主・・メイザース{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}...I am... the creator of all things... Meysarth.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我の眠りを妨げ・・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You disturb my slumber...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "再び我の邪魔をするか、愚か者{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and stand in my way once more, fools?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0005",
@@ -58,8 +58,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}機械のくせに、神様になったつもりかよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You're a machine, and you think you're some kind of god?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ふざけんな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Don't give me that crap!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0007",
@@ -78,8 +78,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}貴様たちは考えたことがあるのか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Have you ever considered{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "一度この世界が滅んだことを{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "that this world once perished?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} それはお前を造った文明のことだろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You mean the civilization that built you, right?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0010",
@@ -108,8 +108,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}それもある・・・だが人間を含めた{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}That, too... But what if all life-forms,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "全生命体が滅んだとしたらどうだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "humans among them, had perished?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}なに言ってる{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What are you talking about?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そんなことあるわけないだろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "No way that ever happened!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺達や他の生き物だって{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Us, and all the other living things,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こうして生きているじゃねぇか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we're alive right here, aren't we?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0016",
@@ -168,8 +168,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}それでは汝らに問う{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Then I ask you this.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "なぜお前達に生き物全てに{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Why, in you and in every living thing,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークが存在するのだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "does the Machinery Mark exist?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} そ、それは・・・{pause}お前らが埋め込んだから{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} W-Well... {pause}Because you guys implanted it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0020",
@@ -208,8 +208,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}愚かな、一体この世界にどのくらいの{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Fool. In all this world, how many{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "生命体が存在すると思っている{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "life-forms do you imagine exist?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そ、それは・・・{pause}う、うるせぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W-Well... {pause}S-Shut up!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0023",
@@ -238,8 +238,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}生物の授業を聞きに来たわけじゃねぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I didn't come here for a biology lesson!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0024",
@@ -248,8 +248,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・ユウキ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}...YUKI.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・メイザースノ言ッテイルコトハ本当ダ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "WHAT MEYSARTH SAYS IS TRUE.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0026",
@@ -268,8 +268,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} おい、お前まで冗談言うつもりか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, don't you start joking around too.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0027",
@@ -278,8 +278,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}我の使命はこの世界の復活と{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}My mission is to restore this world{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "秩序を保つこと{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and to preserve its order.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "再びこの世界が破壊されぬ為に存在する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I exist so that it is never destroyed again.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0030",
@@ -308,8 +308,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}しかし・・・メガシード{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}But... Megaseed,{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前は我が造りし生命ではない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "you are not a life of my making.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0032",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我の管理出来ない、完全なる生命体だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You are a complete life-form, one I cannot govern.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0033",
@@ -338,8 +338,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}そんなものを手に入れた人間どもが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}I know what humans will do{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "なにをするかわかっている{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "with such a thing in their hands.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0035",
@@ -358,8 +358,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}我の手を離れ、かつてのようにこの世界を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}They will leave my grasp and, as they did before,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0036",
@@ -368,8 +368,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "滅ぼすだけだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "only destroy this world.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0037",
@@ -378,8 +378,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} だからって俺たち人間を滅ぼすのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} And for that you'd destroy us humans?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0038",
@@ -388,8 +388,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}滅ぼすわけではない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}I do not mean to destroy you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0039",
@@ -398,8 +398,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}我が管理しこの世界に秩序を取り戻す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}I will govern this world and return it to order.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0040",
@@ -408,8 +408,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークはその為に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "To that end, the Machinery Mark{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0041",
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "必要なモノ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is necessary.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0042",
@@ -428,8 +428,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}我は、この世界を復活する為に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}To restore this world,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0043",
@@ -438,8 +438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "エネルギーを使い尽くしてしまった{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I used up all my energy.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0044",
@@ -448,8 +448,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だが、悠久の時を経て我は復活する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But now, after an eternity, I revive.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0045",
@@ -458,8 +458,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}今こそ人類を、いや全ての生命を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Now I shall control humanity... no, all life,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0046",
@@ -468,8 +468,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "コントロールし秩序を得るのだ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and order shall be mine.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0047",
@@ -478,8 +478,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "故にメガシード、お前の存在が邪魔だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Therefore, Megaseed, your existence is a hindrance!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0048",
@@ -488,8 +488,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}俺たち人間はそんなに愚かじゃない{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}We humans aren't as foolish as that.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0049",
@@ -498,8 +498,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前に操られなくても何とかしてみせる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We'll manage just fine without you controlling us!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0050",
@@ -508,8 +508,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}無駄なことだ、我に逆らいし者どもよ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}It is futile, you who defy me.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0051",
@@ -518,8 +518,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "創造主である我の手によって{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "By my hand, the hand of your creator,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0052",
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "消滅するがよい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "be extinguished.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0053",
@@ -538,8 +538,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}はいそうですかって納得できるかよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Like I'm just gonna say \"oh, okay\" to that!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0054",
@@ -548,8 +548,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}みんな、行くぜ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Everyone, let's go!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13A3:0055",
@@ -558,8 +558,8 @@
    "speaker": "一同",
    "box": "dialogue",
    "jp": "{color:0E}一同{color:0F}{nl} おう！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Everyone{color:0F}{nl} Yeah!{page}{end}",
+   "status": "done"
   }
  ]
 }

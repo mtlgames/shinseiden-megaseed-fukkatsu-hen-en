@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 キカンを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Kikan{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0004",
@@ -48,8 +48,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}ふっ、さすがはメガシードって所か{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Heh, so that's Megaseed for ya, huh?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺も本来の姿に戻らないとダメそうだな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Looks like I gotta go back to my true form too.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お前もだと！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You too!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0007",
@@ -78,8 +78,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}ああ、今の姿では力も能力も{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Yeah. Like this, I can't show{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "十分発揮出来ないからな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "all my power and skills.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "本来の姿に戻るとパワーのコントロールが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "In my true form, I can't control that power,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0010",
@@ -108,8 +108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "出来なくて、つい簡単に殺してしまう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "so I kill folks way too easy.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0011",
@@ -118,8 +118,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}お前はどのくらい保つかな・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Wonder how long you'll last...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "くっくく、せいぜい俺を楽しませてくれよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Heh-heh-heh, keep me entertained, will ya?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0013",
@@ -138,8 +138,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} ウガガガガガガ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} Grrraaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0014",
@@ -148,8 +148,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} どれ、相手をしてやる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} C'mon, I'll take ya on.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0015",
@@ -158,8 +158,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}さぁて{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Now then,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "どいつから血祭りにあげてやろうか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "which one of ya do I slaughter first...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0018",
@@ -188,8 +188,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 大丈夫か・・ユイ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} You okay... Yui?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 本当にセイなの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Is it really you, Sei?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0020",
@@ -208,8 +208,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ああ・・・俺だ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yeah... It's me...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "待たせ・・・たな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry... to keep you waiting.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 本当に大丈夫なの！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Are you really okay!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0023",
@@ -238,8 +238,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} はぁ・・はぁ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Hah... Hah...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0024",
@@ -248,8 +248,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}貴様ぁ、ミューソルジャーの分際で！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Why, you! Ya're just a Mu-Soldier!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ほぉ・・・その体で俺とやるつもりかよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Oh... Ya plan on fightin' me with that body?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0026",
@@ -268,8 +268,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}・・・ああ・・お前ぐらいなら・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}...Yeah... For the likes of you...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これで・・十分だ・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "this is... plenty...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0028",
@@ -288,8 +288,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}ふっ、俺もなめられたもんだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Heh, guess I ain't gettin' much respect.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "おめぇ・・・死ぬぜ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're... gonna die!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0030",
@@ -308,8 +308,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}な、なぜだ・・俺が・・負けるなんて・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}W-Why...? How could I... lose...?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "くっ、やはり・・伝説の通り{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Damn... So it's... just like{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0032",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・というわけか・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the legend says...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0033",
@@ -338,8 +338,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}・・・でももう遅い{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}...But it's too late now.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アルマ様が復活なされた・・・今{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Alma-sama has revived... So now{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前らに明日は来ない・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "there's no tomorrow for ya...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0036",
@@ -368,8 +368,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}自分達の生い立ちを呪うがいい{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Go on and curse the way ya came into this world.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0037",
@@ -378,8 +378,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・・じゃあな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...See ya!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0038",
@@ -388,8 +388,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマを返せぇぇぇぇぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Give Ruma baaaaack!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0039",
@@ -398,8 +398,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0040",
@@ -408,8 +408,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} すまない・・・俺は・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I'm sorry... I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0041",
@@ -418,8 +418,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまない・・・撤退する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... I'm pulling out.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL10B2:0042",
@@ -428,8 +428,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 信じてる・・・絶対・・・勝つって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} I believe... you'll win... for sure...{page}{end}",
+   "status": "done"
   }
  ]
 }

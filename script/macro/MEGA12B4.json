@@ -8,8 +8,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} 状態はどうだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} What is the status?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0001",
@@ -18,8 +18,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}細胞は安定しています{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} {indent}The cells are stable.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "このまま、うまくいけば{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If all goes well from here...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0003",
@@ -38,8 +38,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} どうした！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} What is it!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0004",
@@ -48,8 +48,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} 侵入者です{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} Intruders.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0005",
@@ -58,8 +58,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}くっ、こんな時に{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Damn, at a time like this.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "排除しな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Eliminate them!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0007",
@@ -78,8 +78,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} 了解しました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} At once.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0009",
@@ -98,8 +98,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}懲りない連中だね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}You people never learn.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0010",
@@ -108,8 +108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "黙って渡すと思ってるのかい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Did you think I would hand her over quietly?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0011",
@@ -118,8 +118,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}三軍将も残るはお前だけだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}You're the only one left of the Three Generals.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あきらめたらどうだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Why don't you give up!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0013",
@@ -138,8 +138,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}あたしがなぜ今まであんた達に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}I shall tell you why I have never{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "手を出さなかったか教えてあげるよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "laid a hand on you until now.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} こ、こんな奴にセイは！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} S-Someone like this did that to Sei!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}簡単だぜ、こんな奴{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}This'll be easy, against the likes of her.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマは返してもらうぜ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm taking Ruma back.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0018",
@@ -188,8 +188,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}あたしもなめられたもんだね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}You think very little of me, it seems.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まぁいい、今夜はきれいな月夜の晩{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "No matter. Tonight is a beautiful moonlit night.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0020",
@@ -208,8 +208,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ふざけんな、てめぇ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Don't mess with me, you bastard.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "勝負しろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Fight me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0022",
@@ -228,8 +228,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}小僧が、いきがるんじゃないよ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Do not get cocky, little boy!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前の相手はこいつらがしてくれる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "These ones will be your opponents.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こいつら、倒した奴等じゃねぇか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, these are the guys we beat.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0025",
@@ -258,8 +258,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}ふはははは、残念だったな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}Fwa-ha-ha-ha! Too bad for you.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "リグナ様のおかげで我々は復活したのだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Thanks to Ligna-sama, we have been revived.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0027",
@@ -278,8 +278,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} さすがにこの数を相手にするのはきついな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Taking on this many is going to be rough, even for us.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0028",
@@ -288,8 +288,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}寂しかったぜぇ、暗くて冷たい空間に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} {indent}It was lonely down in that cold, dark place.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前達も連れて行ってやる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We'll take you there with us.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0030",
@@ -308,8 +308,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}結構よ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}No, thanks.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "デートの誘いは顔を見てからするのね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Look in a mirror before you ask a girl out.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B4:0032",
@@ -328,8 +328,8 @@
    "speaker": "ミューソルジャー",
    "box": "dialogue",
    "jp": "{color:0E}ミューソルジャー{color:0F}{nl} 黙れ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Mu-Soldier{color:0F}{nl} Silence!{page}{end}",
+   "status": "done"
   }
  ]
 }

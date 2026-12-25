@@ -8,8 +8,8 @@
    "speaker": "怪しい声",
    "box": "dialogue",
    "jp": "{color:0E}怪しい声{color:0F}{nl} {indent}あたしはバイドナーの三軍将の一人{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Suspicious Voice{color:0F}{nl} {indent}I am one of Bydonor's Three Generals,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "Ｄｒ.ミン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Dr. Min.{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "、以後お見知りおきを{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Simply charmed to meet you, darling.{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0003",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺に・・・なんのようだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What do you... want with me?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あいつと同じように俺を殺しに来たのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Did you come to kill me, just like him?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0006",
@@ -68,8 +68,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}そうね、消すように言われてるけど{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Well, I have been told to erase you,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "サンプルとして保存してあげる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but I'll preserve you as a specimen instead!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ちっ・・・化け物の・・・仲間か・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Tch... So you're with... those monsters.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0009",
@@ -98,8 +98,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}ば、化け物ですって！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}M-Monsters, you say!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0010",
@@ -108,8 +108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あたしが創ったミューソルジャーを！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The Mu-Soldiers that I created!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・化け物だから・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}...They are monsters.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "化け物って言って、なにが悪いんだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "So what's wrong with calling them monsters!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0013",
@@ -138,8 +138,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}ふん、強がったところで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Hmph. Act as tough as you like.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "弱っているお前になにが出来る{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What can you do in that state, darling?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "おとなしくサンプルにおなり！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Be good and become my specimen!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0016",
@@ -168,8 +168,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} ミン様{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} Min-sama.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0017",
@@ -178,8 +178,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}おお、クロイツフェルト！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Ah, Kreuzfeld!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "さっきの奴はどうしたの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What happened to the one from before?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0019",
@@ -198,8 +198,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}はぁ、あの野郎すばしっこくって{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}Well, that bastard's a slippery one...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "途中まで俺が優勢だったんですが・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I had him on the ropes for a while there, but...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0021",
@@ -218,8 +218,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}・・・まぁいいわ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}...Oh, never mind.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まず、こいつを捕らえるのよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "First, you are to capture this one.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0023",
@@ -238,8 +238,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}し、しかし・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}B-But...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつには、消去命令が出ているのでは{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "isn't there an order out to erase this one?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0025",
@@ -258,8 +258,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}いいこと、何と言っても{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Now listen. This is, after all,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシード発動に成功した貴重なサンプル{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "a precious specimen who managed to activate the Megaseed.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "捕らえて、あたしの研究室へ運ぶのよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Capture him and bring him to my laboratory!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0028",
@@ -288,8 +288,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} しかし・・・ミン様、それじゃあ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} But... Min-sama, in that case...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0029",
@@ -298,8 +298,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} あんた、このあたしに逆らうつもり！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Do you mean to defy me, darling!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0030",
@@ -308,8 +308,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}い、いえ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}N-No,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そんなつもりは・・・申し訳御座いません{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'd never... My humblest apologies.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0032",
@@ -328,8 +328,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} さぁ、捕獲するのよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Now then, capture him!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0033",
@@ -338,8 +338,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} わかりました！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} Understood!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0034",
@@ -348,8 +348,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・おい・・・{pause}エディ・・・{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Hey...{pause} Eddy...{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・お前・・だけでも{pause}逃げろ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You, at least...{pause} get away...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0036",
@@ -378,8 +378,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・邪魔だって・・言ってるんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} I said... you're in the way!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0038",
@@ -398,8 +398,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}ほほほほほほほ、美しい友情ってやつ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Oh-ho-ho-ho! So this is what they call beautiful friendship.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0040",
@@ -408,8 +408,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いいわ、お前達仲よくサンプルしてあげる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Very well. I'll make you specimens side by side.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0041",
@@ -418,8 +418,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} おっと、俺を忘れないでくれよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} Whoa there. Don't forget about me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0042",
@@ -428,8 +428,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} て、てめぇは！邪魔するつもりか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} Y-You bastard! You trying to get in my way!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0043",
@@ -438,8 +438,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}悪いな、俺も仕事熱心でね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}Sorry. I'm a workaholic, too.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0044",
@@ -448,8 +448,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だから嫌われるって言ったろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That's why I said nobody likes them.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0045",
@@ -458,8 +458,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} ふざけた野郎だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} You're one cheeky bastard!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0046",
@@ -468,8 +468,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} ミン様、こいつも同じようにサンプルに？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} Min-sama, do we make this one a specimen, too?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0047",
@@ -478,8 +478,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}こいつは・・・{pause}まさかね・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}This one is...{pause} No, it couldn't be...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0048",
@@ -488,8 +488,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}貴様がバイドナーのボスか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}So you're the boss of Bydonor?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0049",
@@ -498,8 +498,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}だったらどうなのよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}And what if I am?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0050",
@@ -508,8 +508,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}悪いがちょっと俺に付き合ってもらおうか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}Sorry, but I'll need you to keep me company for a while.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0051",
@@ -518,8 +518,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}デートの誘いにしては強引ね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}You're rather pushy for someone asking me on a date.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0052",
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "高くつくわよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I don't come cheap, darling.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0053",
@@ -538,8 +538,8 @@
    "speaker": "もう一人のバイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}それはどうかな・・・試してみるか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Another Biofighter{color:0F}{nl} {indent}I wonder about that... Shall we find out?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0054",
@@ -548,8 +548,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} けっ、邪魔者は任せたぜ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} Heh, the nuisance is all yours...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0055",
@@ -558,8 +558,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}いいか、おめぇら散開しな！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}Listen up, you lot! Spread out!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0056",
@@ -568,8 +568,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "おいしいところは俺がもらうからよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The juicy part's all mine.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0057",
@@ -578,8 +578,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}またせたな、これからが本番だ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}Thanks for waiting. Now the real fight starts.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA02_5:0058",
@@ -588,8 +588,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "おとなしく消え去りな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Be a good punk and disappear!{page}{end}",
+   "status": "done"
   }
  ]
 }

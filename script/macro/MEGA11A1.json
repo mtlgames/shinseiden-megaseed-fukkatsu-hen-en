@@ -8,8 +8,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 体の方は大丈夫なのか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} How is your body? Are you all right?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0001",
@@ -18,8 +18,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ええ、だいぶ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yes, much better...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ただ、まだ組織が安定してなくて{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But my tissue is not stable yet.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキのようには・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I can't do what Yuki does...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0004",
@@ -48,8 +48,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} そうか・・・無理はするな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} I see... Do not push yourself.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0005",
@@ -58,8 +58,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} はい・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Understood...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0006",
@@ -68,8 +68,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} セイが無事でよかったよな、ユイ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Good thing Sei's all right, eh, Yui?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}な、なにいってんのよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}W-What are you talking about?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あたしは別に・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's not like I was...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0009",
@@ -98,8 +98,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 無理するなって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} No need to hide it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} うっさい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Oh, shut it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0011",
@@ -118,8 +118,8 @@
    "speaker": "一同",
    "box": "dialogue",
    "jp": "{color:0E}一同{color:0F}{nl} ははははは{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Everyone{color:0F}{nl} Ah-ha-ha-ha!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0012",
@@ -128,8 +128,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}司令！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} {indent}Commander!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ミューソルジャー多数接近！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Large number of Mu-Soldiers approaching!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0014",
@@ -148,8 +148,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}総員第一種戦闘配置{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}All hands to battle stations!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ジーン特殊部隊出動！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "GENE Special Unit, move out!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0016",
@@ -168,8 +168,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}よく来たね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}So you came.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だけど、下等生物のあんた達との戦いも{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But my battles with you lower life-forms{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今夜で最後ね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "end tonight.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0019",
@@ -198,8 +198,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}リグナ！三軍将も残るはお前だけだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Ligna! You're the last of the Three Generals!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あきらめたらどうだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Why don't you give up!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0021",
@@ -218,8 +218,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}あきらめるだって・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Give up, you say...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ふっ、いいだろう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Hmph. Very well.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0023",
@@ -238,8 +238,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}あたしがなぜ今まであんた達に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}I shall tell you why I have never{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "手を出さなかったか教えてあげるよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "laid a hand on you until now.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こ、こんな奴に何が出来る！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} W-What can someone like you do!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0026",
@@ -268,8 +268,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}今夜は月がきれいな晩だからね・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Tonight, you see, the moon is beautiful...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "さぁ、お前たちかわいがってあげな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Now, all of you, give them some loving care!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こいつら、倒したはずじゃ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} These guys! We already beat them!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0029",
@@ -298,8 +298,8 @@
    "speaker": "ミクソーマ",
    "box": "dialogue",
    "jp": "{color:0E}ミクソーマ{color:0F}{nl} ふはははは、残念だったな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miksoma{color:0F}{nl} Fwa-ha-ha-ha! Too bad for you!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0030",
@@ -308,8 +308,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}くっ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Ngh!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いくらなんでも辛いな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is a bit much, even for us!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0032",
@@ -328,8 +328,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}どお、あたしの魔術で復活した{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}How do you like them? Revived by my magic,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A1:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ミューソルジャー達は{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the Mu-Soldiers!{page}{end}",
+   "status": "done"
   }
  ]
 }

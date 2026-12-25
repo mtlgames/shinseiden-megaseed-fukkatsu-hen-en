@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 サイトメガロを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Cytomegalo{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0004",
@@ -48,8 +48,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} こちら本部、応答願います{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} This is Headquarters. Please come in.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0005",
@@ -58,8 +58,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ミユ、どうしたんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Miyu, what's wrong!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0006",
@@ -68,8 +68,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} 本部が！本部が！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Headquarters! Headquarters is...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 落ち着け、何があったんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Easy. What happened?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0008",
@@ -88,8 +88,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}敵が侵入して{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}The enemy got in,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "本部のあちこちが破壊されているんです！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and they're destroying Headquarters everywhere you look!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 何だって！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} What!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0011",
@@ -118,8 +118,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}あはははは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Ah-ha-ha-ha!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これでワナってことがわかったかい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Now do you see that it was a trap?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0013",
@@ -138,8 +138,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} みんな、本部が奴等に襲われているらしい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Everyone, it sounds like they're attacking Headquarters.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 状況はどうなんだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} So what's the situation?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0015",
@@ -158,8 +158,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 良くないらしい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Not good, by the sound of it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} くっ、なんでだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ngh, but why?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0017",
@@ -178,8 +178,8 @@
    "speaker": "サイトメガロ",
    "box": "dialogue",
    "jp": "{color:0E}サイトメガロ{color:0F}{nl} い、いやだぁぁぁぁぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Cytomegalo{color:0F}{nl} N-Nooooo!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0018",
@@ -188,8 +188,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}まぁ、わたしの役目も果たした様ね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Well, it seems my part here is done.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "月も出ていないし、この辺が潮時ね・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The moon is not out, either. Time I took my leave...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0020",
@@ -208,8 +208,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} みんな、急いで本部へ戻るぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Everyone, back to Headquarters, on the double!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0021",
@@ -218,8 +218,8 @@
    "speaker": "一同",
    "box": "dialogue",
    "jp": "{color:0E}一同{color:0F}{nl} 了解！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Everyone{color:0F}{nl} Roger!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ、必ず助けてやる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma, I'll save you, I swear.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0023",
@@ -238,8 +238,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0024",
@@ -248,8 +248,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまない・・・撤退する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... I'm pulling out.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL09B1:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 信じてる・・・絶対・・・勝つって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} I believe... you'll win... for sure...{page}{end}",
+   "status": "done"
   }
  ]
 }

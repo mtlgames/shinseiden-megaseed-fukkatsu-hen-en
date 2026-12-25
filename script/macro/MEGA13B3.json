@@ -8,8 +8,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ここは・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}This is...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマの奴なんでこんな所に・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What's Ruma doing in a place like this...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0002",
@@ -28,8 +28,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ユウキ・・・辛い戦いになるな・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yuki... This will be a painful battle...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0003",
@@ -38,8 +38,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}なぜ、銃を向けたんです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Why did you point a gun at her?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0004",
@@ -48,8 +48,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} あの時と同じだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} It is the same as back then.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0005",
@@ -58,8 +58,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} あの時？なにがです？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Back then? What is?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0006",
@@ -68,8 +68,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} アルマだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Alma.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0007",
@@ -78,8 +78,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} なにか知っているんですか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} You know something!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0008",
@@ -88,8 +88,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}ジーンが設立された当時から{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}When GENE was founded,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アルマはすでに存在した{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Alma already existed.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0010",
@@ -108,8 +108,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} アルマは霊体・・・いや、精神体として{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Alma exists as a spirit... no, a disembodied mind.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0011",
@@ -118,8 +118,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 精神体？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} A disembodied mind?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0012",
@@ -128,8 +128,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そうだ、実体はなく精神だけが存在する{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Yes. She has no body, only a mind.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "かつてアルマは一人の人間に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Once, Alma took a human being{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "融合しようとした{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and attempted fusion.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0015",
@@ -158,8 +158,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 融合？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Fusion?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0016",
@@ -168,8 +168,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}精神体であるアルマに必要なのは宿主{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}As a disembodied mind, Alma needs a host.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そう、精神が入るための器が必要だった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, a vessel for her mind to enter.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0018",
@@ -188,8 +188,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そして・・宿主として選ばれたのは・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}And... the one chosen as her host was...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この私だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "myself.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0020",
@@ -208,8 +208,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 何ですって！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} What did you say!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0021",
@@ -218,8 +218,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}当時、遺伝子研究所の所員だった私は{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}I was working at a genetics laboratory at the time{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイドナーに捕らえられた{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "when Bydonor captured me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0023",
@@ -238,8 +238,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そして、アルマ復活の為に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Then, to revive Alma,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この身体を利用されそうになった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "they tried to use this body of mine.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0025",
@@ -258,8 +258,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} だが融合の初期段階で私は救われた{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} But I was saved in the early stages of the fusion.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0026",
@@ -278,8 +278,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}しかし、私はアルマに操られ・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}However, Alma controlled me...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "救出しに来た夫を・・この手で・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "My husband came to rescue me... and with these hands...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "殺してしまった・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I killed him...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0030",
@@ -318,8 +318,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}かろうじて私だけが生還し{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}I alone barely made it back alive.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0032",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "事態を重く見た政府が{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The government took the matter seriously{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今のジーンを設立した・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and founded GENE as it is today...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0034",
@@ -348,8 +348,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} そんなことがあったんですか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} So that's what happened...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0035",
@@ -358,8 +358,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}それ以後、アルマは自分の肉体に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Since then, Alma must have had them searching{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0036",
@@ -368,8 +368,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ふさわしい者を探させていた筈だ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "for someone fit to be her body...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0037",
@@ -378,8 +378,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} それじゃあユウキの妹さんは！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} You mean Yuki's sister!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0038",
@@ -388,8 +388,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユウキの場所がわかりました{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}We've located Yuki.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0039",
@@ -398,8 +398,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイドナーの基地です！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "He is at Bydonor's base!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0040",
@@ -408,8 +408,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}わかった{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Understood.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0041",
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ゼグ、ユウキが危ない、すぐに行ってくれ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Zeg, Yuki is in danger. Go at once.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0042",
@@ -428,8 +428,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} わかりました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Understood.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0043",
@@ -438,8 +438,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 頼む・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} I am counting on you...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0044",
@@ -448,8 +448,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ruma!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0045",
@@ -458,8 +458,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "何があったんだ、教えてくれ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What happened? Tell me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0046",
@@ -468,8 +468,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} 遅かったわ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} You were too late...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0047",
@@ -478,8 +478,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 遅かったって、なにが！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Too late? For what!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0048",
@@ -488,8 +488,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} 助けてくれるって、信じてたのに{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} And I believed you'd save me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0049",
@@ -498,8 +498,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 言っている意味がわからない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} I don't know what you mean.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0050",
@@ -508,8 +508,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} {indent}だから遅いって言ってるの！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} {indent}I'm telling you, you're too late!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0051",
@@ -518,8 +518,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "もう・・・遅い・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's... too late now...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0052",
@@ -528,8 +528,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ、遅いって・・・何がだよ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ruma, too late... for what?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0053",
@@ -538,8 +538,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ちゃんと助けてやったじゃないか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I saved you, didn't I?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0054",
@@ -548,8 +548,8 @@
    "speaker": "ルマ",
    "box": "dialogue",
    "jp": "{color:0E}ルマ{color:0F}{nl} すべてが遅い・・・もう・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ruma{color:0F}{nl} Everything is too late... now...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0055",
@@ -558,8 +558,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0056",
@@ -568,8 +568,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} そんな・・・{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} No...{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0057",
@@ -578,8 +578,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そんなことってあるかよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This can't be happening!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0058",
@@ -588,8 +588,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}すべては遅かった{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}It was all too late.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0059",
@@ -598,8 +598,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そう、お前がわるいのさ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, and you are to blame.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0060",
@@ -608,8 +608,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ル・・・マ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ru... ma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0061",
@@ -618,8 +618,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユウキ大丈夫か{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yuki, are you okay?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0062",
@@ -628,8 +628,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ここは俺達に任せろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Leave this to us!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0063",
@@ -638,8 +638,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} もう手遅れなんだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} It is far too late now!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0064",
@@ -648,8 +648,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキをやらせはしない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} I won't let you get Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0065",
@@ -658,8 +658,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} 無駄なことを！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} A wasted effort!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0066",
@@ -668,8 +668,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ゼグ、俺に任せろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Zeg, leave it to me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0067",
@@ -678,8 +678,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}まってくれ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Wait...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0068",
@@ -688,8 +688,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつは・・・ルマなんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is... Ruma.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0069",
@@ -698,8 +698,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユウキ！どういうことだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yuki! What do you mean!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0070",
@@ -708,8 +708,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}じゃ、アルマが利用したのは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Then the one Alma used{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0071",
@@ -718,8 +718,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキの妹さんなの！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "was Yuki's sister!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0072",
@@ -728,8 +728,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}しかし！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}But!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0073",
@@ -738,8 +738,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アルマの融合は一度失敗したはずじゃ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Alma's fusion was supposed to have failed once.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0074",
@@ -748,8 +748,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}ふっ、確かにあの女は適応性が低かった{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Heh. True, that woman's compatibility was low.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0075",
@@ -758,8 +758,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だが、この身体はメガシードに耐えられる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But this body can withstand the Megaseed.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0076",
@@ -768,8 +768,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマが・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma is...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0077",
@@ -778,8 +778,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}驚くことはあるまい{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}It should come as no surprise.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0078",
@@ -788,8 +788,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "兄のお前がメガシード発現に成功した{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You, her brother, manifested the Megaseed.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0079",
@@ -798,8 +798,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "同じことが妹にも言える{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The same can be said of the sister.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0080",
@@ -808,8 +808,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・ルマは！{pause}・・ルマは！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}...What about Ruma!?{pause} ...What about Ruma!?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0081",
@@ -818,8 +818,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "教えろ！{pause}ルマはどうなったんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tell me!{pause} What happened to Ruma!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0082",
@@ -828,8 +828,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}ルマだと・・・そんな奴はもう存在しない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Ruma...? No such person exists anymore.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0083",
@@ -838,8 +838,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "わたしの復活の為に消えてもらったよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "She had to vanish for the sake of my revival.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0084",
@@ -848,8 +848,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}てめぇ・・ルマを{pause}、ルマを！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You bastard... You took Ruma...{pause} You took Ruma!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0085",
@@ -858,8 +858,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ゆるさねぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll never forgive you!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0086",
@@ -868,8 +868,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} {indent}おっと、勘違いするな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} {indent}Now, do not misunderstand.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0087",
@@ -878,8 +878,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "消えたといってもこの体の中に眠っている{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "She has vanished, yet she sleeps within this body.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0088",
@@ -888,8 +888,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} どうする、ユウキ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} What'll you do, Yuki!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0089",
@@ -898,8 +898,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} あんたの妹さんじゃ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} But that's your sister...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0090",
@@ -908,8 +908,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユウキ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0091",
@@ -918,8 +918,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユウキ！お前だけじゃ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yuki! Not on your own!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0092",
@@ -928,8 +928,8 @@
    "speaker": "アルマ",
    "box": "dialogue",
    "jp": "{color:0E}アルマ{color:0F}{nl} さぁ、どうした攻撃してごらん{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Alma{color:0F}{nl} Well, what is wrong? Try and attack me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0093",
@@ -938,8 +938,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・駄目だ・・・俺には出来ない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...It's no good... I can't do it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0094",
@@ -948,8 +948,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ！今行く！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki! I'm coming!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA13B3:0095",
@@ -958,8 +958,8 @@
    "speaker": "エンジェル",
    "box": "dialogue",
    "jp": "{color:0E}エンジェル{color:0F}{nl} お前達の相手は我々がお相手しよう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Angel{color:0F}{nl} We shall be your opponents.{page}{end}",
+   "status": "done"
   }
  ]
 }

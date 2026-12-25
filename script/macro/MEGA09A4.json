@@ -8,8 +8,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} さすがだぜ・・・バイオファイター・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} Not bad... Biofighter...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0001",
@@ -18,8 +18,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} おい、ルマは！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, where's Ruma!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0002",
@@ -28,8 +28,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}約束だったな・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}We had a deal, didn't we...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いいだろう、教えてやる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "All right, I'll tell ya.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0004",
@@ -58,8 +58,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}・・・俺達はずっと探し求めていた{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}...We were always lookin'{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "遺伝子に耐えられる素体を・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "for a host body that could bear the gene...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 耐えられる、何を！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Bear it? Bear what!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0008",
@@ -88,8 +88,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}いいか、おめぇはなぜ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Listen. Why d'ya think{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイターになったと思う{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "you turned into a Biofighter?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 俺はなりたくてなったんじゃない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} It's not like I wanted to be one!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0011",
@@ -118,8 +118,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}ふっ・・なにも・・知らない奴だな{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Heh... You don't... know a thing, do ya?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前ら兄弟はな・・特別な遺伝・・情報を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You and your sister... got special genetic... information...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・だから・バイオファイターに・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That's why... a Biofighter...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0014",
@@ -158,8 +158,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}俺達は・・それを・・ずっと探していた{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}That's what... we were always... lookin' for...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前の妹は{pause}・・・の融合が{pause}・・成功して{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Your sister...{pause} The fusion with...{pause} It worked, and...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0017",
@@ -178,8 +178,8 @@
    "speaker": "キカン",
    "box": "dialogue",
    "jp": "{color:0E}キカン{color:0F}{nl} {indent}グフッ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kikan{color:0F}{nl} {indent}Gah!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ウガァァァァァァ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Grrraaah!{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0019",
@@ -198,8 +198,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}セイ{color:0F}{nl} 誰だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Sei{color:0F}{nl} Who's there!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0020",
@@ -208,8 +208,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}おしゃべりな奴は嫌いだね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}I cannot stand a chatterbox.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まったくだらしない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "How disgraceful.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} リグナ！お前が！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ligna! It was you!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0023",
@@ -238,8 +238,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}覚えておいでバイオファイター{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Remember this, Biofighter.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この借りは必ずかえすからね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I will pay you back for it, without fail.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ルマ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0026",
@@ -268,8 +268,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 見て、本部が！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Look! Headquarters is...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0027",
@@ -278,8 +278,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} みんなは無事なのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Is everyone all right!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ、マリィとミユちゃんは！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei, where are Marie and Miyu-chan!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0029",
@@ -308,8 +308,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマがルマが奴等の手に・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma... They've got Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0031",
@@ -318,8 +318,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}キカンが最後に言った言葉が気になるな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}The last thing Kikan said bothers me.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0032",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "融合が成功って{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That the fusion worked.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0033",
@@ -338,8 +338,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 融合？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Fusion?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0034",
@@ -348,8 +348,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}それは俺たちにはわからん・・・が{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}What that means, we can't know... but{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "時間がないことだけは確かだな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we're short on time. That much is certain.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0036",
@@ -368,8 +368,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}くそぉぉぉぉぉ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Daaaaamn it!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A4:0037",
@@ -378,8 +378,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "待っていろよ、必ずお前を助けるからな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Wait for me! I'll save you, I swear!{page}{end}",
+   "status": "done"
   }
  ]
 }

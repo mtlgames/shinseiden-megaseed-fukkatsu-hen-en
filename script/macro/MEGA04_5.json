@@ -8,8 +8,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 今回は、なんとかもったな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} We managed to hold out this time.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_5:0001",
@@ -18,8 +18,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ああ、だがあのミューソルジャー{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yeah. But that Mu-Soldier...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_5:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "何とかしないとな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We'll have to do something about him.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_5:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 何とかって・・・どうするつもり{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Do something...? Like what?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA04_5:0004",

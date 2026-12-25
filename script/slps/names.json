@@ -14,8 +14,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "未定義{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Undefined{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x09030C",
@@ -28,8 +28,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "一般人{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Civilian{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090314",
@@ -42,8 +42,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "レオ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Leo{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x09031C",
@@ -56,8 +56,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "マシン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Machine{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090324",
@@ -70,8 +70,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "アルボ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Arbo{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x09032C",
@@ -84,8 +84,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "アルマ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Alma{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090334",
@@ -98,8 +98,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "リグナ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Ligna{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x09033C",
@@ -112,8 +112,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "ミン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Min{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090344",
@@ -126,8 +126,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "キカン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Kikan{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x09034C",
@@ -140,8 +140,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "マリィ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Marie{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090354",
@@ -154,8 +154,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "ミユ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Miyu{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x09035C",
@@ -168,8 +168,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "ルマ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Ruma{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090364",
@@ -182,8 +182,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "エディ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Eddy{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x09036C",
@@ -196,8 +196,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "ユイ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Yui{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090374",
@@ -210,8 +210,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "ゼグ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Zeg{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x09037C",
@@ -224,8 +224,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "セイ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sei{end}",
+   "status": "done"
   },
   {
    "id": "SLPS:0x090384",
@@ -238,8 +238,8 @@
    "code_refs": [],
    "box": "char_name",
    "jp": "ユウキ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Yuki{end}",
+   "status": "done"
   }
  ]
 }

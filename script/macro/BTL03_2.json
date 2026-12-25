@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ミクソーマを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Miksoma{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキかセイが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki or Sei falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} な、なんだ、この音は{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} W-What's that sound!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0005",
@@ -58,8 +58,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・・う・・・うわぁぁぁぁぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} ...Ngh... Uwaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} おい、どうしたんだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, what's wrong with you!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0007",
@@ -78,8 +78,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} グオォォォォォォ！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Grrraaah!{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な、なにしやがる！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W-What the hell are you doing!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "てめぇ、やっぱりダマしやがったな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You bastard, I knew you were tricking me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な、なんだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W-What the...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "てめぇ、やろうってのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You bastard, you want a fight!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0012",
@@ -128,8 +128,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}う・・・ううう{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Ugh... Nngh...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "{pause}ウアァァァァァァァ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{pause}Uwaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な、なんだ・・・こいつ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W-What's with this guy...?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "どっちの味方なんだ！？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Whose side is he on!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0016",
@@ -168,8 +168,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} {indent}ほほほほほ、やはりね{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} {indent}Oh-ho-ho-ho! I knew it.{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "思ったとおりだわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's just as I thought.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0018",
@@ -188,8 +188,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 誰だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Who's there!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}あたしを覚えてないなんて{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}You don't even remember me?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まったく、あんたバカ？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Honestly, darling, are you stupid?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0021",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前は、この間の・・・アレな奴{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're that... weirdo from the other day!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0023",
@@ -238,8 +238,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}いい、もう一度言うから{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Now, I shall say it one more time,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "よく覚えておきなさいよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "so do be sure to remember it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0025",
@@ -258,8 +258,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}この世で最高の頭脳と美貌の持ち主{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}The finest mind and the finest looks in all the world...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "三軍将の一人、Ｄｒ.ミンよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I am Dr. Min, one of the Three Generals!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0027",
@@ -278,8 +278,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・・で{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}...So?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつに何をしたんだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What did you do to him!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0029",
@@ -298,8 +298,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}何・・・って、あたしはこの男の{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Do...? Why, I simply made use of{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークを利用しただけよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "this man's Machinery Mark.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0031",
@@ -318,8 +318,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・マシン・・ナリー・・マーク・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Machin...ery... Mark...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0032",
@@ -328,8 +328,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} もう！本当におバカな奴ね！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Oh, really! What a stupid boy you are!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0033",
@@ -338,8 +338,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} {indent}つまり、その男の自我はない{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} {indent}In other words, that man has no will of his own.{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まだ不完全だが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Our control is still incomplete,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我々の操り人形だということ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but he is our puppet.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0036",
@@ -368,8 +368,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・・う・・・ううう・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} ...Ugh... Nngh...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0037",
@@ -378,8 +378,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}おっと、今戻られては面白くない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Oops! It would be no fun if he came back to himself now.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "さぁ、もっとやってちょうだい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Come along, give him some more!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0039",
@@ -398,8 +398,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} 了解{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} Very well.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0040",
@@ -408,8 +408,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} うぉぉォォォ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Raaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0041",
@@ -428,8 +428,8 @@
    "speaker": "ミクソーマ",
    "box": "dialogue",
    "jp": "{color:0E}ミクソーマ{color:0F}{nl} お前は、このミクソーマが相手してやる！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miksoma{color:0F}{nl} I, Miksoma, will be the one to take you on!{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0043",
@@ -438,8 +438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "{page}{color:0E}ミクソーマ{color:0F}{nl} 食らえ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{page}{color:0E}Miksoma{color:0F}{nl} Eat this!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0044",
@@ -448,8 +448,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} う・・ううう・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ugh... Nngh...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0045",
@@ -458,8 +458,8 @@
    "speaker": "ミクソーマ",
    "box": "dialogue",
    "jp": "{color:0E}ミクソーマ{color:0F}{nl} まだ、まだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miksoma{color:0F}{nl} More, more!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0046",
@@ -468,8 +468,8 @@
    "speaker": "ミクソーマ",
    "box": "dialogue",
    "jp": "{color:0E}ミクソーマ{color:0F}{nl} どうした、バイオファイター{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miksoma{color:0F}{nl} What's the matter, Biofighter?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0047",
@@ -478,8 +478,8 @@
    "speaker": "ミクソーマ",
    "box": "dialogue",
    "jp": "{color:0E}ミクソーマ{color:0F}{nl} {indent}ふはははは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miksoma{color:0F}{nl} {indent}Fwa-ha-ha-ha!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0048",
@@ -488,8 +488,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そろそろ力尽きてきたか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Running out of strength already?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0049",
@@ -498,8 +498,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "え、バイオファイターさんよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Eh, Mr. Biofighter?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0050",
@@ -508,8 +508,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・うグッ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Urgh...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0051",
@@ -518,8 +518,8 @@
    "speaker": "ミクソーマ",
    "box": "dialogue",
    "jp": "{color:0E}ミクソーマ{color:0F}{nl} {indent}すでに弱っている貴様に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miksoma{color:0F}{nl} {indent}You're weak already.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0052",
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この高さは耐えられまい！{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You'll never survive a fall from this high!{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0053",
@@ -538,8 +538,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "死ね！バイオファイター！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Die, Biofighter!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0054",
@@ -548,8 +548,8 @@
    "speaker": "ミクソーマ",
    "box": "dialogue",
    "jp": "{color:0E}ミクソーマ{color:0F}{nl} {indent}な、なに！翼だと！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miksoma{color:0F}{nl} {indent}W-What!? Wings!?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0055",
@@ -558,8 +558,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ま、まさか形態変化！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I-It can't be! A form change!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0056",
@@ -568,8 +568,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}さすがはメガシードね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}That's the Megaseed for you.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0057",
@@ -578,8 +578,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あたしを傷つけたのは許せないけど{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I can't forgive you for hurting me, darling,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0058",
@@ -588,8 +588,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "成長ぶりに免じて見逃してあげるわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but you've grown so well that I'll let you go this time.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0059",
@@ -598,8 +598,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} {indent}これがメガシードの力か{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} {indent}So this is the power of the Megaseed.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0060",
@@ -608,8 +608,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "興味深いな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "How interesting.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0061",
@@ -618,8 +618,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} {indent}生き延びられれば{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} {indent}If you manage to survive,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0062",
@@ -628,8 +628,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "満月の晩にでも再会しよう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "let us meet again, perhaps on the night of a full moon.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0063",
@@ -638,8 +638,8 @@
    "speaker": "ミクソーマ",
    "box": "dialogue",
    "jp": "{color:0E}ミクソーマ{color:0F}{nl} な、なんで俺がぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miksoma{color:0F}{nl} W-Why meeeee!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0064",
@@ -648,8 +648,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ、必ず助けてやる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma, I'll save you, I swear.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0065",
@@ -658,8 +658,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0066",
@@ -668,8 +668,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 俺は・・・俺は・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I... I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0067",
@@ -678,8 +678,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}くっ・・・こんなところで！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Ngh... Not here, not like this!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0068",
@@ -688,8 +688,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "生身では、これが限界か！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Is this the most flesh and blood can do!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0069",
@@ -698,8 +698,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ごめん、力になれなくて{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sorry I couldn't be any help.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL03_2:0070",
@@ -708,8 +708,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あれが完成してればこんな奴等に！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If only that thing were finished, these guys would be nothing!{page}{end}",
+   "status": "done"
   }
  ]
 }

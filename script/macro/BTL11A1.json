@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ハンターンを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Hantern{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキかセイが倒された場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki or Sei falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0004",
@@ -48,8 +48,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}おっと危ない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Oh, that was close.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今日は満月、つまらない油断でせっかくの{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tonight is the full moon.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "楽しみを台無しにはできないからね{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I will not let a silly slip spoil my fun.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "また後で会おうか、メガシード！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Let us meet again later, Megaseed!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0008",
@@ -88,8 +88,8 @@
    "speaker": "ヴァリオラ",
    "box": "dialogue",
    "jp": "{color:0E}ヴァリオラ{color:0F}{nl} そ、そんな・・・馬鹿なぁぁぁぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Variola{color:0F}{nl} N-No... This can't beeeee!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0009",
@@ -98,8 +98,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} そんな・・・ばかな・・・この俺が・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} No... It can't be... Not yours truly...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ミクソーマ",
    "box": "dialogue",
    "jp": "{color:0E}ミクソーマ{color:0F}{nl} な、なんで俺がぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miksoma{color:0F}{nl} W-Why meeeee!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0011",
@@ -118,8 +118,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} 申し訳ござらん・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} I beg your forgiveness...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0012",
@@ -128,8 +128,8 @@
    "speaker": "アルボ",
    "box": "dialogue",
    "jp": "{color:0E}アルボ{color:0F}{nl} そ、そんな・・・ひどいぃぃぃぃ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Arbo{color:0F}{nl} N-No... That's so meeeean!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0013",
@@ -138,8 +138,8 @@
    "speaker": "ハンターン",
    "box": "dialogue",
    "jp": "{color:0E}ハンターン{color:0F}{nl} {indent}くっ・・・さすがだ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Hantern{color:0F}{nl} {indent}Ngh... Impressive...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・リグナ様・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...Ligna-sama...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "申し訳・・・ございま・・せん{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Forgive... me...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0016",
@@ -168,8 +168,8 @@
    "speaker": "サイトメガロ",
    "box": "dialogue",
    "jp": "{color:0E}サイトメガロ{color:0F}{nl} い、いやだぁぁぁぁぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Cytomegalo{color:0F}{nl} N-Nooooo!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} くっ、くそぉぉぉぉぉっ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ngh, daaaaamn it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0018",
@@ -188,8 +188,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0019",
@@ -198,8 +198,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}冷静な・・・判断を失っては{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Lose your cool judgment...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・奴等に勝てない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and you can't beat them.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0021",
@@ -218,8 +218,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... The rest is up to you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}I'm the one...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL11A1:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "who has to stay strong...{page}{end}",
+   "status": "done"
   }
  ]
 }

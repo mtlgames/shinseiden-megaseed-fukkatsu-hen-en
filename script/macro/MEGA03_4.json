@@ -8,8 +8,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} くっ、後少しのところを{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Ngh, and I was so close!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0001",
@@ -18,8 +18,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} 約束はここまでだからな、ミン{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} Our agreement ends here, Min.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0002",
@@ -28,8 +28,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}わかってる{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}I know that.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そうやって本物になるがいい・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Go on, darling, become the real thing just like that...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "必ずコレクションに加えるわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I simply must have you in my collection.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0005",
@@ -58,8 +58,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あっ、おい待て！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ah, hey, wait!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマを！俺の妹を返せ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Give Ruma back! Give me back my sister!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}待ってろ・・・ルマ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Wait for me... Ruma...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "絶対に助け出すからな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm gonna get you out of there, no matter what.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0009",
@@ -98,8 +98,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・・う・・・うう・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} ...Ugh... Nngh...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ、セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei! Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0011",
@@ -118,8 +118,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユイか・・・俺は・・・・{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yui...? What was I...{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "どうした、バイドナーは・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What happened? Where's Bydonor...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0013",
@@ -138,8 +138,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} お前・・・覚えてないのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} You mean... you don't remember?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0014",
@@ -158,8 +158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 本当かよ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Seriously...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0016",
@@ -168,8 +168,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 一旦本部へ戻ろう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Let's head back to HQ for now.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}いったいどういうことなんだ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What the hell is going on!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あいつ敵の変な音を聴いたら{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The enemy played some weird sound, and once he heard it,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺に襲いかかってきたんだぜ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "he came right at me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0020",
@@ -208,8 +208,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} そう・・・そういうこと・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} I see... So that's what it was...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}なんだよ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "わかってるんなら説明してくれよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If you know something, then explain it to me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0023",
@@ -238,8 +238,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}セイは・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Sei is...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ジーンが造り出したバイオファイターなの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "a Biofighter that GENE created.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 造り・・出した・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Created...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0026",
@@ -268,8 +268,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}ユウキ、あなたがバイオファイターに{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Yuki, when you became a Biofighter...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "なった時のこと覚えてる？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Do you remember how it happened?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}なったわけじゃない！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I didn't \"become\" one!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・エディに変なのを打ち込まれて・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...Eddy shot some weird stuff into me...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0030",
@@ -308,8 +308,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そう、それがメガシード！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Yes, and that was the Megaseed!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイターになる為の遺伝子{br}{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The gene that makes a person a Biofighter.{br}{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0032",
@@ -328,8 +328,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}バイオファイターを生み出すため{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}To produce Biofighters,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "私達はメガシードを造ろうとした{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we tried to create a Megaseed.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だが出来た遺伝子は・・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But the gene we ended up with...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "完全ではなかった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "was not complete.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0036",
@@ -368,8 +368,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 完全じゃないって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What do you mean, not complete...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0037",
@@ -378,8 +378,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}つまり・・・今日のように{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}In other words... there is a danger{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "敵にコントロールされる危険性がある{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "that the enemy will control him, as they did today.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0039",
@@ -398,8 +398,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} どうしてそんなことが！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} How could you do something like that!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0040",
@@ -408,8 +408,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}・・・仕方ないことなの{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}...We had no other choice.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0041",
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そんな危険を冒してでも{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Even if it means running that risk,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0042",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "私達にはバイオファイターが必要なの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we need Biofighters.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0043",
@@ -438,8 +438,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だから完全体としてのあなたは・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}That is why you, as a complete Biofighter, are...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0044",
@@ -448,8 +448,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そう・・・人類最後の希望{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Yes... humanity's last hope.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0045",
@@ -458,8 +458,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}勝手なこと・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Don't just decide that for me...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0046",
@@ -468,8 +468,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺はなりたくてなったわけじゃない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't turn into this because I wanted to!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0047",
@@ -478,8 +478,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}第一、いつ敵になるかもしれない奴と{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}And anyway, how am I supposed to stick with a guy{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0048",
@@ -488,8 +488,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "一緒にいられるかよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "who could turn into an enemy any minute?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0049",
@@ -498,8 +498,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ユウキ・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yuki...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0050",
@@ -508,8 +508,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} あんた、わかってるの！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Hey, do you have any idea what you're saying!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0051",
@@ -518,8 +518,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} おい！ユイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Hey! Yui!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0052",
@@ -528,8 +528,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}最初から完成されたメガシードだから{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Your Megaseed was complete from the start!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0053",
@@ -538,8 +538,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そんなこと言えるのよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That's the only reason you can talk like that!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0054",
@@ -548,8 +548,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイは・・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sei...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0055",
@@ -558,8 +558,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "セイは自分のメガシードが不完全なことを{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sei's Megaseed is incomplete,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0056",
@@ -568,8 +568,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "知らないのよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and he doesn't even know it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0057",
@@ -578,8 +578,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユイ、言い過ぎだぞ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yui, you've said too much.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0058",
@@ -588,8 +588,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}だって・・・だってそうじゃないと・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}But... but otherwise...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0059",
@@ -598,8 +598,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あたしが彼を！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll be the one who has to...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0060",
@@ -608,8 +608,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0061",
@@ -618,8 +618,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 今日はすまなかった・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I'm sorry about today...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0062",
@@ -628,8 +628,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}確か、邪魔はしないって言ったよな{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I'm pretty sure you said you wouldn't get in my way.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0063",
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あれは嘘かよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Was that a lie!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0064",
@@ -648,8 +648,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ユウキ！あんた、まだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Yuki! You're still going on about it!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0065",
@@ -658,8 +658,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}うるさい！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Shut up!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0066",
@@ -668,8 +668,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前達に何がわかるっていうんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What the hell do any of you know about it!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0067",
@@ -678,8 +678,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ユウキ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0068",
@@ -688,8 +688,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 俺が見てきましょう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} I'll go and check on him.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0069",
@@ -698,8 +698,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ええ、そうして{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yes, please do.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0070",
@@ -708,8 +708,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あいつ、セイがどれだけ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}He has no idea how much Sei is suffering.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0071",
@@ -718,8 +718,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "苦しんでるか知らないから{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That's why he can act like that.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0072",
@@ -728,8 +728,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユイ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yui!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0073",
@@ -738,8 +738,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ごめん・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sorry...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0074",
@@ -748,8 +748,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}大丈夫、これ以上みんなの足手まといに{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}It's all right. I don't intend to be{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0075",
@@ -758,8 +758,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "なるつもりはないから・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "a burden on everyone any longer...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0076",
@@ -768,8 +768,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0077",
@@ -778,8 +778,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ユイ、わかってるの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yui, you do understand?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0078",
@@ -788,8 +788,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ・・・・ええ、わかってます{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} ...Yes, I understand.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0079",
@@ -798,8 +798,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}ジーンには全てに優先して{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}GENE has an iron rule{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0080",
@@ -808,8 +808,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "守らなければならない鉄則がある{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "that comes before all else.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0081",
@@ -818,8 +818,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "魔神の刻印に操られし者は{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Any who are controlled by the Mark of the Machine God{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0082",
@@ -828,8 +828,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "何人であっても抹殺すべし・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "must be destroyed, whoever they may be...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0083",
@@ -838,8 +838,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} それがたとえセイであっても{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Even if it is Sei.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0084",
@@ -848,8 +848,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 私達全ての生命が生き残る為・・ですか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} So that all of us, every living thing, can survive... Is that it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA03_4:0085",
@@ -858,8 +858,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} そうだ、この地球の為に{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yes. For the sake of this Earth.{page}{end}",
+   "status": "done"
   }
  ]
 }

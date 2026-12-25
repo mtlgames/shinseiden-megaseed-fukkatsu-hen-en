@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 メイザースを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Meysarth{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A3:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A3:0004",
@@ -48,8 +48,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}これで・・・終わりでは・・・ない・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}This is... not... the end...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A3:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我は・・・ひとつではないのだから・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "For I... am not... the only one...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A3:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 奴を・・・倒すのは・・・俺・・・だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} The one... who'll beat it... is me...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A3:0007",
@@ -78,8 +78,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} 後ハ・・・頼ム・・・ユウキ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} THE REST... IS UP TO YOU... YUKI.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A3:0008",
@@ -88,8 +88,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} く、力が・・・俺では力になれないのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Ngh, my strength... Am I no help at all?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A3:0009",
@@ -98,8 +98,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 必ず、奴を止めろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} You have to stop it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL13A3:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} なんで！ここまで来たのに！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Why!? After we've come this far!{page}{end}",
+   "status": "done"
   }
  ]
 }

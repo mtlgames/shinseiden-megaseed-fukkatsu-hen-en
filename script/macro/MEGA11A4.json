@@ -8,8 +8,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こ、こいつ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} T-This thing...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0001",
@@ -18,8 +18,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ブレスオー！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Breth-O!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0002",
@@ -28,8 +28,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} ・・・データ収集完了・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} ...DATA COLLECTION COMPLETE...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ち、やっかいな奴が残ってたぜ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Tch, we've still got this pain in the neck.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0004",
@@ -48,8 +48,8 @@
    "speaker": "ブレスオー",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}・・モード・・サードレベルシフト・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O{color:0F}{nl} {indent}...MODE... THIRD LEVEL SHIFT...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・・データ転送完了{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "DATA TRANSFER COMPLETE.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}データ収集、なんの・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Data collection? What data...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}エディお前あいつと同じロボットだろ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Eddy, you're a robot just like that thing, right?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "何かわかんねぇのかよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Can't you tell us anything?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0009",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} だんまりかよ、ったく{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} The silent treatment, huh? Man...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ねぇ、バイドナーの最終目的って{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Hey, Bydonor's final goal...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まさか人類抹殺なわけ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It can't be wiping out humanity, can it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0013",
@@ -138,8 +138,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}確かにマリィは人類の敵だと言っていた{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Marie did say they're humanity's enemy.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・だが、マシンナリー・マークで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...But they used the Machinery Mark{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "人類を操っていた奴等がなぜそんなことを{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "to control humanity. Why would they do that?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ちょっとまてよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Hang on.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "なんでルマが関係あるんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What's Ruma got to do with it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0018",
@@ -188,8 +188,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 奴等アルマ復活が目的じゃないのかよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Wasn't reviving Alma what they were after?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0019",
@@ -198,8 +198,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} アルマ・・・俺達の知らない何かがある{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Alma... There's something we don't know.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0020",
@@ -208,8 +208,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なにかって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Something like what?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0021",
@@ -228,8 +228,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} とにかくユウキの妹さんが鍵だな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} In any case, Yuki's sister is the key.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A4:0023",
@@ -238,8 +238,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ルマが・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ruma...{page}{end}",
+   "status": "done"
   }
  ]
 }

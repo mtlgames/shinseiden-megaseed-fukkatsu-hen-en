@@ -3,7 +3,8 @@
     python -X utf8 tools/review.py batch b001 b002 ...     # work/review/bNNN.txt (pairs) -> work/review/bNNN.md
     python -X utf8 tools/review.py story                   # every chapter without a current verdict -> work/qa/story/
     python -X utf8 tools/review.py fixes FILE.md ...       # the reports' Critical/Important lines as id<TAB>English
-    python -X utf8 tools/review.py minor FILE.md ...       # their Minor lines, added to docs/polish.md
+    python -X utf8 tools/review.py all FILE.md ...         # the same with the Minor lines
+    python -X utf8 tools/review.py minor FILE.md ...       # only the Minor lines, added to docs/polish.md
 
 Reviews are read-only; `fixes` prints proposals: read them before tools/batches.py fix.
 """
@@ -98,10 +99,10 @@ def main():
     elif cmd == "story":
         jobs, work = [p for p in sorted((STORY / "chapters").glob("*.txt")) if not names or p.stem in names], chapter
     else:
+        wanted = {"fixes": ("critical", "important"), "minor": ("minor",), "all": ("critical", "important", "minor")}[cmd]
         for name in names:
-            for ident, why, en in issues((ROOT / name).read_text(encoding="utf-8"),
-                                         ("minor",) if cmd == "minor" else ("critical", "important")):
-                if cmd == "fixes":
+            for ident, why, en in issues((ROOT / name).read_text(encoding="utf-8"), wanted):
+                if cmd != "minor":
                     print(f"{ident}\t{en}\t# {why}")
                 else:
                     with open(ROOT / "docs/polish.md", "a", encoding="utf-8", newline="\n") as f:

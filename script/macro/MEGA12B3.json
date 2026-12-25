@@ -8,8 +8,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}作戦内容を伝える{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}I will explain the operation.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0001",
@@ -18,8 +18,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}バイドナー基地に潜入し{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Infiltrate Bydonor's base and destroy{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークの研究施設を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the Machinery Mark{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "破壊しろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "research facility.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・悪いが俺はルマを助けるぜ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}...Sorry, but I'm going to save Ruma.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それがジーンに協力する条件だからな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That's my condition for helping GENE.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0006",
@@ -68,8 +68,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 彼女の救出も作戦目的の一つだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Her rescue is also one of our objectives.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} じゃあ・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Then...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0008",
@@ -88,8 +88,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 必ず助け出せ、いいな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Be sure to get her out. Understood?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ああ、言われるまでもない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Yeah, you don't have to tell me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0010",
@@ -108,8 +108,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}三軍将の一人リグナが残っている{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Ligna, one of the Three Generals, remains.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴は全力で我々を潰しに来るだろう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "She will do everything in her power to crush us.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0012",
@@ -128,8 +128,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だが、我々ジーン最大の目的{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}But we must achieve GENE's greatest goal,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "魔神の刻印抹消を果たさなければならない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "wiping out the Mark of the Machine God.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "全力で任務を遂行してくれ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Give this mission everything you have.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0015",
@@ -158,8 +158,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 以上だ、何か質問は？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} That is all. Any questions?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12B3:0016",
@@ -178,8 +178,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} では、作戦開始！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Then begin the operation!{page}{end}",
+   "status": "done"
   }
  ]
 }

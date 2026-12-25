@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 クロイツフェルトを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Kreuzfeld{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0004",
@@ -48,8 +48,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} これで最後だ、バイオファイター！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} This is the end, Biofighter!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0005",
@@ -58,8 +58,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}く・・・{pause}お・・{pause}俺は・・{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Ngh...{pause} I...{pause} I...{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマを・・・{pause}助けるまでは{pause}死ねないんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Until I...{pause} save Ruma,{pause} I can't die!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0007",
@@ -78,8 +78,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} な、なに！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} W-What!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0008",
@@ -88,8 +88,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}形態変化！すごい！{pause}すごいわ！{br}{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}A form change! Amazing!{pause} Simply amazing!{br}{pause}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これがバイオファイターの力！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "So this is the power of a Biofighter!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0010",
@@ -108,8 +108,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}くっ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}Ngh...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ハ、ハッタリだ！今度こそ、死ね！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Y-You're bluffing! This time, you die!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0012",
@@ -128,8 +128,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}な、なに！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} {indent}W-What!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺様のスピードについてこられるってのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're telling me he can keep up with yours truly's speed!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0014",
@@ -148,8 +148,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} な、なに！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} W-What!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0015",
@@ -158,8 +158,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}やはり、新しい能力が発現したようね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Just as I thought, a new ability has manifested.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "なんとしても捕らえるのよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Capture him, whatever it takes!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0017",
@@ -178,8 +178,8 @@
    "speaker": "クロイツフェルト",
    "box": "dialogue",
    "jp": "{color:0E}クロイツフェルト{color:0F}{nl} お、俺の、四天王入りが・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Kreuzfeld{color:0F}{nl} M-My place... in the Four Heavenly Kings...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0018",
@@ -188,8 +188,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ル、ルマ・・・待ってろ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} R-Ruma... Wait for me...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0019",
@@ -198,8 +198,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL02_2:0020",
@@ -208,8 +208,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} すまない、力になれなくて・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I'm sorry I couldn't be of any help...{page}{end}",
+   "status": "done"
   }
  ]
 }

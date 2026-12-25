@@ -8,8 +8,8 @@
    "speaker": "ハンターン",
    "box": "dialogue",
    "jp": "{color:0E}ハンターン{color:0F}{nl} バイオファイターを近づけさせるな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Hantern{color:0F}{nl} Do not let the Biofighter get near us!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0001",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 セイかユイを救出する{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Rescue Sei or Yui{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "　　　　 （隣接すれば救出）{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "         (move next to them){br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} おい、セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0007",
@@ -78,8 +78,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} うがァァァァァ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Graaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こいつ暴走してる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} He's gone berserk!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 大丈夫か！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Are you okay!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ・・・ユウキ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} ...Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ハンターン",
    "box": "dialogue",
    "jp": "{color:0E}ハンターン{color:0F}{nl} {indent}くっ・・・さすがだ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Hantern{color:0F}{nl} {indent}Ngh... Impressive...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・リグナ様・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...Ligna-sama...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "申し訳・・・ございま・・せん{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Forgive... me...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ごめん、助けられなくて・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Sorry I couldn't save you...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0015",
@@ -158,8 +158,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL07_2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ・・後はお前が・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki... It's up to you now...{page}{end}",
+   "status": "done"
   }
  ]
 }

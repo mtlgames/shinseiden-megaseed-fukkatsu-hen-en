@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 キャサヌールを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Casanule{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0004",
@@ -48,8 +48,8 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}無駄なことだと、わかったか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Casanule{color:0F}{nl} {indent}Now do you see that it's useless?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前は俺には勝てないんだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You can't beat me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お・・・俺は・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} I... I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0007",
@@ -78,8 +78,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、自分を信じるんだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki, believe in yourself!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ゼグ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Zeg.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} そうよ、あんたはまだ負けていない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} That's right, you haven't lost yet!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ユイ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Yui.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0011",
@@ -118,8 +118,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}お前は妹を助けるんだろ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}You're going to save your sister, aren't you?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こんな所で倒れてどうする！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Then what are you doing falling in a place like this!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・セイ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Sei.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0014",
@@ -148,8 +148,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}メガシード真ノ力・・・唱エヨ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}THE TRUE POWER OF THE MEGASEED... CHANT:{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・ビューク・イーデンゴー{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...BYUK EDEN GO.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・エディ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Eddy.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0017",
@@ -178,8 +178,8 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}えーい、うるさい！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Casanule{color:0F}{nl} {indent}Enough of your noise!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつはもう終わりだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This one is already finished!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・みんな・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Everyone...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0020",
@@ -208,8 +208,8 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} さぁ、覚悟をきめろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Casanule{color:0F}{nl} Now, prepare yourself!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}越えてやる！俺はお前を！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I'm gonna surpass you!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いや、俺自身を超えてやる！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "No, I'm gonna surpass myself!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0023",
@@ -238,8 +238,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} 唱エヨ、ビューク・イーデンゴー{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} CHANT: BYUK EDEN GO.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}うぉぉぉぉぉぉっ！！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Raaaaah!!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ビュウゥク・イィィィデンゴォォォォ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Byuk Eden Gooooo!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0026",
@@ -268,8 +268,8 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} そ、そんな・・馬鹿な！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Casanule{color:0F}{nl} T-That's... impossible!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0027",
@@ -278,8 +278,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}バイオファイター究極形態{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}BIOFIGHTER ULTIMATE FORM:{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシード{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "MEGASEED.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0029",
@@ -298,8 +298,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} メガシード・・・これがか・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Megaseed... So this is it...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0030",
@@ -308,8 +308,8 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}そ、そんな！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Casanule{color:0F}{nl} {indent}I-It can't be!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "な、なんだ・・・こいつのパワーは・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "W-What is this... this power of his...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0032",
@@ -328,8 +328,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "くそぉー！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Damn it all!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0033",
@@ -338,8 +338,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お、お前はあの時のミューソルジャー！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Y-You're that Mu-Soldier from before!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0034",
@@ -348,8 +348,8 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} おのれ、よくも俺様の変身を！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Casanule{color:0F}{nl} Curse you! How dare you break my transformation!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0035",
@@ -358,8 +358,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}いいかげん、あきらめろ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Give it up already.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0036",
@@ -368,8 +368,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "所詮偽者のてめぇの力じゃ無理なんだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're just a fake. You never had the power to do it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0037",
@@ -378,8 +378,8 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}冗談じゃない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Casanule{color:0F}{nl} {indent}You must be joking.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "たとえ貴様が究極形態だろうと{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You may be in your Ultimate Form,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0039",
@@ -398,8 +398,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "このまま黙ってやられはしない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but I won't just stand by and be beaten!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0040",
@@ -408,8 +408,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}さぁ、約束だったろ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}All right, you promised.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0041",
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマの居場所を教えろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tell me where Ruma is!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0042",
@@ -428,8 +428,8 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}・・・ふっ・・・もう遅いわ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Casanule{color:0F}{nl} {indent}...Heh... It's already too late...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0043",
@@ -438,8 +438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我ら・・アルマ様・・復活の・・為・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "For our... Alma-sama's... revival...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0044",
@@ -448,8 +448,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい、アルマって何だよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Hey, what the hell is Alma!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0045",
@@ -458,8 +458,8 @@
    "speaker": "キャサヌール",
    "box": "dialogue",
    "jp": "{color:0E}キャサヌール{color:0F}{nl} ・・・申し訳ありませんアルマ様！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Casanule{color:0F}{nl} ...Forgive me, Alma-sama!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0046",
@@ -468,8 +468,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}アルマの復活の為{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}For Alma's revival...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0047",
@@ -478,8 +478,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いったいアルマって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What the hell is this Alma...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0048",
@@ -488,8 +488,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 俺自身に・・・負けたのか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Did I... lose to myself...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0049",
@@ -498,8 +498,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0050",
@@ -508,8 +508,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 後は頼んだぞ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I leave the rest to you...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0051",
@@ -518,8 +518,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまない・・・撤退する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... I'm pulling out.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0052",
@@ -528,8 +528,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}I'm the one...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A2:0053",
@@ -538,8 +538,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "who has to stay strong...{page}{end}",
+   "status": "done"
   }
  ]
 }

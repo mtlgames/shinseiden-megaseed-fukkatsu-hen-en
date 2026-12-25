@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 マシンを全て倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat all machines{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0004",
@@ -48,8 +48,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}駄目だ、間に合わない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}It is no use. You will not make it.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ここを捨てて脱出しろ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Abandon this place and evacuate.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0006",
@@ -68,8 +68,8 @@
    "speaker": "アナウンス",
    "box": "dialogue",
    "jp": "{color:0E}アナウンス{color:0F}{nl} 自爆システム作動カウントダウン{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Announcement{color:0F}{nl} Self-destruct system activated. Countdown.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} くそぉぉぉぉ間に合わないのかよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Damn iiiiit! Are we too late!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0008",
@@ -88,8 +88,8 @@
    "speaker": "アナウンス",
    "box": "dialogue",
    "jp": "{color:0E}アナウンス{color:0F}{nl} １０・・・９・・・８・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Announcement{color:0F}{nl} 10... 9... 8...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0009",
@@ -98,8 +98,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 駄目だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} It's no good.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0010",
@@ -108,8 +108,8 @@
    "speaker": "アナウンス",
    "box": "dialogue",
    "jp": "{color:0E}アナウンス{color:0F}{nl} ７・・・６・・・５・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Announcement{color:0F}{nl} 7... 6... 5...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} どうして、誰か止めてぇぇぇぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Why? Somebody stop iiiiit!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0012",
@@ -128,8 +128,8 @@
    "speaker": "アナウンス",
    "box": "dialogue",
    "jp": "{color:0E}アナウンス{color:0F}{nl} ４・・・３・・・２・・・１・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Announcement{color:0F}{nl} 4... 3... 2... 1...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0013",
@@ -138,8 +138,8 @@
    "speaker": "アナウンス",
    "box": "dialogue",
    "jp": "{color:0E}アナウンス{color:0F}{nl} {indent}自爆システム解除されました{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Announcement{color:0F}{nl} {indent}Self-destruct system deactivated.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これより通常プログラムにシフトします{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Now shifting to normal program.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}どうしたんだ？{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}What happened?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "爆発しないぜ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It's not blowing up.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0017",
@@ -178,8 +178,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}システムが復旧中で詳しくはわからない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}The system is still recovering. I have no details.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "誰かが中枢部の電源装置を破壊したようだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It seems someone destroyed the core's power unit.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0019",
@@ -198,8 +198,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} なんとか間に合ったみたいだな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Looks like I made it in time, somehow.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0020",
@@ -208,8 +208,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ、大丈夫なの！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei, are you okay!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0021",
@@ -218,8 +218,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ああ、まだ体が思うように動かない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yeah. My body still won't move the way I want.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "心配・・・かけたな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry... to have worried you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0023",
@@ -238,8 +238,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} いったい何があったんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What the hell happened?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0024",
@@ -248,8 +248,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}詳しくは俺もわからないが・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}I don't know the details myself...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ただ、気がつく前に声が聞こえたんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But before I came to, I heard a voice.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0026",
@@ -268,8 +268,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 声って{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} A voice?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0027",
@@ -278,8 +278,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}仲間があぶない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}It said my friends were in danger,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前の力が必要だって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and that they needed my strength.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0029",
@@ -298,8 +298,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} それは・・・誰？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} And that was... who?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0030",
@@ -308,8 +308,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} わからない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I don't know.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0031",
@@ -318,8 +318,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ユイの声じゃないのかよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Wasn't it Yui's voice?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0032",
@@ -328,8 +328,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}な、なにいってんのよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}W-What are you talking about?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "一緒に戦ってたじゃない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I was fighting right alongside you.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "もう、いいかげんにしてよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Geez, cut it out already!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0035",
@@ -358,8 +358,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ま、まだ・・・俺には・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} N-Not yet... I still have...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0036",
@@ -368,8 +368,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0037",
@@ -378,8 +378,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} く、力が・・・俺では力になれないのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Ngh, my strength... Am I no help at all?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0038",
@@ -388,8 +388,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... The rest is up to you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL12B1:0039",
@@ -398,8 +398,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 信じてる・・・絶対・・・勝つって・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} I believe... you'll win... for sure...{page}{end}",
+   "status": "done"
   }
  ]
 }

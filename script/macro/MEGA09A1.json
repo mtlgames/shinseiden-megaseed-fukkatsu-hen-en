@@ -8,8 +8,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}もう逃げられまい{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} {indent}There's nowhere left to run.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あきらめろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Give it up!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0002",
@@ -28,8 +28,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} バ、バイオファイター！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} B-Biofighter!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お前達に聞きたいことがある{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I've got some questions for you.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アルマとは何者だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Who is Alma?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0005",
@@ -58,8 +58,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そして俺の妹に何をする気だ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}And what are you gonna do to my sister?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "答えろ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Answer me!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}誰が教えるか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} {indent}Like I'd tell you!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}どうしてルマが必要なんだ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Why do you need Ruma!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "教えろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tell me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} ・・・我らアルマ様の為・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} ...For our Alma-sama...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0011",
@@ -118,8 +118,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} そいつのことを教えろってんだよ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} And I'm telling you to tell me who that is!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0012",
@@ -138,8 +138,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} おい、答えろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Hey, answer me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0014",
@@ -148,8 +148,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユウキ、もういいだろう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yuki, that's enough.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}うるさい、時間がないんだ！！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Shut up, there's no time!!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "さぁ、答えろ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, answer me!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0017",
@@ -178,8 +178,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} そ、それは・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} T-That's...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0018",
@@ -188,8 +188,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} う、うがぁぁぁぁぁぁ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} G-Gwaaaaah...{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0019",
@@ -208,8 +208,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} あ、あなた達は・・・・いったい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} W-Who... are you people...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0021",
@@ -218,8 +218,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}心配しないで、大丈夫ですか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Don't worry. Are you all right?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0022",
@@ -228,8 +228,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}ええ・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Yes...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それとさっきルマと言う人の話を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "And just now, was it someone named Ruma{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "していましたよね？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "that you were talking about?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 知ってるのか、おっさん！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You know her, old man!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0026",
@@ -268,8 +268,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}ええ、バイドナーに囚われている時に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Yes. While I was being held by Bydonor,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "名前を聞いたことがあります{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I heard the name.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0028",
@@ -288,8 +288,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 失礼ですが、あなたはいったい・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Excuse me, but who exactly are you...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0029",
@@ -298,8 +298,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}助けて頂いたお礼もせず、すみません{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Forgive me, I haven't even thanked you for saving me.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "私はバイドナーから逃げて来たのです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I escaped from Bydonor.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0031",
@@ -318,8 +318,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} それで奴等が追っていたのね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} So that's why they were after you, huh?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0032",
@@ -328,8 +328,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}私はバイドナーに誘拐され{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}I was kidnapped by Bydonor{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "施設である薬品についての研究を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and forced to do research on a certain drug{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "強制されていました・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "at one of their facilities...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0035",
@@ -358,8 +358,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}薬品？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}A drug?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0036",
@@ -368,8 +368,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}ええ、実際にダムで実験まで・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Yes. They even ran a live test, at a dam...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0037",
@@ -378,8 +378,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} それってあの事件で！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} You mean that incident was...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0038",
@@ -388,8 +388,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}隙を見て仲間と一緒に脱走したのですが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}I saw my chance and escaped with my colleagues,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0039",
@@ -398,8 +398,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "仲間は途中で次々と奴等に・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but along the way, they got them, one after another...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0040",
@@ -408,8 +408,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} そんなにあの薬品が重要なのかしら・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Is that drug really so important...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0041",
@@ -418,8 +418,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}それについての答えは・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}The answer to that...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0042",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この光ディスクに入っています{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is on this optical disc.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0043",
@@ -438,8 +438,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}・・・特殊ディスクだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}...It's a special disc.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0044",
@@ -448,8 +448,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アサルト・コマンダーでは解析出来ないな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We can't analyze it on the Assault Commander.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0045",
@@ -458,8 +458,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}わかりました{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}I understand.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0046",
@@ -468,8 +468,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あなたは我々ジーンが保護します{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We at GENE will take you into our protection.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0047",
@@ -478,8 +478,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} 助かります{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} I'm very grateful.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0048",
@@ -488,8 +488,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ただし、これからあなたが行く場所は{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}However, the place you're about to go{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0049",
@@ -498,8 +498,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "秘密にしているため{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is kept secret, so I'm afraid{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0050",
@@ -508,8 +508,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しばらく眠っていてもらいます{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we'll have to put you to sleep for a while.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0051",
@@ -518,8 +518,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} いいですか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Is that all right?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0052",
@@ -528,8 +528,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}・・・ええ、わかりました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}...Yes, I understand.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0053",
@@ -538,8 +538,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} じゃ、こちらへ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} This way, then.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0054",
@@ -548,8 +548,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}疑っているわけではないのですが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}It is not that we doubt you,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0055",
@@ -558,8 +558,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "念の為調べさせてもらいます{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but we will have to run a check, to be safe.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0056",
@@ -568,8 +568,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} ええ、かまいません{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} Of course, I don't mind.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0057",
@@ -578,8 +578,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}ミユ、お願い{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Miyu, if you would.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0058",
@@ -588,8 +588,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} 身元確認するんですね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} You'd like me to confirm his identity, right?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0059",
@@ -598,8 +598,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そうだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Correct.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0060",
@@ -608,8 +608,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それと光ディスクの解析を頼む{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "And analyze the optical disc.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0061",
@@ -618,8 +618,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} ハイ、わかりました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Yes, I'll take care of it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0062",
@@ -628,8 +628,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}で、あなたが奴等に追われている秘密を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Now, suppose you tell us the secret{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0063",
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "話してもらいましょうか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "that has them chasing you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0064",
@@ -648,8 +648,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}はい、私はある製薬会社の研究員でして{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Yes. I'm a researcher at a pharmaceutical company,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0065",
@@ -658,8 +658,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そこで新薬の開発をしていました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "where I was developing a new drug.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0066",
@@ -668,8 +668,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}そして・・・ある時{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}And then... one day, I learned{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0067",
@@ -678,8 +678,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "生物の遺伝子に奇妙な情報体が{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "that the genes of living things contain{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0068",
@@ -688,8 +688,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あることを知ったのです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "a strange body of information.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0069",
@@ -698,8 +698,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 情報？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Information?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0070",
@@ -708,8 +708,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}ええ、それは実験用のマウスにも{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Yes. It is found in laboratory mice,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0071",
@@ -718,8 +718,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "人の遺伝子にも含まれているものです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and in human genes as well.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0072",
@@ -728,8 +728,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}おかしいな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}That's odd.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0073",
@@ -738,8 +738,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "そんなことで奴等が動くなんて・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I can't see them making a move over that...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0074",
@@ -748,8 +748,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}ですが、それに気づいた時点で{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}But as soon as we noticed it,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0075",
@@ -758,8 +758,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "私達はバイドナーに誘拐され{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we were kidnapped by Bydonor,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0076",
@@ -768,8 +768,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "恐るべき秘密を知ったのです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and we learned a terrible secret.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0077",
@@ -778,8 +778,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}その遺伝子情報体は{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}That body of genetic information{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0078",
@@ -788,8 +788,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ある作用で突然変異を誘発させるのです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "induces mutations when a certain effect is applied.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0079",
@@ -798,8 +798,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}それも、恐ろしい速さで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}What's more, at a frightening speed,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0080",
@@ -808,8 +808,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "遺伝情報を書き換え{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "it rewrites the genetic information{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0081",
@@ -818,8 +818,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "細胞を変化させてしまうのです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and transforms the cells.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0082",
@@ -828,8 +828,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}その結果・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}As a result...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0083",
@@ -838,8 +838,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "生物の進化過程とは全く縁のない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "it produces grotesque monsters that have{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0084",
@@ -848,8 +848,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "異形の怪物を生み出すことになるのです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "nothing at all to do with the course of evolution.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0085",
@@ -858,8 +858,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}それって・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Wait...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0086",
@@ -868,8 +868,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ミューソルジャーのことじゃないのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Isn't that what the Mu-Soldiers are!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0087",
@@ -878,8 +878,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}しかも、塩基配列を見ると{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Moreover, when you look at the base sequence,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0088",
@@ -888,8 +888,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "明らかに人為的な部分が見られるのです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "parts of it are clearly man-made.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0089",
@@ -898,8 +898,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}そして・・・一番恐ろしいことは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}And... the most frightening thing of all{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0090",
@@ -908,8 +908,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "その突然変異は自らの意思と関係なく{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is that, whatever the host's own will,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0091",
@@ -918,8 +918,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "コントロールされてしまうのです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the mutation can be controlled.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0092",
@@ -928,8 +928,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}コントロール！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Controlled!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0093",
@@ -938,8 +938,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}ええ、彼らはその情報体を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Yes. They called that body of information{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0094",
@@ -948,8 +948,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークと呼んでいました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "the Machinery Mark.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0095",
@@ -958,8 +958,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}何だって！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}What did you say!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0096",
@@ -968,8 +968,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}じゃ、じゃあ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}T-Then...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0097",
@@ -978,8 +978,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークって・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "this Machinery Mark...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0098",
@@ -988,8 +988,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺達にもある・・・のか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We've got it in us, too...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0099",
@@ -998,8 +998,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}そ、そんなことって・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}N-No, that can't be...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0100",
@@ -1008,8 +1008,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あたし達にマシンナリー・マークが！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The Machinery Mark is in us!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0101",
@@ -1018,8 +1018,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}そう言うことになります・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}That is what it comes down to...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0102",
@@ -1028,8 +1028,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}信じられない！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}I don't believe it!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0103",
@@ -1038,8 +1038,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だって全ての生命にでしょ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I mean, you're saying it's in all life, right?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0104",
@@ -1048,8 +1048,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}私も最初はそうでした・・・・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}I felt the same way at first...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0105",
@@ -1058,8 +1058,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しかし、これは事実です{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But it is a fact.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0106",
@@ -1068,8 +1068,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} そんな・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} No...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0107",
@@ -1078,8 +1078,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}こんなことは・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Something like this...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0108",
@@ -1088,8 +1088,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "神でもなければ出来ないことです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "could not be done by anyone but God.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0109",
@@ -1098,8 +1098,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}申し訳ない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}My apologies.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0110",
@@ -1108,8 +1108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "少し席をはずして下さい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Please leave us for a moment.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0111",
@@ -1118,8 +1118,8 @@
    "speaker": "男",
    "box": "dialogue",
    "jp": "{color:0E}男{color:0F}{nl} {indent}え、ええ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Man{color:0F}{nl} {indent}Y-Yes, of course.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0112",
@@ -1128,8 +1128,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ミユ、案内して{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Miyu, show him the way.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0113",
@@ -1138,8 +1138,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}じゃ、すみません{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}I'm sorry about this.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0114",
@@ -1148,8 +1148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こちらへ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This way, please.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0115",
@@ -1158,8 +1158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 一体どういうことなんだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What the hell is going on!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0116",
@@ -1168,8 +1168,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}バイドナーはマシンナリー・マークを{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}I thought Bydonor was out to spread the Machinery Mark.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0117",
@@ -1178,8 +1178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "蔓延させる為に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Wasn't that the reason{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0118",
@@ -1188,8 +1188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "暗躍しているのではなかったのですか？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "they were working in the shadows?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0119",
@@ -1198,8 +1198,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} マリィ、説明してください！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Marie, please explain this!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0120",
@@ -1218,8 +1218,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 本当・・・なんですね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} So it is true... isn't it?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0122",
@@ -1228,8 +1228,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}・・・マシンナリー・マークは全人類{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}...The Machinery Mark is built into all mankind.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0123",
@@ -1238,8 +1238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いや地球上の全生命体に最初から{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "No, into every life-form on Earth,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0124",
@@ -1248,8 +1248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "組み込まれている{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and it has been from the very beginning.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0125",
@@ -1258,8 +1258,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}つまり、誰もがバイドナーのコントロール次第で{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}In other words, if Bydonor chooses to exert its control,{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0126",
@@ -1268,8 +1268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いつ何時ミューソルジャーになるかわからないと言うことだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "anyone could turn into a Mu-Soldier at any time.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0127",
@@ -1278,8 +1278,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}じょ、冗談だろ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Y-You've gotta be kidding.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0128",
@@ -1288,8 +1288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイドナーって一体何なんだ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What the hell is Bydonor?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0129",
@@ -1298,8 +1298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まさか本当に・・・神だって言うのかよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Don't tell me they really are... God or something!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0130",
@@ -1308,8 +1308,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}・・・バイドナーの正体について{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}...As to what Bydonor truly is,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0131",
@@ -1318,8 +1318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "詳しいことはわかっていない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we do not know the details.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0132",
@@ -1328,8 +1328,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だが、ローマクラブ裏の第８レポートで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}But the Club of Rome's secret Eighth Report{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0133",
@@ -1338,8 +1338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークが明らかにされ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "brought the Machinery Mark to light,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0134",
@@ -1348,8 +1348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "秘密裏にジーンが準備された{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and GENE was prepared behind the scenes.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0135",
@@ -1358,8 +1358,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}全ての生物を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}To release all living things{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0136",
@@ -1368,8 +1368,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイドナーの呪縛から解き放つ・・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "from the spell of Bydonor...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0137",
@@ -1378,8 +1378,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それが我々の目的だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That is our purpose.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0138",
@@ -1388,8 +1388,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} そんなことって・・・出来るんですか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Is that... even possible!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0139",
@@ -1398,8 +1398,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}たった一つだけ・・・存在する{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}There is one... just one{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0140",
@@ -1408,8 +1408,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークを抹消出来る{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "thing that can wipe out the Machinery Mark{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0141",
@@ -1418,8 +1418,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "モノが・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "in existence...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0142",
@@ -1428,8 +1428,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}ユウキ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Yuki,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0143",
@@ -1438,8 +1438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前が持つ究極の遺伝子メガシードだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "it is the ultimate gene that you carry, the Megaseed.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0144",
@@ -1448,8 +1448,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お、俺の・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} M-Mine...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0145",
@@ -1458,8 +1458,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}メガシードが持つ遺伝子情報は{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}The genetic information in the Megaseed{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0146",
@@ -1468,8 +1468,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "生物からマシンナリー・マークを抹消し{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "can wipe out the Machinery Mark in living things{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0147",
@@ -1478,8 +1478,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "本来の遺伝子に戻すことが可能なのだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and return their genes to what they should be.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0148",
@@ -1488,8 +1488,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}つまり、メガシードによって我々は初めて{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}In other words, only through the Megaseed can we{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0149",
@@ -1498,8 +1498,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "本来の生命体に戻れると言うことなのだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "go back to being the life-forms we were meant to be.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0150",
@@ -1508,8 +1508,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}じゃ、じゃあ・・・あたし達は{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}T-Then... you're saying we're{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0151",
@@ -1518,8 +1518,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "欠陥品の生き物なんですか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "defective creatures?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0152",
@@ -1528,8 +1528,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}偽物の生命体だって言うんですか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}You're saying we're fake life-forms!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0153",
@@ -1538,8 +1538,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ・・・そう言うことになる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} ...That is what it comes down to.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0154",
@@ -1548,8 +1548,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたし達・・・バイドナーが現れるまで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Until Bydonor showed up...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0155",
@@ -1558,8 +1558,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "何ともなかったんですよ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "there was nothing wrong with us...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0156",
@@ -1568,8 +1568,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}他の生き物も、みんな普通に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}And all the other creatures, they've been{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0157",
@@ -1578,8 +1578,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "生きてきたんですよ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "living normal lives, too!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0158",
@@ -1588,8 +1588,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}それの・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}So how...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0159",
@@ -1598,8 +1598,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それのどこが偽物の生命体だって{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "How does that make us fake life-forms?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0160",
@@ -1608,8 +1608,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "言うんですか！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Tell me!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0161",
@@ -1618,8 +1618,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたし達は・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}We're...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0162",
@@ -1628,8 +1628,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あたし達はちゃんとした生き物よっ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We're proper living creatures!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0163",
@@ -1648,8 +1648,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}・・・・だが、今では完全な生命体と{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}...Even so, the only complete life-form{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0165",
@@ -1658,8 +1658,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "言えるのは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "there is today{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0166",
@@ -1668,8 +1668,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシードを持つユウキだけだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is Yuki, who carries the Megaseed.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0167",
@@ -1678,8 +1678,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だから奴らは恐れている・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}That is why they fear the one...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0168",
@@ -1688,8 +1688,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークを抹消出来る{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "thing that can wipe out the Machinery Mark{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0169",
@@ -1698,8 +1698,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシードを・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "-- the Megaseed...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0170",
@@ -1708,8 +1708,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺には関係ない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}That's got nothing to do with me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0171",
@@ -1718,8 +1718,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}完全な生命体{pause}、ふざけんな{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}A complete life-form?{pause} Don't give me that.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0172",
@@ -1728,8 +1728,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺のどこが完全なんだよ？！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What part of me is complete!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0173",
@@ -1738,8 +1738,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}バイオファイターと言ったって{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You can call me a Biofighter,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0174",
@@ -1748,8 +1748,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "化け物と変わりないじゃないか！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but I'm no different from a monster!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0175",
@@ -1758,8 +1758,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}わからないのか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Do you not understand?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0176",
@@ -1768,8 +1768,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "地球の運命を背負っていることを{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You carry the fate of the Earth on your shoulders.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0177",
@@ -1778,8 +1778,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ああ、わからないね{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}No, I don't.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0178",
@@ -1788,8 +1788,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺はルマを助ければそれでいいんだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "As long as I save Ruma, I don't care about anything else.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0179",
@@ -1798,8 +1798,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}マリィさん{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Marie-san!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0180",
@@ -1808,8 +1808,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキ君が一人で助けに行くって！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Yuki-kun says he's going to save her all by himself!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0181",
@@ -1818,8 +1818,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} どこへ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Where!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0182",
@@ -1828,8 +1828,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} さっきの男の人から場所を聞いて{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} That man from before told him the place.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0183",
@@ -1838,8 +1838,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} すぐに追って、ユウキを止めろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Go after him at once. Stop Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0184",
@@ -1858,8 +1858,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイどうしたの？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei, what's wrong?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0186",
@@ -1868,8 +1868,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 悪い、先に追ってくれ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Sorry. Go on ahead of me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0187",
@@ -1878,8 +1878,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ・・・そう・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} ...Oh... Okay...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0188",
@@ -1888,8 +1888,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、無茶するんじゃない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki, don't do anything reckless.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0189",
@@ -1898,8 +1898,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 勝手な奴なんだから{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} You just do whatever you want, don't you?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0190",
@@ -1908,8 +1908,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺はルマを助けるんだよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I'm going to save Ruma.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0191",
@@ -1918,8 +1918,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "人類なんて関係ない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I don't care about humanity!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0192",
@@ -1928,8 +1928,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} お前、それ本気で言ってるのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Do you really mean that?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0193",
@@ -1938,8 +1938,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ああ、本気だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Yeah, I mean it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0194",
@@ -1948,8 +1948,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキお前！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki, you...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0195",
@@ -1958,8 +1958,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} あははは、ジーンの愚か者どもよく来たね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Ah-ha-ha-ha! Welcome, you fools of GENE.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0196",
@@ -1978,8 +1978,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}下等生物とはなんて愚かなんだろうね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}What foolish creatures you lower life-forms are,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0198",
@@ -1988,8 +1988,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ワナだとも知らずにノコノコやって来て{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "trotting along here without even knowing it was a trap.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0199",
@@ -1998,8 +1998,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ワナだと{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} A trap?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA09A1:0200",
@@ -2008,8 +2008,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} さぁ、お前たちやっておしまい！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Now, all of you, finish them off!{page}{end}",
+   "status": "done"
   }
  ]
 }

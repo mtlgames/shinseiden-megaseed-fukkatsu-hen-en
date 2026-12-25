@@ -8,8 +8,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}教えてください{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Please tell us.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0001",
@@ -18,8 +18,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴等なにが目的なんですか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What are they after?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0002",
@@ -28,8 +28,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 前にも言ったはずだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} I have told you before.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0003",
@@ -38,8 +38,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}バイドナーが人類に{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}That Bydonor is trying to control humanity{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0004",
@@ -48,8 +48,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マシンナリー・マークを埋め込んで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "by implanting the Machinery Mark.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "操ろうとしているって{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That's what you said.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しかし、マシンナリー・マークは既に！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But the Machinery Mark is already...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0007",
@@ -78,8 +78,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いいか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Listen.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "我々ジーンの使命はバイドナーを倒し{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "GENE's mission is to defeat Bydonor{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "魔神の刻印を抹消すること{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and wipe out the Mark of the Machine God.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0010",
@@ -108,8 +108,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} それ以外に何もない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} There is nothing else!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0011",
@@ -118,8 +118,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} しかし！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} But...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0012",
@@ -128,8 +128,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}三軍将を倒した今、奴等も必死になって{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}With the Three Generals defeated, they are desperate.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こちらを潰しに来る{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "They will come to crush us.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "余計なことは考えず戦いに専念しろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Forget the rest and concentrate on the fight!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0015",
@@ -158,8 +158,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} マリィ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Marie!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ったく、いつも大人って奴は{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Man, adults are always like that.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "都合が悪くなるとこれだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Things get awkward, and this is what you get.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0018",
@@ -188,8 +188,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}しかたがない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}We've got no choice.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今はマリィの言ったように戦うしかないな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "For now all we can do is fight, like Marie said.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0020",
@@ -208,8 +208,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ああ、奴等も黙っちゃいないだろう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yeah. They won't be sitting still, either.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0021",
@@ -218,8 +218,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} これ以上黙って彼らに戦わせるなんて！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} I can't let them go on fighting without telling them!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0022",
@@ -228,8 +228,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}何を言っている{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}What are you saying?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0023",
@@ -238,8 +238,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}三軍将が倒れた今{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}The Three Generals have fallen.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴等の持ち駒はなくなった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The enemy has no pieces left to play.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0025",
@@ -258,8 +258,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} しかし！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} But...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0026",
@@ -268,8 +268,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}君がそんなことでどうする{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}What use are you in that state?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しっかりしてもらわなくては困るな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I need you to pull yourself together.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0028",
@@ -288,8 +288,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} わたしにこれ以上嘘をつけと言うの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} You want me to tell more lies?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0029",
@@ -298,8 +298,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}そうでなければ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}If you will not,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "何の為に君を再生したかわからない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I do not know what I regenerated you for.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0031",
@@ -318,8 +318,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} わたしも、あなたの駒なのね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} So I'm one of your pieces, too.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0032",
@@ -328,8 +328,8 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} 何を言っている{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lee{color:0F}{nl} What are you saying?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0033",
@@ -338,8 +338,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いいわ、全てはあの子達にかかっている{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}All right. Everything depends on those kids.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この地球の為にね・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "For the sake of this Earth...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0035",
@@ -358,8 +358,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}バイドナーらしき敵本部へ接近中{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} {indent}Enemy approaching Headquarters! Looks like Bydonor!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0036",
@@ -368,8 +368,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "総員第１種警戒体制{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "All hands on Level 1 alert!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0037",
@@ -378,8 +378,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}どうした！{pause}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}What is it!?{pause}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴等か！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Is it them!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0039",
@@ -398,8 +398,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}いえ、ミューソルジャーの{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} {indent}No, it's not a Mu-Soldier{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0040",
@@ -408,8 +408,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "反応ではありません{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "reading.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0041",
@@ -418,8 +418,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}バイドナーか、確認を急げ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Is it Bydonor? Confirm it, quickly!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA12A1:0042",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ジーン特殊部隊出動！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "GENE Special Unit, move out!{page}{end}",
+   "status": "done"
   }
  ]
 }

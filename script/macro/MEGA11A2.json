@@ -8,8 +8,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} そろそろ仕上げよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Time for the finishing touch.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0001",
@@ -18,8 +18,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}こいつはメガシードになったんだよ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}He's Megaseed now, got it?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "なぁ、セイ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Right, Sei?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0003",
@@ -48,8 +48,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} おい、セイどうした！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Hey, Sei, what's wrong!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0005",
@@ -58,8 +58,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} グァァァァァァァ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Grrraaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} なんで、メガシードになったのに！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Why!? He became Megaseed!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} きゃぁぁぁぁぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Eeeeek!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0008",
@@ -88,8 +88,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} こ、こいつコントロールが効かないだと！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} W-What!? I cannot control him!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0009",
@@ -98,8 +98,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ウガァァァァァ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Grrraaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0011",
@@ -118,8 +118,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ユイやめろ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Yui, don't!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0012",
@@ -128,8 +128,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "セイの奴、意識がない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Sei's not conscious!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0013",
@@ -138,8 +138,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} ち、暴走しやがって、まあ良い{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Tch. He has gone berserk. Well, no matter.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} リグナ、てめぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ligna, you bastard!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0015",
@@ -158,8 +158,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} そうだ、お前の妹のおかげで助かったよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Oh, yes. Your sister was a great help to us.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} なにしやがった、ルマに！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} What did you do to Ruma!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0017",
@@ -178,8 +178,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}なんだ、ミンから聞いてないのかい？{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}What, did Min not tell you?{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0018",
@@ -188,8 +188,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前の妹なら{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Your sister{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アルマ様の復活のイケニエになったよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "became the sacrifice for Alma-sama's revival.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0020",
@@ -208,8 +208,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}イケニエ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Sacrifice!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前らぁぁぁぁゆるさねぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You... I'll never forgive youuuuu!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0022",
@@ -228,8 +228,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}吠えたところでもう遅い{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Howl all you like. It is too late.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前達は消え去るのを待つだけさ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "All you can do is wait to vanish.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}うるせぇ！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Shut up!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ぜってぇゆるさねぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll never, ever forgive you!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0026",
@@ -268,8 +268,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} おい、ユウキ無茶だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Hey, Yuki, that's reckless!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0027",
@@ -278,8 +278,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} うわぁぁぁぁぁ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Raaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0028",
@@ -288,8 +288,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0029",
@@ -298,8 +298,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}あたしの魔法陣はあらゆる物を灰にする{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}My magic circle turns all things to ash.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "消え去りな、メガシード！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Vanish, Megaseed!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0031",
@@ -318,8 +318,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} うわぁぁぁぁぁ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Uwaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0032",
@@ -328,8 +328,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} うぉぉぉぉぉぉ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Raaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0033",
@@ -338,8 +338,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} セ、セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} S-Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0034",
@@ -348,8 +348,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}こいつ、どうして！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}This one! How!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "意識が戻った{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "His mind came back?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0036",
@@ -368,8 +368,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・そんなことがあってたまるか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...Such a thing cannot be!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0037",
@@ -378,8 +378,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0038",
@@ -388,8 +388,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ、大丈夫！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei, are you okay!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0039",
@@ -398,8 +398,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・・あ・・・ああ・・・大丈夫だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} ...Ah... Yeah... I'm fine.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0040",
@@ -408,8 +408,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} セイ！どうして！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Sei! Why!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0041",
@@ -418,8 +418,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}やっぱり・・・お前が{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}It really is... you...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0042",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・メガシード・・なんだよ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're... Megaseed.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0043",
@@ -438,8 +438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "人類の為・・お前が必要・・なんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "For humanity's sake... we need you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0044",
@@ -448,8 +448,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイ、しっかり！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sei, hang on!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0045",
@@ -458,8 +458,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}くだらないねぇ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}How tedious.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0046",
@@ -468,8 +468,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "飛び込まなければ助かったものを{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "He would have lived, had he not jumped in.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0047",
@@ -478,8 +478,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} リグナてめぇ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ligna, you bastard!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0048",
@@ -488,8 +488,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}聞いてくれ・・・ユウキ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Listen to me... Yuki...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0049",
@@ -498,8 +498,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}確かに妹さんを・・助けたい{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}You want to save... your sister.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0050",
@@ -508,8 +508,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・気持ちはわかる・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I do understand... how you feel.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0051",
@@ -518,8 +518,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "だが・・冷静な・・判断を失っては{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But lose your cool judgment...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0052",
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・奴等に勝てない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and you can't beat them.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0053",
@@ -538,8 +538,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei! Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0054",
@@ -558,8 +558,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！しっかりしてよ、セイ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei! Stay with me, Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0056",
@@ -578,8 +578,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}人が人を傷つけ、人が人を助ける{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Humans hurt humans, and humans save humans.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0058",
@@ -588,8 +588,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "人間とはおかしな生き物だな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What strange creatures they are.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0059",
@@ -598,8 +598,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}うるせぇ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Shut up.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0060",
@@ -608,8 +608,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前らに人間のことがわかってたまるかよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Like hell you people could understand humans.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0061",
@@ -618,8 +618,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お前らがいなければ・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}If it weren't for you people...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0062",
@@ -628,8 +628,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こんなことにはっ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "this would never have happened!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0063",
@@ -638,8 +638,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} うぉぉぉぉぉぉぉ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Raaaaah!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0064",
@@ -648,8 +648,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} リグナァァァァ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Lignaaaaa!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0065",
@@ -658,8 +658,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} どこをねらっているバイオファイター{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Where are you aiming, Biofighter?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0066",
@@ -668,8 +668,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} くそぉぉぉぉ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Daaaaamn it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0067",
@@ -678,8 +678,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} こっちだよ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} Over here.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0068",
@@ -688,8 +688,8 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} どうした！かすりもしないね！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Ligna{color:0F}{nl} What is wrong? You have not even grazed me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0069",
@@ -698,8 +698,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0070",
@@ -718,8 +718,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}もう、無茶するんだから・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Honestly, you're so reckless...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0072",
@@ -728,8 +728,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お願いよ・・・セイ目を開けて・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Please... Sei, open your eyes...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11A2:0073",
@@ -748,8 +748,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei!{page}{end}",
+   "status": "done"
   }
  ]
 }

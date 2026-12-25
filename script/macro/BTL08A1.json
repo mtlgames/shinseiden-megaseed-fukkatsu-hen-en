@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ベクターを全て倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat all Vectors{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキかセイが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki or Sei falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0004",
@@ -48,8 +48,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} ふはははは、本物と言ってもその程度か！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} Fwa-ha-ha-ha! The real one, and this is all you've got!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0005",
@@ -58,8 +58,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こ、こいつ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} W-Why, you...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0006",
@@ -68,8 +68,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}偽物はお前じゃないのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}Are you sure you're not the fake!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}くそぉぉぉぉぉ！{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Damn iiiiit!{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これなら、どうだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Then how about this!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} そ、そんな！俺の必殺技が・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} N-No way! My special move...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0010",
@@ -108,8 +108,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}力と能力は同じでも{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}Our power and abilities may be the same,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "戦闘訓練をつんだ俺の方が上だな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but I have combat training. That puts me above you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} くっ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Ngh!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0013",
@@ -138,8 +138,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} お前がいなくなれば全ては終わる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} Once you are gone, it will all be over.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺は・・・俺は・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Am I... Am I gonna...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "偽物に負けるのか・・・俺自身に！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "lose to a fake...? To myself!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0016",
@@ -168,8 +168,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}ふはははは、お前自身の力で死ね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}Fwa-ha-ha-ha! Die by your own power,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "バイオファイター！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Biofighter!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0018",
@@ -188,8 +188,8 @@
    "speaker": "偽バイオファイター",
    "box": "dialogue",
    "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}今日のところは見逃してやろう{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Fake Biofighter{color:0F}{nl} {indent}I'll let you go for today.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "次に会うときが貴様の最後だ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The next time we meet will be your last.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "このベクターどもに勝てたらだがな！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If you can beat these Vectors, that is!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 俺自身に・・・負けたのか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Did I... lose to myself...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0022",
@@ -228,8 +228,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0023",
@@ -238,8 +238,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 後は頼んだぞ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I leave the rest to you...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0024",
@@ -248,8 +248,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} すまない・・・撤退する{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry... I'm pulling out.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}I'm the one...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL08A1:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "who has to stay strong...{page}{end}",
+   "status": "done"
   }
  ]
 }

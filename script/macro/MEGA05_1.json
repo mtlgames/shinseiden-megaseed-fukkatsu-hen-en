@@ -8,8 +8,8 @@
    "speaker": "研究員",
    "box": "dialogue",
    "jp": "{color:0E}研究員{color:0F}{nl} {indent}・・・こ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Researcher{color:0F}{nl} {indent}...Th{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0001",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こちら{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0003",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ジーン第３支部ワトソン{end}",
-   "en": "",
-   "status": "todo"
+   "en": "GENE Branch 3, Watson{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0006",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "現在・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Currently...{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "敵から・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "we're being...{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "を・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "by the enemy...{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0010",
@@ -108,8 +108,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こちら{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0011",
@@ -128,8 +128,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}マリィ{color:0F}{nl} ワトソンの状況は？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Marie{color:0F}{nl} What is Watson's status?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0013",
@@ -138,8 +138,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} 駄目です！応答ありません！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} It's no good! There's no response!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0014",
@@ -148,8 +148,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} そう、もう少し連絡を続けて{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} I see. Keep trying to reach them a little longer.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0015",
@@ -158,8 +158,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}はい、わかりました{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} {indent}Yes, Commander.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こちら、ジーン本部、第３支部ワトソン{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is GENE Headquarters. Branch 3, Watson,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0017",
@@ -178,8 +178,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "応答願います！こちら・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "please respond! This is...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0018",
@@ -188,8 +188,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} いったいどうしたんです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} What has happened?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0019",
@@ -198,8 +198,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} どうやら敵が第３支部を襲ったらしい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} It appears the enemy has attacked Branch 3.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0020",
@@ -208,8 +208,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 状況はどうなんです？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} What's the situation there?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0021",
@@ -218,8 +218,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 連絡が取れず、今はまだなにもわからない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} We cannot reach them. As yet we know nothing.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} だったら、行ってみればわかる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Then let's go there and find out.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0023",
@@ -238,8 +238,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} 状況がわからない以上うかつには動けない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Without knowing the situation, we cannot make a careless move.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}奴等が現れたんだ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}They've shown up!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "妹の手がかりがつかめるかもしれない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I might get a lead on my sister!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0026",
@@ -268,8 +268,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユウキ、あせる気持ちはわかるが{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yuki, I understand why you're impatient,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "冷静に状況判断しなくてどうする{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but you have to keep cool and assess the situation.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}冷静だって！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Keep cool!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前になにがわかるって言うんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What the hell do you know about it!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0030",
@@ -308,8 +308,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユウキ！待て、単独行動するんじゃない！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yuki! Wait, don't go off on your own!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0031",
@@ -318,8 +318,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}まったく困ったお子ちゃまね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Honestly, what a little brat.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0032",
@@ -328,8 +328,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}マリィ、ユウキの言っている通り{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Marie, it's as Yuki says.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0033",
@@ -338,8 +338,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ここは、俺達が行くしかないと思いますが{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I don't think we have any choice but to go.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0034",
@@ -348,8 +348,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}・・・わかった{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}...Very well.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "とりあえず状況を報告{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "For now, report on the situation.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0036",
@@ -368,8 +368,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "難しいようだったら引きあげて{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "If it looks too difficult, withdraw.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0037",
@@ -378,8 +378,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} わかりました{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Understood.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0038",
@@ -388,8 +388,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}大丈夫か！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Are you all right!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0039",
@@ -398,8 +398,8 @@
    "speaker": "ジーン警備兵",
    "box": "dialogue",
    "jp": "{color:0E}ジーン警備兵{color:0F}{nl} {indent}ス、スミマ・・セン・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}GENE Guard{color:0F}{nl} {indent}I'm... s-sorry...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0040",
@@ -408,8 +408,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴等に侵入され・・て・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "They... got inside...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0041",
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "爆弾・・・を・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "They... planted...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0042",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "仕掛け・・・・ら・・・れ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "bombs...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0043",
@@ -438,8 +438,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}おい、しっかりしろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Hey, stay with me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0044",
@@ -448,8 +448,8 @@
    "speaker": "ジーン警備兵",
    "box": "dialogue",
    "jp": "{color:0E}ジーン警備兵{color:0F}{nl} {indent}・・・・う、ウァァァァァァ！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}GENE Guard{color:0F}{nl} {indent}...U-Uwaaaah!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0045",
@@ -458,8 +458,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}こ、これは・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}T-This is...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0046",
@@ -468,8 +468,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} どうする！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} What do we do!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0047",
@@ -478,8 +478,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}まずは奴等の爆弾の撤去が優先だ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Getting rid of their bombs comes first.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0048",
@@ -488,8 +488,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ヘタに動くと爆弾が{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "One wrong move, and the bombs will...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0049",
@@ -498,8 +498,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ねぇ！アレを見て！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Hey! Look at that!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0050",
@@ -508,8 +508,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} お前らぁぁぁぁ、ルマを返せ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} You bastaaaaards! Give Ruma back!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0051",
@@ -518,8 +518,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}き、貴様はバイオファイター！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} {indent}Y-You! The Biofighter!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0052",
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "しかし作業はほぼ完了している！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "But our work here is all but complete!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0053",
@@ -538,8 +538,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユウキの奴なにやってる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} What does Yuki think he's doing?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0054",
@@ -548,8 +548,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}こうなったらしかたがない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Well, there's no helping it now.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0055",
@@ -558,8 +558,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "奴等を倒して爆弾を排除するしかないな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "We'll just have to beat them and get rid of the bombs.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA05_1:0056",
@@ -568,8 +568,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} まったく勝手なことばっかりしてくれて！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Geez, he does whatever he wants!{page}{end}",
+   "status": "done"
   }
  ]
 }

@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 ラクロスを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Lakross{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキかミユが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki or Miyu falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} あ、あの・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} U-Um...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0005",
@@ -58,8 +58,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} なに？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} What?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} あ、あれ本当にユウキ君なんですか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} I-Is that really Yuki-kun?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ええ、そうよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Yeah, that's him.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まぁ・・・変身してるけどね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Well... he's transformed right now, though.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} へんしん・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Transformed...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}あ・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Ah...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ほんとにユウキ君なんだ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "It really is Yuki-kun...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}えっ！？{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Huh!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あれ、ユウキ君だったの！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "That was Yuki-kun!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0014",
@@ -148,8 +148,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}お前達の攻撃はワシには通用せん！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} {indent}Your attacks have no effect on me!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ここがお前達の墓場だ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This place shall be your grave!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0016",
@@ -168,8 +168,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "死ねー！バイオファイター！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Die, Biofighter!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} う、うわぁぁぁぁ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} U-Uwaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0018",
@@ -188,8 +188,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}きゃあああああ、ユウキ君！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}Eeeeek! Yuki-kun!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "やめて、お願い！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Stop it, please!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0020",
@@ -208,8 +208,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ミ・・ミユ・・・そうか・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}M-Miyu... That's right...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "また同じ過ちを繰り返すところだった{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I almost made the same mistake all over again.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・俺は・俺は・・あの時の俺とは違う！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "...I'm... I'm not who I was back then!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0023",
@@ -238,8 +238,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} これで最後だ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} This is the end!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}奴を倒す力を俺にくれ、メガシード！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Megaseed, give me the power to beat him!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あの装甲をブチ抜く力を！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The power to smash through that armor!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0026",
@@ -268,8 +268,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}な、なに！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} {indent}W-What!?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こいつ、いったい何を！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What in the world is he doing!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0028",
@@ -288,8 +288,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}もう・・・俺を・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You can't... stop me...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0029",
@@ -298,8 +298,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "止められないぞ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "anymore...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0030",
@@ -308,8 +308,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}ええーい、こざかしい真似を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} {indent}Bah! Enough of your petty tricks!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "無駄だということがわからんのか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Can you not see that it is useless!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0032",
@@ -328,8 +328,8 @@
    "speaker": "ラクロス",
    "box": "dialogue",
    "jp": "{color:0E}ラクロス{color:0F}{nl} 申し訳ござらん・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Lakross{color:0F}{nl} I beg your forgiveness...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0033",
@@ -338,8 +338,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ミユ・・・ごめん・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Miyu... I'm sorry...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0034",
@@ -348,8 +348,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} SORRY... FALLING BACK.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0035",
@@ -358,8 +358,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 後は頼んだぞ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} I leave the rest to you...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0036",
@@ -368,8 +368,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} みんな・・・すまない・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Everyone... I'm sorry...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0037",
@@ -378,8 +378,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 奴等の力を甘く見たわ・・・ごめん{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} I underestimated them... Sorry.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL05_2:0038",
@@ -388,8 +388,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} キャーーーーッ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Eeeeek!{page}{end}",
+   "status": "done"
   }
  ]
 }

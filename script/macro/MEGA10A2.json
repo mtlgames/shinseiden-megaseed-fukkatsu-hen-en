@@ -8,8 +8,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ！セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei! Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0001",
@@ -18,8 +18,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・・・ウ・・・ううん{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} ...Ngh... Unngh...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0002",
@@ -28,8 +28,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユイ、セイは操られていたんだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yui, they were controlling Sei.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} でも！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} But...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}それより、ユウキが心配だ{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Right now I'm worried about Yuki.{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "アサルトコマンダーに運ぶから{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll carry him to the Assault Commander.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0006",
@@ -68,8 +68,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "治療してくれ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You patch him up.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ええ・・わかったわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Yeah... Okay.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0008",
@@ -88,8 +88,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・・俺は・・・また奴等に操られたのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} ...So they... controlled me again.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0009",
@@ -98,8 +98,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ、気がついた{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei, you're awake.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0010",
@@ -108,8 +108,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユイ・・・俺・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yui... I...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキを・・・俺・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "To Yuki... I...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}心配しないで、今ゼグが見ているわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Don't worry. Zeg's looking after him now.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}それよりも{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Never mind that.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0014",
@@ -148,8 +148,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今はゆっくりと休んだほうがいいわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You should just take it easy for now.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0015",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ここは・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Where am I...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} かなり消耗してるけど、大丈夫そうね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} You're pretty worn out, but it looks like you'll be okay.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0018",
@@ -188,8 +188,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そうか・・・俺・・・セイに・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Right... I... Sei got me...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0019",
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あいつは？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "What about him?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0020",
@@ -208,8 +208,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイ？{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Sei?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "今は休んでる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "He's resting now.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そうか・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Okay...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0023",
@@ -238,8 +238,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "もう大丈夫、俺は心配ないから{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm fine now. Don't worry about me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} そう・・・わかった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Right... Got it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0025",
@@ -258,8 +258,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} セイ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Sei...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0026",
@@ -268,8 +268,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ・・・ユイか・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} ...Oh, Yui...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0027",
@@ -278,8 +278,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}しっかりしなさいよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Hey, pull yourself together.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0028",
@@ -288,8 +288,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あんたらしくないじゃない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This isn't like you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0029",
@@ -298,8 +298,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユイ・・・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Yui...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "聞いてくれ・・・俺は・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Listen to me... I'm...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0031",
@@ -318,8 +318,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} やめて！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Stop it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0032",
@@ -328,8 +328,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユイ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yui...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0033",
@@ -338,8 +338,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}聞きたくない！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}I don't want to hear it!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0034",
@@ -348,8 +348,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "疲れているだけ、少し休めば{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "You're just tired. Get a little rest and...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0035",
@@ -358,8 +358,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユイ！聞いてくれ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Yui! Listen to me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0036",
@@ -368,8 +368,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} いや！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} No!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0037",
@@ -378,8 +378,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}いいから聞くんだ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Just listen!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺は・・本当は・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The truth is... I'm...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA10A2:0039",
@@ -398,8 +398,8 @@
    "speaker": "？？？",
    "box": "dialogue",
    "jp": "{color:0E}？？？{color:0F}{nl} あきらめたら駄目だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}???{color:0F}{nl} You must not give up.{page}{end}",
+   "status": "done"
   }
  ]
 }

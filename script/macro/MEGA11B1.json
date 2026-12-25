@@ -8,8 +8,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} セイは{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} How is Sei?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0001",
@@ -18,8 +18,8 @@
    "speaker": "スタッフ",
    "box": "dialogue",
    "jp": "{color:0E}スタッフ{color:0F}{nl} {indent}駄目ですね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Staff{color:0F}{nl} {indent}It's no good.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0002",
@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "唯一つ救いなのは脳波ぐらいで{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The only saving grace is his brain waves.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これじゃ死んでいるのと変わりないです{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Otherwise, he might as well be dead.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0004",
@@ -48,8 +48,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} わかった・・・ありがとう{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} I see... Thank you.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0005",
@@ -58,8 +58,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そう・・・セイ・・・あなたが・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}I see... Sei... You were...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0006",
@@ -68,8 +68,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}マリィ{color:0F}{nl} {indent}許してほしい・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Marie{color:0F}{nl} {indent}Please forgive me...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "最後まで名乗れなかったことを・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "for never telling you who I am, even to the end...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユイ{color:0F}{nl} マリィ！？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yui{color:0F}{nl} Marie!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0009",
@@ -98,8 +98,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ユイか・・どうした・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yui... What is it...?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユイ{color:0F}{nl} あ、あたしは・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yui{color:0F}{nl} I-I just...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0011",
@@ -128,8 +128,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あ、待ってください{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Oh, please wait.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "すみませんでした・・・叩いたりして{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'm sorry... for slapping you and all.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0014",
@@ -148,8 +148,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}マリィ{color:0F}{nl} {indent}気にするな・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Marie{color:0F}{nl} {indent}Do not worry about it...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0015",
@@ -158,8 +158,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それより側にいてやれ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Go and stay by his side instead.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユイ{color:0F}{nl} はい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yui{color:0F}{nl} I will.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0017",
@@ -178,8 +178,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} どうなんです、セイは！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} How is he? How's Sei!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0018",
@@ -188,8 +188,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・残念だが・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} ...I am afraid...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0019",
@@ -208,8 +208,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}嘘だろ？{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You're lying, right?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あいつが死ぬなんて・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "There's no way he could die...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "死んじまったら終わりじゃないかよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Once you're dead, it's all over, damn it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0023",
@@ -238,8 +238,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ・・・ユウキ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} ...Yuki.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あいつはそんな弱い奴じゃない・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}He's not that weak...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あいつが死ぬなんて・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "There's no way he could die...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0026",
@@ -268,8 +268,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}バイドナーらしき敵本部へ接近中{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} {indent}Enemy approaching Headquarters! Looks like Bydonor!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "総員第１種戦闘体制{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "All hands to battle stations.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0028",
@@ -288,8 +288,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}どうした！バイドナーか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}What is it!? Is it Bydonor!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0029",
@@ -298,8 +298,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} ミューソルジャー反応ではありません{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} It isn't a Mu-Soldier reading.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0030",
@@ -308,8 +308,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}確認を急げ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Confirm it, quickly!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA11B1:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ジーン特殊部隊出動！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "GENE Special Unit, move out!{page}{end}",
+   "status": "done"
   }
  ]
 }

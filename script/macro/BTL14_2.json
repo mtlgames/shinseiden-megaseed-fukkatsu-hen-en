@@ -28,8 +28,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "    {indent}勝利条件 メイザースを倒す{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "    {indent}Victory: Defeat Meysarth{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Defeat: Yuki falls{color:0F}{nl}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0004",
@@ -48,8 +48,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}ふははははは、さすがメガシード{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Fwa-ha-ha-ha! Impressive, Megaseed.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "この程度の相手をさせて申し訳ない{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Forgive me for giving you so poor an opponent.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0006",
@@ -68,8 +68,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}さぁ、ワタシのかわいい子らよ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Now, my dear children,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0007",
@@ -78,8 +78,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こやつを消去してしまえ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "erase this creature!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0008",
@@ -88,8 +88,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}てめぇ、汚ねぇぞ！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}You bastard, that's dirty!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "俺とサシで勝負しろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Fight me one-on-one!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0010",
@@ -108,8 +108,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}ふはははははは、消え去れメガシード{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Fwa-ha-ha-ha! Vanish, Megaseed,{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "永遠にな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "for all eternity.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}メイザース、強すぎる{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Meysarth's too strong.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0013",
@@ -138,8 +138,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こんな奴、倒すことなんかできるのか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Can a thing like this even be beaten?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0014",
@@ -148,8 +148,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} おいおい、だらしないぞ泣き言なんて{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Now, now. Whining is hardly dignified.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0015",
@@ -158,8 +158,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} セイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Sei!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} やっぱりあたし達がいないと困るみたいね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Looks like you can't manage without us after all, huh?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0017",
@@ -178,8 +178,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ユイ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Yui!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0018",
@@ -188,8 +188,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} なんとか間に合ったようだな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Looks like we made it in time.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ゼグ、みんなどうやって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Zeg, everyone, how did you get here?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0020",
@@ -208,8 +208,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}あの後シャトルを使って{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}We took the shuttle after you left{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0021",
@@ -218,8 +218,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前を追ってきたのさ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "and followed you here.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0022",
@@ -228,8 +228,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メイザース覚悟しろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Meysarth, prepare yourself!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0023",
@@ -238,8 +238,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}くっくくくくく{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Heh-heh-heh...{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0024",
@@ -248,8 +248,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前達が侵入した事を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Did you think that I did not know{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "知らないとでも思っているのか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "of your intrusion?{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0026",
@@ -268,8 +268,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これで我に拳を上げる者を{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Now all who raise a fist against me{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0027",
@@ -278,8 +278,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "完全に消去出来る{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "can be completely erased.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0028",
@@ -288,8 +288,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} お前の計算通りってことか{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} So this is all going to plan for you, huh?{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0029",
@@ -298,8 +298,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}そうだ、お前達が居なくなった地上など{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Yes. With you gone from it, the surface{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0030",
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "たやすく制圧できる{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is easily subdued.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0031",
@@ -318,8 +318,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "既にその準備に入ったがな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "My preparations have already begun.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0032",
@@ -328,8 +328,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} その前にお前を叩き潰すわ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} We'll smash you before you get that far.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0033",
@@ -338,8 +338,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} さぁ、デリートしてしまえ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} Now, delete them!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0034",
@@ -348,8 +348,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}魔神メイザース！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}Machine God Meysarth!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0035",
@@ -358,8 +358,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ルマのかたきだ、ぶっ壊してやる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "This is for Ruma. I'll smash you to pieces!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0036",
@@ -368,8 +368,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} ふ、お前ごときに我を倒すことは不可能！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} Hmph. One such as you can never defeat me!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0037",
@@ -378,8 +378,8 @@
    "speaker": "メイザース",
    "box": "dialogue",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}そろそろ終わりにしてやる・・・{pause}{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}It is time I put an end to this...{pause}{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0038",
@@ -388,8 +388,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "メガシード！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Megaseed!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0039",
@@ -398,8 +398,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 奴を・・・倒すのは・・・俺・・・だ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} The one... who'll beat it... is me...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0040",
@@ -408,8 +408,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ふはははははは{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}Fwa-ha-ha-ha!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0041",
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "永き戦いについに終止符がうたれた！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "The long battle is over at last!{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0042",
@@ -428,8 +428,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これで我の世界創造は完成する{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "My creation of the world is complete.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0043",
@@ -438,8 +438,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "さらばだメガシード、永遠にな{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Farewell, Megaseed, for all eternity.{br}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0044",
@@ -448,8 +448,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ふはははははは{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Fwa-ha-ha-ha!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0045",
@@ -458,8 +458,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} 後ハ・・・頼ム・・・ユウキ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} THE REST... IS UP TO YOU... YUKI.{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0046",
@@ -468,8 +468,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 力になれなくて・・ごめん{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Sorry... I couldn't be any help...{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0047",
@@ -478,8 +478,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 必ず、奴を止めろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} You have to stop it!{page}{end}",
+   "status": "done"
   },
   {
    "id": "BTL14_2:0048",
@@ -488,8 +488,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} なんで！ここまで来たのに！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Why!? After we've come this far!{page}{end}",
+   "status": "done"
   }
  ]
 }

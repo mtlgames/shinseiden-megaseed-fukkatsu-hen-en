@@ -8,8 +8,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 終わったぜ・・・・ルマ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} It's over... Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0001",
@@ -18,8 +18,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} さぁ、地球へ帰ろう！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Come on, let's go back to Earth!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0002",
@@ -28,8 +28,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}そうね・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}Yeah...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0003",
@@ -38,8 +38,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "マリィやミユちゃんが待ってるもんね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Marie and Miyu-chan are waiting for us, aren't they?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0004",
@@ -48,8 +48,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 特にユウキはね！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Especially for you, Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0005",
@@ -58,8 +58,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} な、なにいってんだよ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} W-What are you talking about!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0006",
@@ -68,8 +68,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 帰るぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} We're going home!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0007",
@@ -78,8 +78,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ちっ、道連れにするつもりか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Damn, is it trying to take us down with it!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0008",
@@ -88,8 +88,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 急ぐぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} We have to hurry!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0009",
@@ -98,8 +98,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 時間がない、急げ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} There's no time, hurry!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0010",
@@ -108,8 +108,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、エディ後はお前達だけだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki, Eddy, you two are the only ones left!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0011",
@@ -118,8 +118,8 @@
    "speaker": "ブレスオーＮｏ５３１",
    "box": "dialogue",
    "jp": "{color:0E}ブレスオーＮｏ５３１{color:0F}{nl} 戦闘プログラム開始！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Breth-O No. 531{color:0F}{nl} Combat program initiated!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0012",
@@ -128,8 +128,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} こいつ最後まで邪魔するつもりか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} This thing's gonna get in our way to the very end!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0013",
@@ -138,8 +138,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ！時間がない！！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki! There's no time!!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0014",
@@ -148,8 +148,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ゼグ、ごめん！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Zeg, I'm sorry!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0015",
@@ -158,8 +158,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、なにを・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki, what are you...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} エディ、扉を閉めろ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Eddy, shut the door!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0017",
@@ -178,8 +178,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、エディ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Yuki, Eddy!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0018",
@@ -188,8 +188,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}セイ{color:0F}{nl} お前死ぬつもりじゃないだろうな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Sei{color:0F}{nl} You're not planning to die, are you?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユイ{color:0F}{nl} {indent}ユウキ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yui{color:0F}{nl} {indent}Yuki,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0020",
@@ -208,8 +208,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ミユちゃんやマリィが待ってるんだから{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Miyu-chan and Marie are waiting for you, you know.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}みんな・・後を頼む・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} {indent}Everyone... take care of the rest...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} エディ、上げてくれ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Eddy, send it up!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0023",
@@ -238,8 +238,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} 月に高エネルギー反応！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} High energy reading on the Moon!{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0024",
@@ -248,8 +248,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}マリィ{color:0F}{nl} 何か起こったわね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Marie{color:0F}{nl} Something's happened.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0025",
@@ -258,8 +258,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ミユ{color:0F}{nl} ユウキ君・・・・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Miyu{color:0F}{nl} Yuki-kun...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0026",
@@ -268,8 +268,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} ユウキの奴なにやってる！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} What is Yuki doing!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0027",
@@ -278,8 +278,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユイ{color:0F}{nl} 大丈夫・・・よね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yui{color:0F}{nl} He'll be okay... right?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0028",
@@ -298,8 +298,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 通信が入ってる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} There's a transmission coming in.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0030",
@@ -308,8 +308,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} みんな無事か{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Is everyone safe?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0031",
@@ -318,8 +318,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユイ{color:0F}{nl} それが・・・ユウキとエディがまだ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yui{color:0F}{nl} Well... Yuki and Eddy are still...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0032",
@@ -328,8 +328,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} どういうことだ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} What do you mean!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0033",
@@ -338,8 +338,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ミユ{color:0F}{nl} マリィさん、それじゃあユウキ君は！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Miyu{color:0F}{nl} Marie-san, then Yuki-kun is...!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0034",
@@ -348,8 +348,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} ユウキから連絡ないんですか！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Haven't you heard anything from Yuki!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0035",
@@ -358,8 +358,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} どうした！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} What is it!?{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0036",
@@ -368,8 +368,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{clear}{color:0E}オペレーター{color:0F}{nl} {indent}高エネルギー反応なお増大{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Operator{color:0F}{nl} {indent}High energy reading still increasing.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0037",
@@ -378,8 +378,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "月で大規模な爆発があった模様です{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "There appears to have been a massive explosion on the Moon.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0038",
@@ -388,8 +388,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ミユ{color:0F}{nl} 嫌ぁぁぁぁ！ユウキ君！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Miyu{color:0F}{nl} Nooooo! Yuki-kun!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0039",
@@ -398,8 +398,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 冗談だろ！ユウキ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} You've got to be kidding! Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0040",
@@ -408,8 +408,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}セイ{color:0F}{nl} 馬鹿野郎！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Sei{color:0F}{nl} You damn idiot!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0041",
@@ -418,8 +418,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユイ{color:0F}{nl} そんな・・・うそ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yui{color:0F}{nl} No... It can't be!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0042",
@@ -428,8 +428,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ユウキ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0043",
@@ -438,8 +438,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} ユウキ君・・・・・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} Yuki-kun...{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0044",
@@ -448,8 +448,8 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}反応あります！{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Operator{color:0F}{nl} {indent}We have a reading!{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0045",
@@ -458,8 +458,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "いました・・・メガシードです{end}",
-   "en": "",
-   "status": "todo"
+   "en": "There he is... It's Megaseed.{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0046",
@@ -468,8 +468,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 見て！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Look!{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0047",
@@ -478,8 +478,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}セイ{color:0F}{nl} ったく最後まで心配させやがって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Sei{color:0F}{nl} Honestly, he had us worried right to the end.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0048",
@@ -488,8 +488,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ゼグ{color:0F}{nl} 帰ったらまた説教しなきゃな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Zeg{color:0F}{nl} Guess I'll have to lecture him again when we're home.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0049",
@@ -498,8 +498,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 無事なんだな{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} So you're safe.{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0050",
@@ -508,8 +508,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}ああ、もう駄目かと思ったけど{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} {indent}Yeah, I thought I was done for,{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0051",
@@ -518,8 +518,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "準備しているやつがあったから助かったぜ{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but there was one all set to go, and that saved us.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0052",
@@ -528,8 +528,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}俺達のシャトルでは回収できない{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}Our shuttle can't pick you up.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0053",
@@ -538,8 +538,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あっちで落ち合おう{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Let's meet up back there.{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0054",
@@ -548,8 +548,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} わかった{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} Got it.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0055",
@@ -558,8 +558,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} {indent}待ってるからね・・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} {indent}We'll be waiting for you...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0056",
@@ -568,8 +568,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "みんなで{end}",
-   "en": "",
-   "status": "todo"
+   "en": "All of us.{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0057",
@@ -578,8 +578,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ああ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} Yeah...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0058",
@@ -588,8 +588,8 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 悪い{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Zeg{color:0F}{nl} Sorry{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0059",
@@ -618,8 +618,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "もうすぐ{end}",
-   "en": "",
-   "status": "todo"
+   "en": " we'll soon{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0062",
@@ -648,8 +648,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "電磁層に{end}",
-   "en": "",
-   "status": "todo"
+   "en": " be in the electromagnetic layer{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0065",
@@ -688,8 +688,8 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} ユウキ、無事なの{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Marie{color:0F}{nl} Yuki, are you safe?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0069",
@@ -698,8 +698,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ああ、足があるから幽霊じゃないな{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} Yeah, I've still got my feet, so I'm no ghost.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0070",
@@ -708,8 +708,8 @@
    "speaker": "ミユ",
    "box": "dialogue",
    "jp": "{color:0E}ミユ{color:0F}{nl} {indent}待ってる・・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Miyu{color:0F}{nl} {indent}I'm waiting...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0071",
@@ -718,8 +718,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "帰ってきたら・・・話があるの{end}",
-   "en": "",
-   "status": "todo"
+   "en": "When you're back... I have something to tell you.{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0072",
@@ -728,8 +728,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}エディ{color:0F}{nl} ドウシテ・・・ウソヲ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Eddy{color:0F}{nl} WHY... DID YOU LIE?{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0073",
@@ -738,8 +738,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ・・・なんでかな・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} ...I wonder why...{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0074",
@@ -748,8 +748,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}エディ{color:0F}{nl} {indent}コノカプセルハ、アノ爆発ニヨッテ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Eddy{color:0F}{nl} {indent}BECAUSE OF THAT EXPLOSION, THIS CAPSULE'S{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0075",
@@ -758,8 +758,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "機能ガ不完全、トテモ大気圏突破ハ無理{end}",
-   "en": "",
-   "status": "todo"
+   "en": "FUNCTIONS ARE INCOMPLETE. IT CANNOT PASS THROUGH THE ATMOSPHERE.{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0076",
@@ -768,8 +768,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}エディ{color:0F}{nl} 生存確率ハ・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Eddy{color:0F}{nl} PROBABILITY OF SURVIVAL IS...{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0077",
@@ -778,8 +778,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} いいよ、別に・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} It's okay, I don't mind...{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0078",
@@ -798,8 +798,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}最後に・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} {indent}One last thing...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0080",
@@ -808,8 +808,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "恨んだりしたけど・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I know I hated you at times...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0081",
@@ -818,8 +818,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "こんな事になってすまない{end}",
-   "en": "",
-   "status": "todo"
+   "en": "but I'm sorry it turned out like this.{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0082",
@@ -828,8 +828,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} メガシードが消えちまうな・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} The Megaseed's gonna be gone, huh...{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0083",
@@ -838,8 +838,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}エディ{color:0F}{nl} {indent}謝ルノハ、コチラノ方ダ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Eddy{color:0F}{nl} {indent}I AM THE ONE WHO MUST APOLOGIZE.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0084",
@@ -848,8 +848,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "君ノ妹サンマデ巻込ンデシマッタ・・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I DREW EVEN YOUR SISTER INTO THIS...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0085",
@@ -858,8 +858,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "スマナイ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I AM SORRY.{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0086",
@@ -878,8 +878,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} 地球ノ引力ニツカマッタ{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Eddy{color:0F}{nl} WE ARE CAUGHT IN EARTH'S GRAVITY.{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0088",
@@ -888,8 +888,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} 地球か・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} Earth, huh...{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0089",
@@ -898,8 +898,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}なぁ・・俺・・この星の命を守ったのか{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} {indent}Hey... did I... protect the life of this planet?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0090",
@@ -908,8 +908,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それとも生き残るチャンスを放棄したのか{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Or did I throw away its chance to live on?{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0091",
@@ -918,8 +918,8 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}エディ{color:0F}{nl} 大気圏突入！{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Eddy{color:0F}{nl} ENTERING THE ATMOSPHERE!{end}",
+   "status": "done"
   },
   {
    "id": "MEGAEND3:0092",
@@ -928,8 +928,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ごめん、約束守れそうにないな・・・{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{clear}{color:0E}Yuki{color:0F}{nl} Sorry. Looks like I can't keep our promise...{end}",
+   "status": "done"
   }
  ]
 }

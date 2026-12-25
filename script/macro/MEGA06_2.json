@@ -8,8 +8,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} お遊びもここまでよ、バイオファイター！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Playtime is over, Biofighter!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0001",
@@ -18,8 +18,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} 黙ってルマを返せ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Shut up and give Ruma back!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0002",
@@ -28,8 +28,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} ほほほほほ、これならどうかしら{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Oh-ho-ho-ho! Then how do you like this?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0003",
@@ -38,8 +38,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} グワァァァァァ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Gwaaaaah!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0004",
@@ -48,8 +48,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}さすがのバイオファイターも{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}It seems even a Biofighter{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0005",
@@ -58,8 +58,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "これまでのようね{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "is finished, darling.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0006",
@@ -68,8 +68,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} な・・・なにが・・・くっ・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} W... What was... Ngh...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0007",
@@ -78,8 +78,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}ほほほほほ、どこまで耐えられるかしらね{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} {indent}Oh-ho-ho-ho! I wonder how long you can hold out?{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0008",
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "安心なさい{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Don't you worry.{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0009",
@@ -98,8 +98,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "貴重なサンプルとして保存してあげる{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "I'll preserve you as a precious specimen.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0010",
@@ -108,8 +108,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}こ・・・ここまで・・・{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}I... I came...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0011",
@@ -118,8 +118,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・来たのに・・・ル、ルマ・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "all this way... R-Ruma...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0012",
@@ -128,8 +128,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} なに、どうしたの？{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} What? What's happened?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0013",
@@ -138,8 +138,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} 何者かがレーザー砲のシステムを！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} Someone's gotten into the laser cannon's system!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0014",
@@ -148,8 +148,8 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} 侵入者よ！さっさと調べなさい{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Min{color:0F}{nl} Intruders! Go and find them, quickly!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0015",
@@ -158,8 +158,8 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} さっそく！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Land Vector{color:0F}{nl} At once!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0016",
@@ -168,8 +168,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} い・・・いったい・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} W... What's going...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0017",
@@ -178,8 +178,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} おい、ユウキ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Hey, Yuki!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0018",
@@ -188,8 +188,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} 大丈夫！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Are you all right!?{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0019",
@@ -198,8 +198,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・どうして・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} ...Why...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0020",
@@ -208,8 +208,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} 話は後だ、とりあえず脱出するぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} We'll talk later. Right now, we're getting out of here!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0021",
@@ -218,8 +218,8 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} さぁ、つかまって{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yui{color:0F}{nl} Come on, hold on to me.{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0022",
@@ -228,8 +228,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} まだ・・・妹が・・・ルマが・・・{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} Not yet... My sister... Ruma's still...{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0023",
@@ -238,8 +238,8 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} うるさい、行くぞ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Sei{color:0F}{nl} Quiet. We're going!{page}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0024",
@@ -248,8 +248,8 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ま・・・待ってくれ{br}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "{color:0E}Yuki{color:0F}{nl} {indent}W... Wait...{br}{end}",
+   "status": "done"
   },
   {
    "id": "MEGA06_2:0025",
@@ -258,8 +258,8 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・ルマァァァァァ！{page}{end}",
-   "en": "",
-   "status": "todo"
+   "en": "Rumaaaaa!{page}{end}",
+   "status": "done"
   }
  ]
 }

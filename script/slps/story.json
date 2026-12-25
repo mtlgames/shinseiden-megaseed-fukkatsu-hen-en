@@ -15,8 +15,8 @@
    ],
    "box": "gameover",
    "jp": "{color:0E}メイザース{color:0F}{nl} {indent}未来などない・・・{br}既に・・・決まっているのだから・・・{page}{end}",
-   "en": "",
-   "status": "todo",
+   "en": "{color:0E}Meysarth{color:0F}{nl} {indent}There is no future...{br}It has already... been decided...{page}{end}",
+   "status": "done",
    "notes": "Meysarth game-over line"
   }
  ]
