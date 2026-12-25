@@ -1,0 +1,385 @@
+{
+ "file": "DATA/MACRO/4/BTL04_2.MSB",
+ "entries": [
+  {
+   "id": "BTL04_2:0000",
+   "addr": "0x030A",
+   "ins": 134,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0001",
+   "addr": "0x0474",
+   "ins": 190,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0002",
+   "addr": "0x047A",
+   "ins": 191,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 ブレスオーを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0003",
+   "addr": "0x049D",
+   "ins": 192,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0004",
+   "addr": "0x04F6",
+   "ins": 206,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}オペレーション妨害排除{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0005",
+   "addr": "0x0522",
+   "ins": 207,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ターゲット確認{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0006",
+   "addr": "0x0575",
+   "ins": 222,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}ターゲットだと{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0007",
+   "addr": "0x0595",
+   "ins": 223,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ああ、バイオファイターのことかよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0008",
+   "addr": "0x05BA",
+   "ins": 224,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前は奴を倒すためだけの存在だったな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0009",
+   "addr": "0x05E4",
+   "ins": 226,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}オペレーション確認{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0010",
+   "addr": "0x060C",
+   "ins": 227,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイオファイター削除実行{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0011",
+   "addr": "0x0629",
+   "ins": 228,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ターゲット確認{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0012",
+   "addr": "0x063D",
+   "ins": 230,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}割り込みは気にくわねえが・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0013",
+   "addr": "0x066D",
+   "ins": 231,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ここは一旦引くぞ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0014",
+   "addr": "0x06AF",
+   "ins": 242,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} キ、キカン軍師、しかしそれでは！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0015",
+   "addr": "0x06FD",
+   "ins": 250,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}機械ってのは利用するもんだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0016",
+   "addr": "0x0729",
+   "ins": 251,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺達の代わりに働いてもらおう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0017",
+   "addr": "0x074B",
+   "ins": 253,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} はっ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0018",
+   "addr": "0x0765",
+   "ins": 255,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}今回は邪魔が入っちまったが{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0019",
+   "addr": "0x0791",
+   "ins": 256,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "おかげで面白い考えが浮かんだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0020",
+   "addr": "0x07B2",
+   "ins": 257,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "じゃあな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0021",
+   "addr": "0x0816",
+   "ins": 278,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}ターゲットロック{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0022",
+   "addr": "0x083C",
+   "ins": 279,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "障害物ハ排除スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0023",
+   "addr": "0x0871",
+   "ins": 286,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 黙ってやられるかよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0024",
+   "addr": "0x0893",
+   "ins": 288,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} オペレーション妨害、排除{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0025",
+   "addr": "0x08E0",
+   "ins": 295,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}今度はあたし達もいるんだから{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0026",
+   "addr": "0x090C",
+   "ins": 296,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "覚悟しなさいよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0027",
+   "addr": "0x0922",
+   "ins": 298,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} オペレーション妨害、排除{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0028",
+   "addr": "0x096F",
+   "ins": 305,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 俺たちジーンでお前を倒す！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0029",
+   "addr": "0x0999",
+   "ins": 307,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} 排除スル、排除スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0030",
+   "addr": "0x0A20",
+   "ins": 327,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} オペレーション続行危険アリ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0031",
+   "addr": "0x0A4F",
+   "ins": 328,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} 優先事項シフト{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0032",
+   "addr": "0x0AC0",
+   "ins": 347,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} やった・・・はずだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0033",
+   "addr": "0x0B48",
+   "ins": 371,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 俺には無理だ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0034",
+   "addr": "0x0BAD",
+   "ins": 388,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0035",
+   "addr": "0x0C39",
+   "ins": 412,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 後は頼んだぞ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0036",
+   "addr": "0x0C9C",
+   "ins": 429,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} みんな・・・すまない・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL04_2:0037",
+   "addr": "0x0D07",
+   "ins": 446,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} そんな・・・あたし・・・まだ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "file": "DATA/MACRO/3/MEGA11B2.MSB",
+ "entries": [
+  {
+   "id": "MEGA11B2:0000",
+   "addr": "0x0315",
+   "ins": 147,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}システムエラー！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0001",
+   "addr": "0x034E",
+   "ins": 153,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "エラー、エラー{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0002",
+   "addr": "0x0361",
+   "ins": 154,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "え・・らー・・え・・・ぇ・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0003",
+   "addr": "0x03AE",
+   "ins": 163,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} なんだ、こいつ急に止まりやがって{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0004",
+   "addr": "0x0405",
+   "ins": 172,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 死んだの？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0005",
+   "addr": "0x0444",
+   "ins": 181,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} いや、正確には機能停止だな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0006",
+   "addr": "0x04A6",
+   "ins": 194,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ねぇ、だったら{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0007",
+   "addr": "0x04C4",
+   "ins": 195,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こいつからデータ引き出せない？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0008",
+   "addr": "0x051F",
+   "ins": 207,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} そうか、こいつの中からルマの場所を！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0009",
+   "addr": "0x0555",
+   "ins": 209,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}面白い考えだな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0010",
+   "addr": "0x0573",
+   "ins": 210,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アサルト・コマンダーで調べて見るか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0011",
+   "addr": "0x05AD",
+   "ins": 215,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}今まで奴等から攻撃受けてたけど{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0012",
+   "addr": "0x05DB",
+   "ins": 216,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今度はこちらから討って出られるわね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0013",
+   "addr": "0x063B",
+   "ins": 229,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} よし準備するから手伝ってくれ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B2:0014",
+   "addr": "0x0676",
+   "ins": 234,
+   "speaker": "一同",
+   "box": "dialogue",
+   "jp": "{color:0E}一同{color:0F}{nl} 了解！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

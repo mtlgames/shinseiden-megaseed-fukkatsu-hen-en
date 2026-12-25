@@ -1,0 +1,23 @@
+{
+ "file": "SLPS_009.25",
+ "entries": [
+  {
+   "id": "SLPS:0x008BD8",
+   "offset": "0x008BD8",
+   "ram": "0x800183D8",
+   "len": 74,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80041294",
+     "kind": "pair"
+    }
+   ],
+   "box": "gameover",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}未来などない・・・{br}既に・・・決まっているのだから・・・{page}{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "Meysarth game-over line"
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "file": "DATA/MACRO/MEGA04_4.MSB",
+ "entries": [
+  {
+   "id": "MEGA04_4:0000",
+   "addr": "0x0286",
+   "ins": 121,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ただいま戻りました{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0001",
+   "addr": "0x04D4",
+   "ins": 239,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} なんとか間に合ったな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0002",
+   "addr": "0x050C",
+   "ins": 244,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ええ、ですが・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0003",
+   "addr": "0x0565",
+   "ins": 256,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}新たな敵です、マリィ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0004",
+   "addr": "0x0589",
+   "ins": 257,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "魔神ブレスオーとかいう奴が・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0005",
+   "addr": "0x05AF",
+   "ins": 259,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0006",
+   "addr": "0x05E8",
+   "ins": 267,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴が本格的に我々を消しに来た・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0007",
+   "addr": "0x066C",
+   "ins": 286,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ちょ、ちょっといいかな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0008",
+   "addr": "0x0694",
+   "ins": 287,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゼグ達の格好・・・あれって？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0009",
+   "addr": "0x06DB",
+   "ins": 296,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}ジーンが開発した{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0010",
+   "addr": "0x06FD",
+   "ins": 297,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "対ミューソルジャー兵器マシン・スーツ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0011",
+   "addr": "0x0726",
+   "ins": 298,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}戦闘能力を飛躍的に増大させることで{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0012",
+   "addr": "0x075A",
+   "ins": 299,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "貴方達バイオファイターをサポートする{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0013",
+   "addr": "0x0784",
+   "ins": 301,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・だけどあいつには通用しなかったな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0014",
+   "addr": "0x07BC",
+   "ins": 303,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} どういうこと？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0015",
+   "addr": "0x07EE",
+   "ins": 308,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}今度の敵には通用しないんです{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0016",
+   "addr": "0x081A",
+   "ins": 309,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "最悪なのは、俺達バイオファイターも・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0017",
+   "addr": "0x086B",
+   "ins": 318,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} なんですって！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0018",
+   "addr": "0x0AD9",
+   "ins": 441,
+   "speaker": "オペレーター",
+   "box": "dialogue",
+   "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}司令、Ｃ４８地区でバイドナー出現！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0019",
+   "addr": "0x0B27",
+   "ins": 447,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "敵ミューソルジャー確認、戦闘員多数！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0020",
+   "addr": "0x0B79",
+   "ins": 457,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} たぶん奴だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0021",
+   "addr": "0x0BB9",
+   "ins": 465,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} あのミューソルジャーの野郎か！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0022",
+   "addr": "0x0CAB",
+   "ins": 508,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 行くぞ、みんな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0023",
+   "addr": "0x0D38",
+   "ins": 534,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} 無茶だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0024",
+   "addr": "0x0D53",
+   "ins": 536,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 俺達が行かなくてどうする{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0025",
+   "addr": "0x0DE9",
+   "ins": 563,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あ、待ってよ！あたしも行く！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0026",
+   "addr": "0x0ED0",
+   "ins": 606,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、行くぞ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0027",
+   "addr": "0x0F15",
+   "ins": 615,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0028",
+   "addr": "0x0F45",
+   "ins": 620,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 妹さんを助けるんだろ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0029",
+   "addr": "0x0F7C",
+   "ins": 626,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・ああ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0030",
+   "addr": "0x0FF1",
+   "ins": 646,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 心配するな、お前らをやらせはせんよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0031",
+   "addr": "0x1048",
+   "ins": 655,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ゼグ・・・あんた・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0032",
+   "addr": "0x10CB",
+   "ins": 678,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} あんな思いは二度とごめんだからな・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0033",
+   "addr": "0x13F8",
+   "ins": 842,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} バイドナー！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0034",
+   "addr": "0x1426",
+   "ins": 847,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}バカな奴等だ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0035",
+   "addr": "0x1446",
+   "ins": 848,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "無駄とわかっていてなぜ来るかの{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0036",
+   "addr": "0x147C",
+   "ins": 853,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} ほう、こいつらがそうか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0037",
+   "addr": "0x14A4",
+   "ins": 855,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} キカン様、このラクロスにお任せを{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0038",
+   "addr": "0x14D8",
+   "ins": 857,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}ああ、バイオファイターの実力{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0039",
+   "addr": "0x1506",
+   "ins": 858,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "見せてもらおう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0040",
+   "addr": "0x15AE",
+   "ins": 893,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} ターゲット・・バイオファイター・・確認{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0041",
+   "addr": "0x160F",
+   "ins": 902,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} き、貴様ブレスオー！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0042",
+   "addr": "0x165C",
+   "ins": 911,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}お前さんが、あのバイオハンターか{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_4:0043",
+   "addr": "0x168F",
+   "ins": 912,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まぁいい、こちらも勝手にやらせてもらう{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

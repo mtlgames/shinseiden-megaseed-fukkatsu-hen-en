@@ -1,0 +1,115 @@
+{
+ "file": "DATA/MACRO/5/BTL13A3.MSB",
+ "entries": [
+  {
+   "id": "BTL13A3:0000",
+   "addr": "0x02E5",
+   "ins": 127,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A3:0001",
+   "addr": "0x0389",
+   "ins": 155,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A3:0002",
+   "addr": "0x038F",
+   "ins": 156,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 メイザースを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A3:0003",
+   "addr": "0x03B2",
+   "ins": 157,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A3:0004",
+   "addr": "0x0404",
+   "ins": 169,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}これで・・・終わりでは・・・ない・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A3:0005",
+   "addr": "0x0440",
+   "ins": 170,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "我は・・・ひとつではないのだから・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A3:0006",
+   "addr": "0x04D0",
+   "ins": 194,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 奴を・・・倒すのは・・・俺・・・だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A3:0007",
+   "addr": "0x0545",
+   "ins": 211,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} 後ハ・・・頼ム・・・ユウキ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A3:0008",
+   "addr": "0x05D5",
+   "ins": 235,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} く、力が・・・俺では力になれないのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A3:0009",
+   "addr": "0x064A",
+   "ins": 252,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 必ず、奴を止めろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A3:0010",
+   "addr": "0x06AD",
+   "ins": 269,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} なんで！ここまで来たのに！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

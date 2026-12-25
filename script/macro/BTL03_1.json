@@ -1,0 +1,55 @@
+{
+ "file": "DATA/MACRO/4/BTL03_1.MSB",
+ "entries": [
+  {
+   "id": "BTL03_1:0000",
+   "addr": "0x01E9",
+   "ins": 86,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_1:0001",
+   "addr": "0x029A",
+   "ins": 112,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_1:0002",
+   "addr": "0x02A0",
+   "ins": 113,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 マシンを全て倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_1:0003",
+   "addr": "0x02C3",
+   "ins": 114,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_1:0004",
+   "addr": "0x0338",
+   "ins": 133,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 無理しすぎたか・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

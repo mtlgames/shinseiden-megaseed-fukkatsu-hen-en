@@ -1,0 +1,295 @@
+{
+ "file": "DATA/MACRO/MEGA02_7.MSB",
+ "entries": [
+  {
+   "id": "MEGA02_7:0000",
+   "addr": "0x006B",
+   "ins": 8,
+   "speaker": "ランドベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}ランドベクター{color:0F}{nl} 急げ、ミン様に報告だ！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0001",
+   "addr": "0x01E7",
+   "ins": 81,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}わ、わたしの・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0002",
+   "addr": "0x0209",
+   "ins": 82,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "かわいいミューソルジャーが・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0003",
+   "addr": "0x02AD",
+   "ins": 107,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}残念だったな{pause}、さぁ、どうする{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0004",
+   "addr": "0x02F1",
+   "ins": 109,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}くっくくくく、面白い！{pause}面白いわ！{br}{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0005",
+   "addr": "0x0323",
+   "ins": 110,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "このままいけば・・・本物になる！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0006",
+   "addr": "0x0388",
+   "ins": 125,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・何を言ってる・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0007",
+   "addr": "0x03AE",
+   "ins": 127,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}・・・将来が楽しみだわ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0008",
+   "addr": "0x03D4",
+   "ins": 128,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "じゃあね、また逢いましょう！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0009",
+   "addr": "0x0447",
+   "ins": 146,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} ちっ、逃げたのか・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0010",
+   "addr": "0x04E1",
+   "ins": 167,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0011",
+   "addr": "0x050B",
+   "ins": 172,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} おいおい、そんな厳しい目をするなよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0012",
+   "addr": "0x0553",
+   "ins": 174,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 俺達に何の用だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0013",
+   "addr": "0x0575",
+   "ins": 176,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}ったく、助けてやったろ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0014",
+   "addr": "0x05B1",
+   "ins": 177,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "感謝の一言ぐらいあってもいいだろ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0015",
+   "addr": "0x05D7",
+   "ins": 179,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 誰も頼んじゃいない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0016",
+   "addr": "0x05FB",
+   "ins": 181,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}まったく、素直じゃないな・・・{pause}まぁいい{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0017",
+   "addr": "0x0648",
+   "ins": 182,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "本部に案内するよう言われてるんでね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0018",
+   "addr": "0x0670",
+   "ins": 184,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 本部！何のだよ・・・・{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0019",
+   "addr": "0x06AA",
+   "ins": 189,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まさか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0020",
+   "addr": "0x06B8",
+   "ins": 191,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} 信用ないな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0021",
+   "addr": "0x06E8",
+   "ins": 193,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あたりまえだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0022",
+   "addr": "0x0727",
+   "ins": 202,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "だいたい・・俺と{pause}・・同じ・・姿して{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0023",
+   "addr": "0x0750",
+   "ins": 204,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}かなり消耗が激しいな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0024",
+   "addr": "0x078A",
+   "ins": 205,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "どうする、ロボット君？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0025",
+   "addr": "0x07BF",
+   "ins": 212,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・ユウキ生存確率・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0026",
+   "addr": "0x0807",
+   "ins": 219,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ＯＫ・・救助ヲ要請スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0027",
+   "addr": "0x0823",
+   "ins": 221,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}よし、商談成立{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_7:0028",
+   "addr": "0x0857",
+   "ins": 222,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "じゃ案内するから、ついて来てくれ{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

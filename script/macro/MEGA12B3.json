@@ -1,0 +1,185 @@
+{
+ "file": "DATA/MACRO/3/MEGA12B3.MSB",
+ "entries": [
+  {
+   "id": "MEGA12B3:0000",
+   "addr": "0x02AF",
+   "ins": 120,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}作戦内容を伝える{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0001",
+   "addr": "0x02D1",
+   "ins": 121,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}バイドナー基地に潜入し{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0002",
+   "addr": "0x02F9",
+   "ins": 122,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マシンナリー・マークの研究施設を{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0003",
+   "addr": "0x031E",
+   "ins": 123,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "破壊しろ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0004",
+   "addr": "0x0363",
+   "ins": 135,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・悪いが俺はルマを助けるぜ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0005",
+   "addr": "0x0393",
+   "ins": 136,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それがジーンに協力する条件だからな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0006",
+   "addr": "0x03FB",
+   "ins": 152,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} 彼女の救出も作戦目的の一つだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0007",
+   "addr": "0x043B",
+   "ins": 157,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} じゃあ・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0008",
+   "addr": "0x045D",
+   "ins": 159,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} 必ず助け出せ、いいな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0009",
+   "addr": "0x0483",
+   "ins": 161,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ああ、言われるまでもない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0010",
+   "addr": "0x04FB",
+   "ins": 181,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}三軍将の一人リグナが残っている{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0011",
+   "addr": "0x052B",
+   "ins": 182,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴は全力で我々を潰しに来るだろう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0012",
+   "addr": "0x0550",
+   "ins": 183,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だが、我々ジーン最大の目的{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0013",
+   "addr": "0x057C",
+   "ins": 184,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "魔神の刻印抹消を果たさなければならない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0014",
+   "addr": "0x05A7",
+   "ins": 185,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "全力で任務を遂行してくれ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0015",
+   "addr": "0x05C4",
+   "ins": 186,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} 以上だ、何か質問は？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0016",
+   "addr": "0x05E9",
+   "ins": 187,
+   "speaker": "一同",
+   "box": "dialogue",
+   "jp": "{color:0E}一同{color:0F}{nl} ・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B3:0017",
+   "addr": "0x0600",
+   "ins": 188,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} では、作戦開始！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,575 @@
+{
+ "file": "DATA/MACRO/2/MEGA09B3.MSB",
+ "entries": [
+  {
+   "id": "MEGA09B3:0000",
+   "addr": "0x016B",
+   "ins": 59,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}わたしが負けるなんて・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0001",
+   "addr": "0x0195",
+   "ins": 60,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "冗談よね・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0002",
+   "addr": "0x0281",
+   "ins": 108,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマは！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0003",
+   "addr": "0x029C",
+   "ins": 109,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ルマのことを教えろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0004",
+   "addr": "0x02B6",
+   "ins": 111,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}あんたの・・妹・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0005",
+   "addr": "0x02DA",
+   "ins": 112,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ふっ、あんたの妹は{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0006",
+   "addr": "0x02F1",
+   "ins": 113,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・の融合が成功して・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0007",
+   "addr": "0x0390",
+   "ins": 140,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}あ、あんたは・・・まさか・・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0008",
+   "addr": "0x03DC",
+   "ins": 149,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ミン{color:0F}{nl} アルマ様・・ひどい・・わたし・・ま・で{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0009",
+   "addr": "0x04CD",
+   "ins": 192,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 誰だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0010",
+   "addr": "0x0539",
+   "ins": 213,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}余計なことをしゃべるんじゃない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0011",
+   "addr": "0x0569",
+   "ins": 214,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "おしゃべりな奴は早死にするよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0012",
+   "addr": "0x058A",
+   "ins": 215,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} ふっ・・・もう遅いか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0013",
+   "addr": "0x0620",
+   "ins": 239,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}リグナかっ！！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0014",
+   "addr": "0x0640",
+   "ins": 240,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "逃げたんじゃないのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0015",
+   "addr": "0x06A6",
+   "ins": 258,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}ふっ、お前たち人間を見ていると{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0016",
+   "addr": "0x06D6",
+   "ins": 259,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わからない事ばかりでね{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0017",
+   "addr": "0x06F2",
+   "ins": 260,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "戻って観察していたのさ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0018",
+   "addr": "0x07CA",
+   "ins": 305,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} セイ、こっちへおいで！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0019",
+   "addr": "0x08AE",
+   "ins": 345,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} セイ！待ってよ、セイ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0020",
+   "addr": "0x099F",
+   "ins": 390,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} ユイとかいったね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0021",
+   "addr": "0x09D3",
+   "ins": 395,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}なぜあいつはお前の名を{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0022",
+   "addr": "0x09FB",
+   "ins": 396,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "呼んでいたのか理解出来ない・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0023",
+   "addr": "0x0A20",
+   "ins": 397,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} さぁ、こっちへおいで{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0024",
+   "addr": "0x0BE9",
+   "ins": 488,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ちょっと！何してんのよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0025",
+   "addr": "0x0C23",
+   "ins": 493,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} なにをさわいでいる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0026",
+   "addr": "0x0C5A",
+   "ins": 499,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} その手が邪魔なのよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0027",
+   "addr": "0x0C7E",
+   "ins": 501,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} おかしな事をいう・・・なぜ、お前が・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0028",
+   "addr": "0x0CC9",
+   "ins": 507,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} そ、それは・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0029",
+   "addr": "0x0CE9",
+   "ins": 509,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}人間の・・・感情というもの・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0030",
+   "addr": "0x0D19",
+   "ins": 510,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・怒り・・というものか・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0031",
+   "addr": "0x0D50",
+   "ins": 516,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}う、うるさいわね、怒ってなんかないわよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0032",
+   "addr": "0x0D86",
+   "ins": 517,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "とにかく離れなさいよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0033",
+   "addr": "0x0DA2",
+   "ins": 519,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}お前に命令されるいわれはない！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0034",
+   "addr": "0x0DD2",
+   "ins": 520,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "しかし・・感情か・・理解出来ないね・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0035",
+   "addr": "0x0DFD",
+   "ins": 521,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}この人間に接しただけで、どうして・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0036",
+   "addr": "0x0E36",
+   "ins": 522,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そうだ・・・これならどう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0037",
+   "addr": "0x0F3D",
+   "ins": 576,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セ、セイ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0038",
+   "addr": "0x0FCC",
+   "ins": 604,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いやーーーーーっ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0039",
+   "addr": "0x1237",
+   "ins": 733,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}ふははははは{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0040",
+   "addr": "0x1255",
+   "ins": 734,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "これが何だっていうんだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0041",
+   "addr": "0x12DF",
+   "ins": 759,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} あんたは絶対にあたしがぶっ倒す！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0042",
+   "addr": "0x1322",
+   "ins": 765,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}くっくくく、覚えておくよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0043",
+   "addr": "0x134C",
+   "ins": 766,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "さぁ、行くよ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0044",
+   "addr": "0x1370",
+   "ins": 772,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}セイ{color:0F}{nl} {indent}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0045",
+   "addr": "0x14B7",
+   "ins": 839,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイ！待ってよセイ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0046",
+   "addr": "0x158E",
+   "ins": 879,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・セイ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0047",
+   "addr": "0x1603",
+   "ins": 901,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 奴等の仲間になったのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0048",
+   "addr": "0x163B",
+   "ins": 906,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} あたし・・・信じない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0049",
+   "addr": "0x165F",
+   "ins": 908,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}・・・ユイ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0050",
+   "addr": "0x16ED",
+   "ins": 935,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ミンが最期に言った言葉が気になるな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0051",
+   "addr": "0x1757",
+   "ins": 948,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 融合が成功って{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0052",
+   "addr": "0x1777",
+   "ins": 950,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}いったい何をしようとしているのかは{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0053",
+   "addr": "0x17A9",
+   "ins": 951,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わからんが{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0054",
+   "addr": "0x17B8",
+   "ins": 952,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "時間がないことだけは確かだな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0055",
+   "addr": "0x17DA",
+   "ins": 954,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09B3:0056",
+   "addr": "0x18DF",
+   "ins": 1007,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ・・・セイ・・・あたし信じているから{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "file": "DATA/MACRO/5/BTL09B1.MSB",
+ "entries": [
+  {
+   "id": "BTL09B1:0000",
+   "addr": "0x02ED",
+   "ins": 127,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0001",
+   "addr": "0x03CA",
+   "ins": 161,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0002",
+   "addr": "0x03D0",
+   "ins": 162,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 サイトメガロを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0003",
+   "addr": "0x03F5",
+   "ins": 163,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0004",
+   "addr": "0x0449",
+   "ins": 177,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} こちら本部、応答願います{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0005",
+   "addr": "0x0490",
+   "ins": 184,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ミユ、どうしたんだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0006",
+   "addr": "0x04B4",
+   "ins": 186,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} 本部が！本部が！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0007",
+   "addr": "0x04E1",
+   "ins": 190,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 落ち着け、何があったんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0008",
+   "addr": "0x0509",
+   "ins": 192,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}敵が侵入して{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0009",
+   "addr": "0x0525",
+   "ins": 193,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "本部のあちこちが破壊されているんです！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0010",
+   "addr": "0x055E",
+   "ins": 197,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 何だって！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0011",
+   "addr": "0x05A6",
+   "ins": 210,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}あはははは{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0012",
+   "addr": "0x05C2",
+   "ins": 211,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "これでワナってことがわかったかい{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0013",
+   "addr": "0x060E",
+   "ins": 220,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} みんな、本部が奴等に襲われているらしい{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0014",
+   "addr": "0x0656",
+   "ins": 225,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 状況はどうなんだよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0015",
+   "addr": "0x067A",
+   "ins": 227,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 良くないらしい！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0016",
+   "addr": "0x069A",
+   "ins": 229,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} くっ、なんでだよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0017",
+   "addr": "0x0711",
+   "ins": 250,
+   "speaker": "サイトメガロ",
+   "box": "dialogue",
+   "jp": "{color:0E}サイトメガロ{color:0F}{nl} い、いやだぁぁぁぁぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0018",
+   "addr": "0x0787",
+   "ins": 269,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}まぁ、わたしの役目も果たした様ね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0019",
+   "addr": "0x07B9",
+   "ins": 270,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "月も出ていないし、この辺が潮時ね・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0020",
+   "addr": "0x082D",
+   "ins": 285,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} みんな、急いで本部へ戻るぞ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0021",
+   "addr": "0x085F",
+   "ins": 288,
+   "speaker": "一同",
+   "box": "dialogue",
+   "jp": "{color:0E}一同{color:0F}{nl} 了解！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0022",
+   "addr": "0x08D2",
+   "ins": 310,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ、必ず助けてやる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0023",
+   "addr": "0x0939",
+   "ins": 327,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0024",
+   "addr": "0x09A2",
+   "ins": 344,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} すまない・・・撤退する{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B1:0025",
+   "addr": "0x0A09",
+   "ins": 361,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 信じてる・・・絶対・・・勝つって・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

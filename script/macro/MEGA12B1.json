@@ -1,0 +1,145 @@
+{
+ "file": "DATA/MACRO/3/MEGA12B1.MSB",
+ "entries": [
+  {
+   "id": "MEGA12B1:0000",
+   "addr": "0x01B5",
+   "ins": 73,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}スデニ最終データ転送・・・完了シテイル{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0001",
+   "addr": "0x0206",
+   "ins": 79,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・無駄ダ・・オ前達ニ明日ハナイ{br} {end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0002",
+   "addr": "0x022C",
+   "ins": 80,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・最後ノ審判ハ下サレタ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0003",
+   "addr": "0x026F",
+   "ins": 89,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 黙れ！機械野郎！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0004",
+   "addr": "0x031E",
+   "ins": 125,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユイ{color:0F}{nl} {indent}どこにデータを転送したの{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0005",
+   "addr": "0x0347",
+   "ins": 126,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それも何のデータを！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0006",
+   "addr": "0x0386",
+   "ins": 135,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 確か・・アルマ・・奴に送ったのかも{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0007",
+   "addr": "0x03CA",
+   "ins": 140,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} じゃあルマもそこにいるのか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0008",
+   "addr": "0x041D",
+   "ins": 149,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ああ、かもしれん{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0009",
+   "addr": "0x043D",
+   "ins": 150,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "だが、場所はもう分かっている{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0010",
+   "addr": "0x0471",
+   "ins": 155,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}今度はあたし達がバイドナーの基地を{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0011",
+   "addr": "0x04A3",
+   "ins": 156,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "攻撃する番ね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0012",
+   "addr": "0x04DA",
+   "ins": 165,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}やっと・・・逢える・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12B1:0013",
+   "addr": "0x0502",
+   "ins": 166,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイドナーの野郎ぜってぇゆるさねぇ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

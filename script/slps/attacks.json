@@ -1,0 +1,1445 @@
+{
+ "file": "SLPS_009.25",
+ "entries": [
+  {
+   "id": "SLPS:0x007808",
+   "offset": "0x007808",
+   "ram": "0x80017008",
+   "len": 9,
+   "ptrs": [
+    "0x0077F8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "--------{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "placeholder"
+  },
+  {
+   "id": "SLPS:0x007814",
+   "offset": "0x007814",
+   "ram": "0x80017014",
+   "len": 19,
+   "ptrs": [
+    "0x0077A8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ソニックブラスター{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007828",
+   "offset": "0x007828",
+   "ram": "0x80017028",
+   "len": 15,
+   "ptrs": [
+    "0x007798"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "グランドパイル{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007838",
+   "offset": "0x007838",
+   "ram": "0x80017038",
+   "len": 15,
+   "ptrs": [
+    "0x007788"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "スピアスラスト{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007848",
+   "offset": "0x007848",
+   "ram": "0x80017048",
+   "len": 25,
+   "ptrs": [
+    "0x007778"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ホイールスピンクラッシュ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007864",
+   "offset": "0x007864",
+   "ram": "0x80017064",
+   "len": 17,
+   "ptrs": [
+    "0x007768"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "トルネードアロー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007878",
+   "offset": "0x007878",
+   "ram": "0x80017078",
+   "len": 21,
+   "ptrs": [
+    "0x007758"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "バタフライストリーム{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007890",
+   "offset": "0x007890",
+   "ram": "0x80017090",
+   "len": 19,
+   "ptrs": [
+    "0x007748"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "サモンサラマンダー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0078A4",
+   "offset": "0x0078A4",
+   "ram": "0x800170A4",
+   "len": 17,
+   "ptrs": [
+    "0x007738"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "フレアーサークル{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0078B8",
+   "offset": "0x0078B8",
+   "ram": "0x800170B8",
+   "len": 17,
+   "ptrs": [
+    "0x007728"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "プラズマキャノン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0078CC",
+   "offset": "0x0078CC",
+   "ram": "0x800170CC",
+   "len": 19,
+   "ptrs": [
+    "0x007718"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "モーメントブレイド{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0078E0",
+   "offset": "0x0078E0",
+   "ram": "0x800170E0",
+   "len": 23,
+   "ptrs": [
+    "0x007708"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ツインローマブラスター{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0078F8",
+   "offset": "0x0078F8",
+   "ram": "0x800170F8",
+   "len": 25,
+   "ptrs": [
+    "0x0076F8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ジャンプエルボーアタック{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007914",
+   "offset": "0x007914",
+   "ram": "0x80017114",
+   "len": 15,
+   "ptrs": [
+    "0x0076E8",
+    "0x0077D8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "Ｖツインコンボ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007924",
+   "offset": "0x007924",
+   "ram": "0x80017124",
+   "len": 21,
+   "ptrs": [
+    "0x0076D8",
+    "0x0077C8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "オーバーヘッドクロス{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x00793C",
+   "offset": "0x00793C",
+   "ram": "0x8001713C",
+   "len": 19,
+   "ptrs": [
+    "0x0076C8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ダンシングショット{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007950",
+   "offset": "0x007950",
+   "ram": "0x80017150",
+   "len": 17,
+   "ptrs": [
+    "0x0076B8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "グラビティホール{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007964",
+   "offset": "0x007964",
+   "ram": "0x80017164",
+   "len": 19,
+   "ptrs": [
+    "0x007698"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ライトニングボルト{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007978",
+   "offset": "0x007978",
+   "ram": "0x80017178",
+   "len": 15,
+   "ptrs": [
+    "0x007688"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "アースウエイブ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007988",
+   "offset": "0x007988",
+   "ram": "0x80017188",
+   "len": 17,
+   "ptrs": [
+    "0x007678"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "エナジーナックル{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x00799C",
+   "offset": "0x00799C",
+   "ram": "0x8001719C",
+   "len": 17,
+   "ptrs": [
+    "0x007668"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "スピリットボマー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0079B0",
+   "offset": "0x0079B0",
+   "ram": "0x800171B0",
+   "len": 17,
+   "ptrs": [
+    "0x007658"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "コークスクリュー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0079C4",
+   "offset": "0x0079C4",
+   "ram": "0x800171C4",
+   "len": 17,
+   "ptrs": [
+    "0x007648",
+    "0x0076A8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ソニックウイング{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0079D8",
+   "offset": "0x0079D8",
+   "ram": "0x800171D8",
+   "len": 13,
+   "ptrs": [
+    "0x007638"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "アースブロウ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0079E8",
+   "offset": "0x0079E8",
+   "ram": "0x800171E8",
+   "len": 19,
+   "ptrs": [
+    "0x007628"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "サイレントフェザー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0079FC",
+   "offset": "0x0079FC",
+   "ram": "0x800171FC",
+   "len": 11,
+   "ptrs": [
+    "0x007618"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "テアクロー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007A08",
+   "offset": "0x007A08",
+   "ram": "0x80017208",
+   "len": 15,
+   "ptrs": [
+    "0x007608"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "アイアンクロー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007A18",
+   "offset": "0x007A18",
+   "ram": "0x80017218",
+   "len": 13,
+   "ptrs": [
+    "0x0075F8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ファイバード{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007A28",
+   "offset": "0x007A28",
+   "ram": "0x80017228",
+   "len": 19,
+   "ptrs": [
+    "0x0075E8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "フローズンウエイブ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007A3C",
+   "offset": "0x007A3C",
+   "ram": "0x8001723C",
+   "len": 19,
+   "ptrs": [
+    "0x0075D8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "スクリューウエイブ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007A50",
+   "offset": "0x007A50",
+   "ram": "0x80017250",
+   "len": 19,
+   "ptrs": [
+    "0x0075C8",
+    "0x0077E8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ローリングドロップ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007A64",
+   "offset": "0x007A64",
+   "ram": "0x80017264",
+   "len": 19,
+   "ptrs": [
+    "0x0075B8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "スパイラルアッパー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007A78",
+   "offset": "0x007A78",
+   "ram": "0x80017278",
+   "len": 17,
+   "ptrs": [
+    "0x0075A8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ダッシュアッパー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007A8C",
+   "offset": "0x007A8C",
+   "ram": "0x8001728C",
+   "len": 21,
+   "ptrs": [
+    "0x007518"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "デストロイドキヤノン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007AA4",
+   "offset": "0x007AA4",
+   "ram": "0x800172A4",
+   "len": 13,
+   "ptrs": [
+    "0x007508"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "リベットガン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007AB4",
+   "offset": "0x007AB4",
+   "ram": "0x800172B4",
+   "len": 13,
+   "ptrs": [
+    "0x0074F8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "アームパンチ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007AC4",
+   "offset": "0x007AC4",
+   "ram": "0x800172C4",
+   "len": 15,
+   "ptrs": [
+    "0x0074E8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ギガブラスター{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007AD4",
+   "offset": "0x007AD4",
+   "ram": "0x800172D4",
+   "len": 13,
+   "ptrs": [
+    "0x0074D8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "メガショット{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007AE4",
+   "offset": "0x007AE4",
+   "ram": "0x800172E4",
+   "len": 19,
+   "ptrs": [
+    "0x0074B8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "エンジェルショット{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007AF8",
+   "offset": "0x007AF8",
+   "ram": "0x800172F8",
+   "len": 19,
+   "ptrs": [
+    "0x0074A8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "エンジェルブラスト{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007B0C",
+   "offset": "0x007B0C",
+   "ram": "0x8001730C",
+   "len": 19,
+   "ptrs": [
+    "0x007498"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ベクターハープーン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007B20",
+   "offset": "0x007B20",
+   "ram": "0x80017320",
+   "len": 17,
+   "ptrs": [
+    "0x007458",
+    "0x007478"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ベクターショット{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007B34",
+   "offset": "0x007B34",
+   "ram": "0x80017334",
+   "len": 15,
+   "ptrs": [
+    "0x007448",
+    "0x007468",
+    "0x007488"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ベクターパンチ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007B44",
+   "offset": "0x007B44",
+   "ram": "0x80017344",
+   "len": 17,
+   "ptrs": [
+    "0x007438"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "バスターハウンド{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007B58",
+   "offset": "0x007B58",
+   "ram": "0x80017358",
+   "len": 13,
+   "ptrs": [
+    "0x007428"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ドリルワイア{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007B68",
+   "offset": "0x007B68",
+   "ram": "0x80017368",
+   "len": 17,
+   "ptrs": [
+    "0x007418"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "タグピアッシング{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007B7C",
+   "offset": "0x007B7C",
+   "ram": "0x8001737C",
+   "len": 17,
+   "ptrs": [
+    "0x007408"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ロークデッドリー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007B90",
+   "offset": "0x007B90",
+   "ram": "0x80017390",
+   "len": 17,
+   "ptrs": [
+    "0x0073F8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "バスターファング{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007BA4",
+   "offset": "0x007BA4",
+   "ram": "0x800173A4",
+   "len": 17,
+   "ptrs": [
+    "0x0073E8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ウイングバルカン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007BB8",
+   "offset": "0x007BB8",
+   "ram": "0x800173B8",
+   "len": 17,
+   "ptrs": [
+    "0x0073D8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "サンドクラッシュ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007BCC",
+   "offset": "0x007BCC",
+   "ram": "0x800173CC",
+   "len": 15,
+   "ptrs": [
+    "0x0073C8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "アースクエイク{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007BDC",
+   "offset": "0x007BDC",
+   "ram": "0x800173DC",
+   "len": 17,
+   "ptrs": [
+    "0x0073B8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ヘビースマッシュ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007BF0",
+   "offset": "0x007BF0",
+   "ram": "0x800173F0",
+   "len": 17,
+   "ptrs": [
+    "0x0073A8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ソニックウエイブ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007C04",
+   "offset": "0x007C04",
+   "ram": "0x80017404",
+   "len": 19,
+   "ptrs": [
+    "0x007398"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ブラッディフライト{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007C18",
+   "offset": "0x007C18",
+   "ram": "0x80017418",
+   "len": 13,
+   "ptrs": [
+    "0x007388"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ダークネイル{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007C28",
+   "offset": "0x007C28",
+   "ram": "0x80017428",
+   "len": 17,
+   "ptrs": [
+    "0x007378"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "スクリューランス{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007C3C",
+   "offset": "0x007C3C",
+   "ram": "0x8001743C",
+   "len": 9,
+   "ptrs": [
+    "0x007308"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "貫く光線{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007C48",
+   "offset": "0x007C48",
+   "ram": "0x80017448",
+   "len": 15,
+   "ptrs": [
+    "0x0072F8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ボディアタック{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007C58",
+   "offset": "0x007C58",
+   "ram": "0x80017458",
+   "len": 15,
+   "ptrs": [
+    "0x0072E8",
+    "0x0077B8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "オーラブレード{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007C68",
+   "offset": "0x007C68",
+   "ram": "0x80017468",
+   "len": 15,
+   "ptrs": [
+    "0x0072D8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ヘブンズゲート{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007C78",
+   "offset": "0x007C78",
+   "ram": "0x80017478",
+   "len": 19,
+   "ptrs": [
+    "0x0072C8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ソウルジェノサイド{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007C8C",
+   "offset": "0x007C8C",
+   "ram": "0x8001748C",
+   "len": 15,
+   "ptrs": [
+    "0x0072B8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ソウルドレイン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007C9C",
+   "offset": "0x007C9C",
+   "ram": "0x8001749C",
+   "len": 13,
+   "ptrs": [
+    "0x0072A8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "デモンロアー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007CAC",
+   "offset": "0x007CAC",
+   "ram": "0x800174AC",
+   "len": 13,
+   "ptrs": [
+    "0x007298"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ヘルストーム{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007CBC",
+   "offset": "0x007CBC",
+   "ram": "0x800174BC",
+   "len": 19,
+   "ptrs": [
+    "0x007288"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ダイヤモンドダスト{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007CD0",
+   "offset": "0x007CD0",
+   "ram": "0x800174D0",
+   "len": 17,
+   "ptrs": [
+    "0x007278"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "サイドワインダー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007CE4",
+   "offset": "0x007CE4",
+   "ram": "0x800174E4",
+   "len": 13,
+   "ptrs": [
+    "0x007268"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ヘルブレイク{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007CF4",
+   "offset": "0x007CF4",
+   "ram": "0x800174F4",
+   "len": 17,
+   "ptrs": [
+    "0x007258"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ブラッディネイル{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007D08",
+   "offset": "0x007D08",
+   "ram": "0x80017508",
+   "len": 17,
+   "ptrs": [
+    "0x007248"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ブラッディボール{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007D1C",
+   "offset": "0x007D1C",
+   "ram": "0x8001751C",
+   "len": 15,
+   "ptrs": [
+    "0x007238"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "パワーバスター{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007D2C",
+   "offset": "0x007D2C",
+   "ram": "0x8001752C",
+   "len": 23,
+   "ptrs": [
+    "0x007228"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ジェノサイドブラスター{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007D44",
+   "offset": "0x007D44",
+   "ram": "0x80017544",
+   "len": 13,
+   "ptrs": [
+    "0x007218"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ヘルショット{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007D54",
+   "offset": "0x007D54",
+   "ram": "0x80017554",
+   "len": 13,
+   "ptrs": [
+    "0x007208",
+    "0x0074C8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "マッドアーム{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007D64",
+   "offset": "0x007D64",
+   "ram": "0x80017564",
+   "len": 11,
+   "ptrs": [
+    "0x0071F8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ガトリング{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007D70",
+   "offset": "0x007D70",
+   "ram": "0x80017570",
+   "len": 11,
+   "ptrs": [
+    "0x0071E8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ヒーリング{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007D7C",
+   "offset": "0x007D7C",
+   "ram": "0x8001757C",
+   "len": 13,
+   "ptrs": [
+    "0x0071D8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ＢＮショット{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007D8C",
+   "offset": "0x007D8C",
+   "ram": "0x8001758C",
+   "len": 15,
+   "ptrs": [
+    "0x0071C8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "マイトスタッフ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007D9C",
+   "offset": "0x007D9C",
+   "ram": "0x8001759C",
+   "len": 15,
+   "ptrs": [
+    "0x0071A8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "レーザーナイフ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007DAC",
+   "offset": "0x007DAC",
+   "ram": "0x800175AC",
+   "len": 15,
+   "ptrs": [
+    "0x007178",
+    "0x0071B8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "マシンブラスト{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007DBC",
+   "offset": "0x007DBC",
+   "ram": "0x800175BC",
+   "len": 17,
+   "ptrs": [
+    "0x007168"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "レーザーブレイド{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007DD0",
+   "offset": "0x007DD0",
+   "ram": "0x800175D0",
+   "len": 11,
+   "ptrs": [
+    "0x007158",
+    "0x007198"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ハンドガン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007DDC",
+   "offset": "0x007DDC",
+   "ram": "0x800175DC",
+   "len": 19,
+   "ptrs": [
+    "0x007138"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ワイルドインパルス{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007DF0",
+   "offset": "0x007DF0",
+   "ram": "0x800175F0",
+   "len": 13,
+   "ptrs": [
+    "0x007128"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ソウルブロー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007E00",
+   "offset": "0x007E00",
+   "ram": "0x80017600",
+   "len": 19,
+   "ptrs": [
+    "0x007118"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ニードルストローク{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007E14",
+   "offset": "0x007E14",
+   "ram": "0x80017614",
+   "len": 19,
+   "ptrs": [
+    "0x007108"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "トルネードブレイク{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007E28",
+   "offset": "0x007E28",
+   "ram": "0x80017628",
+   "len": 13,
+   "ptrs": [
+    "0x0070F8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "バイオブロー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007E38",
+   "offset": "0x007E38",
+   "ram": "0x80017638",
+   "len": 17,
+   "ptrs": [
+    "0x0070D8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "フェザーバルカン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007E4C",
+   "offset": "0x007E4C",
+   "ram": "0x8001764C",
+   "len": 15,
+   "ptrs": [
+    "0x0070C8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ヘビーナックル{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007E5C",
+   "offset": "0x007E5C",
+   "ram": "0x8001765C",
+   "len": 15,
+   "ptrs": [
+    "0x0070B8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "メガクラッシュ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007E6C",
+   "offset": "0x007E6C",
+   "ram": "0x8001766C",
+   "len": 17,
+   "ptrs": [
+    "0x0070A8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ヒーリングボール{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007E80",
+   "offset": "0x007E80",
+   "ram": "0x80017680",
+   "len": 19,
+   "ptrs": [
+    "0x007098"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "リフレクトカウント{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007E94",
+   "offset": "0x007E94",
+   "ram": "0x80017694",
+   "len": 15,
+   "ptrs": [
+    "0x007088"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "フライファング{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007EA4",
+   "offset": "0x007EA4",
+   "ram": "0x800176A4",
+   "len": 17,
+   "ptrs": [
+    "0x007078"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "フェザーショット{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007EB8",
+   "offset": "0x007EB8",
+   "ram": "0x800176B8",
+   "len": 15,
+   "ptrs": [
+    "0x007068"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ウイングクロー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007EC8",
+   "offset": "0x007EC8",
+   "ram": "0x800176C8",
+   "len": 19,
+   "ptrs": [
+    "0x007058"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ライトニングコンボ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007EDC",
+   "offset": "0x007EDC",
+   "ram": "0x800176DC",
+   "len": 19,
+   "ptrs": [
+    "0x007048"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ウォーターシャフト{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007EF0",
+   "offset": "0x007EF0",
+   "ram": "0x800176F0",
+   "len": 15,
+   "ptrs": [
+    "0x007038"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "バスターフィン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007F00",
+   "offset": "0x007F00",
+   "ram": "0x80017700",
+   "len": 15,
+   "ptrs": [
+    "0x007028"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ウォータパンチ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007F10",
+   "offset": "0x007F10",
+   "ram": "0x80017710",
+   "len": 17,
+   "ptrs": [
+    "0x007018"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ニードルスパイク{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007F24",
+   "offset": "0x007F24",
+   "ram": "0x80017724",
+   "len": 11,
+   "ptrs": [
+    "0x007008"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "ハイキック{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007F30",
+   "offset": "0x007F30",
+   "ram": "0x80017730",
+   "len": 17,
+   "ptrs": [
+    "0x006FF8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "スピニングキック{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007F44",
+   "offset": "0x007F44",
+   "ram": "0x80017744",
+   "len": 17,
+   "ptrs": [
+    "0x006FE8"
+   ],
+   "code_refs": [],
+   "box": "attack_name",
+   "jp": "バイオクラッシュ{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "file": "DATA/MACRO/3/MEGA11A4.MSB",
+ "entries": [
+  {
+   "id": "MEGA11A4:0000",
+   "addr": "0x02C8",
+   "ins": 136,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} こ、こいつ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0001",
+   "addr": "0x0309",
+   "ins": 145,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ブレスオー！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0002",
+   "addr": "0x0400",
+   "ins": 196,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} ・・・データ収集完了・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0003",
+   "addr": "0x0442",
+   "ins": 201,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ち、やっかいな奴が残ってたぜ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0004",
+   "addr": "0x0477",
+   "ins": 205,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}・・モード・・サードレベルシフト・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0005",
+   "addr": "0x04B1",
+   "ins": 206,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・・データ転送完了{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0006",
+   "addr": "0x057F",
+   "ins": 246,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}データ収集、なんの・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0007",
+   "addr": "0x060E",
+   "ins": 268,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}エディお前あいつと同じロボットだろ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0008",
+   "addr": "0x0642",
+   "ins": 269,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "何かわかんねぇのかよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0009",
+   "addr": "0x0694",
+   "ins": 282,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}　・{br}　・{br}　・{pause}{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0010",
+   "addr": "0x06CA",
+   "ins": 284,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} だんまりかよ、ったく{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0011",
+   "addr": "0x0702",
+   "ins": 289,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ねぇ、バイドナーの最終目的って{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0012",
+   "addr": "0x0730",
+   "ins": 290,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まさか人類抹殺なわけ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0013",
+   "addr": "0x075C",
+   "ins": 295,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}確かにマリィは人類の敵だと言っていた{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0014",
+   "addr": "0x0791",
+   "ins": 296,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・だが、マシンナリー・マークで{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0015",
+   "addr": "0x07B8",
+   "ins": 297,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "人類を操っていた奴等がなぜそんなことを{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0016",
+   "addr": "0x0809",
+   "ins": 306,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ちょっとまてよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0017",
+   "addr": "0x0829",
+   "ins": 307,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "なんでルマが関係あるんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0018",
+   "addr": "0x0846",
+   "ins": 308,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 奴等アルマ復活が目的じゃないのかよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0019",
+   "addr": "0x089F",
+   "ins": 317,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} アルマ・・・俺達の知らない何かがある{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0020",
+   "addr": "0x08D3",
+   "ins": 319,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} なにかって{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0021",
+   "addr": "0x08EF",
+   "ins": 321,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0022",
+   "addr": "0x0919",
+   "ins": 326,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} とにかくユウキの妹さんが鍵だな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11A4:0023",
+   "addr": "0x0959",
+   "ins": 331,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマが・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

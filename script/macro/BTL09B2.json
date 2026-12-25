@@ -1,0 +1,345 @@
+{
+ "file": "DATA/MACRO/5/BTL09B2.MSB",
+ "entries": [
+  {
+   "id": "BTL09B2:0000",
+   "addr": "0x030D",
+   "ins": 135,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0001",
+   "addr": "0x040B",
+   "ins": 172,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0002",
+   "addr": "0x0411",
+   "ins": 173,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 ミンを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0003",
+   "addr": "0x042E",
+   "ins": 174,
+   "speaker": "敗北条件 ユウキかセイが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキかセイが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0004",
+   "addr": "0x0473",
+   "ins": 182,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}これ以上セイを攻撃できない！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0005",
+   "addr": "0x049F",
+   "ins": 183,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "セイが死んじゃう！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0006",
+   "addr": "0x04D6",
+   "ins": 190,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} しかし・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0007",
+   "addr": "0x04F2",
+   "ins": 192,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} お願い、これ以上セイを傷つけないで！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0008",
+   "addr": "0x0538",
+   "ins": 197,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・だけど{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0009",
+   "addr": "0x0556",
+   "ins": 199,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} お願いよ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0010",
+   "addr": "0x0574",
+   "ins": 201,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0011",
+   "addr": "0x058C",
+   "ins": 202,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "このままじゃ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0012",
+   "addr": "0x05C3",
+   "ins": 209,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}そうだ、セイは命令で動いてるだけ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0013",
+   "addr": "0x05F9",
+   "ins": 210,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命令している奴さえ倒せば{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0014",
+   "addr": "0x062C",
+   "ins": 216,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイは自分の意志で戦ってるんじゃないわ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0015",
+   "addr": "0x0662",
+   "ins": 217,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "命令している奴さえ倒せば{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0016",
+   "addr": "0x0680",
+   "ins": 219,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} だったら、まず奴を！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0017",
+   "addr": "0x06B8",
+   "ins": 224,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}なめてもらっては困るわね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0018",
+   "addr": "0x06E0",
+   "ins": 225,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "三軍将の名は伊達じゃないわよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0019",
+   "addr": "0x0744",
+   "ins": 243,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} さすが、伝説のバイオファイターね・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0020",
+   "addr": "0x0779",
+   "ins": 244,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}どうやら本来の姿に戻らないと{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0021",
+   "addr": "0x07A5",
+   "ins": 245,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ダメなようね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0022",
+   "addr": "0x07B6",
+   "ins": 246,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}本来の姿になると{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0023",
+   "addr": "0x07D6",
+   "ins": 247,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "美しい私が台無しなんだけど{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0024",
+   "addr": "0x07F5",
+   "ins": 248,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あなた達を倒さなくちゃいけないし{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0025",
+   "addr": "0x081A",
+   "ins": 249,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} ま、しょうがないわね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0026",
+   "addr": "0x083D",
+   "ins": 250,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} うわぁぁぁぁぁぁ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0027",
+   "addr": "0x08E0",
+   "ins": 282,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}久しぶりね・・・この姿になるのは・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0028",
+   "addr": "0x0916",
+   "ins": 283,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "来なさい、殺してあげる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0029",
+   "addr": "0x0996",
+   "ins": 307,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} セイ、お前・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0030",
+   "addr": "0x09F9",
+   "ins": 324,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0031",
+   "addr": "0x0A85",
+   "ins": 348,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 気をつけろ・・・奴は・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0032",
+   "addr": "0x0AF0",
+   "ins": 365,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} すまない・・・撤退する{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL09B2:0033",
+   "addr": "0x0B57",
+   "ins": 382,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} なぜ、セイ・・・そんな・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

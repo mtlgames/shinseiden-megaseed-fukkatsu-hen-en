@@ -1,0 +1,355 @@
+{
+ "file": "DATA/MACRO/MEGA02_4.MSB",
+ "entries": [
+  {
+   "id": "MEGA02_4:0000",
+   "addr": "0x0116",
+   "ins": 41,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}これでもくらいな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0001",
+   "addr": "0x0193",
+   "ins": 59,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}な、なに！！{br}そんな馬鹿な{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0002",
+   "addr": "0x01FD",
+   "ins": 71,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}どうした、もう終わりか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0003",
+   "addr": "0x023A",
+   "ins": 73,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}うるせぇ！！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0004",
+   "addr": "0x0262",
+   "ins": 74,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺はミューソルジャーで{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0005",
+   "addr": "0x027D",
+   "ins": 75,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "一番スピードがあるんだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0006",
+   "addr": "0x0308",
+   "ins": 99,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}な、なんて奴だ！{pause}化け物か、こいつ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0007",
+   "addr": "0x0348",
+   "ins": 101,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}お前のような奴に{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0008",
+   "addr": "0x037E",
+   "ins": 102,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "化け物呼ばわりされるとは、不愉快だな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0009",
+   "addr": "0x03A8",
+   "ins": 104,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}そんな{pause}そんな・・馬鹿な・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0010",
+   "addr": "0x03E3",
+   "ins": 105,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺達と同じ波長・・だと・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0011",
+   "addr": "0x0404",
+   "ins": 106,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・てめぇ、一体何者だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0012",
+   "addr": "0x0424",
+   "ins": 108,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}誰だっていいだろ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0013",
+   "addr": "0x045A",
+   "ins": 109,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それより、まだやるのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0014",
+   "addr": "0x0476",
+   "ins": 111,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}あたりまえだ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0015",
+   "addr": "0x04A0",
+   "ins": 112,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺様の四天王入りがかかってる！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0016",
+   "addr": "0x04C4",
+   "ins": 114,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} 仕事熱心な奴は、嫌われるぜ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0017",
+   "addr": "0x0504",
+   "ins": 116,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} うるさい！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0018",
+   "addr": "0x052A",
+   "ins": 118,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} 相手になってやるぞ、お犬様{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0019",
+   "addr": "0x058B",
+   "ins": 128,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}まちやがれ、てめぇ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0020",
+   "addr": "0x05BB",
+   "ins": 129,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺は狼だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0021",
+   "addr": "0x0649",
+   "ins": 160,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・くっ・・・か、身体が・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0022",
+   "addr": "0x0679",
+   "ins": 161,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・エディ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0023",
+   "addr": "0x06A1",
+   "ins": 166,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} ・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0024",
+   "addr": "0x0774",
+   "ins": 207,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・大丈夫かよ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0025",
+   "addr": "0x07BC",
+   "ins": 216,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} ・・・異常・・ナシ・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0026",
+   "addr": "0x07E4",
+   "ins": 218,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お前には・・・まだ聞きたいことが・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0027",
+   "addr": "0x081A",
+   "ins": 219,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・あるんだからな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0028",
+   "addr": "0x0834",
+   "ins": 221,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0029",
+   "addr": "0x085F",
+   "ins": 227,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・あいつ・・・誰だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0030",
+   "addr": "0x0885",
+   "ins": 229,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0031",
+   "addr": "0x08C9",
+   "ins": 239,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・くっ・・辛いな・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0032",
+   "addr": "0x08F0",
+   "ins": 240,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 体がバラバラになりそうな感じだ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0033",
+   "addr": "0x0970",
+   "ins": 260,
+   "speaker": "怪しい声",
+   "box": "dialogue",
+   "jp": "{color:0E}怪しい声{color:0F}{nl} ほほほほ、それは都合がよくってよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_4:0034",
+   "addr": "0x09C9",
+   "ins": 269,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} だ、誰だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

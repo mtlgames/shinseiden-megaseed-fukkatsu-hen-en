@@ -1,0 +1,815 @@
+{
+ "file": "DATA/MACRO/2/MEGA05_4.MSB",
+ "entries": [
+  {
+   "id": "MEGA05_4:0000",
+   "addr": "0x01F9",
+   "ins": 84,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ミユ大丈夫か、どうして奴等に？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0001",
+   "addr": "0x023C",
+   "ins": 89,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}ユウキ君達がいなくなってから{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0002",
+   "addr": "0x0268",
+   "ins": 90,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "私、イン石の落ちた所へ通ってたの・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0003",
+   "addr": "0x0293",
+   "ins": 91,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}そしたらあの人たちが現れて・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0004",
+   "addr": "0x02C3",
+   "ins": 92,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ユウキ君のことを言ってたから・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0005",
+   "addr": "0x0300",
+   "ins": 98,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} なぜそんなことを！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0006",
+   "addr": "0x0363",
+   "ins": 113,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}なぜって・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0007",
+   "addr": "0x03C5",
+   "ins": 127,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "だってわたし・・・わたし・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0008",
+   "addr": "0x043C",
+   "ins": 147,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} まぁ、ルマちゃんじゃなくて残念だったな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0009",
+   "addr": "0x0484",
+   "ins": 152,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} ルマちゃんってやっぱり、そうなのね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0010",
+   "addr": "0x04ED",
+   "ins": 164,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} なにか知ってるのか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0011",
+   "addr": "0x0513",
+   "ins": 166,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}ごめんなさい、直接は逢えなかったけど{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0012",
+   "addr": "0x0547",
+   "ins": 167,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あの人達が話をしているのは聞いたわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0013",
+   "addr": "0x0582",
+   "ins": 173,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} あいつらなんて言ってた！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0014",
+   "addr": "0x05AC",
+   "ins": 175,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}メガシードの適性はある{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0015",
+   "addr": "0x05D2",
+   "ins": 176,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あとは投与の準備をするだけだ・・・とか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0016",
+   "addr": "0x0657",
+   "ins": 197,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}奴等ルマになにをするつもりなんだ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0017",
+   "addr": "0x068B",
+   "ins": 198,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・ぐずぐずしてる時間はないな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0018",
+   "addr": "0x070C",
+   "ins": 220,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}再会の挨拶はそれぐらいでいいだろう{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0019",
+   "addr": "0x073E",
+   "ins": 221,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "悪いがミユさん・・・でしたっけ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0020",
+   "addr": "0x0787",
+   "ins": 230,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} ええ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0021",
+   "addr": "0x079B",
+   "ins": 232,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 我々と一緒に来てもらいますか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0022",
+   "addr": "0x07DA",
+   "ins": 238,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}それって・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0023",
+   "addr": "0x0812",
+   "ins": 243,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ユウキ君と一緒にってことですか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0024",
+   "addr": "0x0836",
+   "ins": 245,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} まぁ・・・そういうことになりますね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0025",
+   "addr": "0x0868",
+   "ins": 247,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} わかりました、ご一緒させてください{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0026",
+   "addr": "0x08DF",
+   "ins": 263,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}おい、ユイ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0027",
+   "addr": "0x08F9",
+   "ins": 264,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "彼女をアサルト・コマンダーに乗せてくれ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0028",
+   "addr": "0x096F",
+   "ins": 280,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ええ、わかったわ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0029",
+   "addr": "0x098F",
+   "ins": 281,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "じゃ、こっちよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0030",
+   "addr": "0x09B5",
+   "ins": 286,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} はい{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0031",
+   "addr": "0x0A68",
+   "ins": 322,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ゼグ、ちょっといいかな{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0032",
+   "addr": "0x0A91",
+   "ins": 323,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "なんで彼女を本部に？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0033",
+   "addr": "0x0AD0",
+   "ins": 332,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} そ、それはだな・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0034",
+   "addr": "0x0B2B",
+   "ins": 344,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}また奴等にねらわれるかもしれないし・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0035",
+   "addr": "0x0B61",
+   "ins": 345,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "放って置くわけにはいかないからな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0036",
+   "addr": "0x0B87",
+   "ins": 347,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0037",
+   "addr": "0x0BB6",
+   "ins": 353,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 戻るぞ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0038",
+   "addr": "0x0D4C",
+   "ins": 434,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} お前の幼なじみのことなんだが・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0039",
+   "addr": "0x0D90",
+   "ins": 439,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ミユがなにか？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0040",
+   "addr": "0x0DD5",
+   "ins": 448,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ああ、そのミユって子のことなんだが{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0041",
+   "addr": "0x0E07",
+   "ins": 450,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} なにか問題でも？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0042",
+   "addr": "0x0E29",
+   "ins": 452,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}俺達ジーンと接触した以上・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0043",
+   "addr": "0x0E57",
+   "ins": 453,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前と同じように・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0044",
+   "addr": "0x0E74",
+   "ins": 454,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "上層部が素直に彼女を帰すとは思えん{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0045",
+   "addr": "0x0E9C",
+   "ins": 456,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} それって、どういうこと{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0046",
+   "addr": "0x0ED7",
+   "ins": 462,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ジーンは超国家間の秘密組織なんだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0047",
+   "addr": "0x0F07",
+   "ins": 463,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "最悪の場合記憶を操作されて・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0048",
+   "addr": "0x0F47",
+   "ins": 471,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} そのことでしたら、心配ないです{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0049",
+   "addr": "0x0FAD",
+   "ins": 484,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ミユ！お前、聞いていたのかよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0050",
+   "addr": "0x0FDD",
+   "ins": 486,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}私のことでしたら心配無用です{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0051",
+   "addr": "0x105B",
+   "ins": 503,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "私もここに置いて下さい{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0052",
+   "addr": "0x1077",
+   "ins": 505,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい、お前自分が何言ってるのか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0053",
+   "addr": "0x10A7",
+   "ins": 506,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わかってるのか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0054",
+   "addr": "0x10BD",
+   "ins": 508,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} ええ、わかってるわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0055",
+   "addr": "0x10F1",
+   "ins": 513,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} しかしだなぁ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0056",
+   "addr": "0x1152",
+   "ins": 528,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} 彼女がいいなら本部としては問題はない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0057",
+   "addr": "0x119A",
+   "ins": 533,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} マリィ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0058",
+   "addr": "0x122A",
+   "ins": 558,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} バイドナーはまた彼女をねらってくる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0059",
+   "addr": "0x125E",
+   "ins": 560,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} だけど・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0060",
+   "addr": "0x1282",
+   "ins": 562,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}外よりも本部にいた方が安全だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0061",
+   "addr": "0x12B0",
+   "ins": 563,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}それに、ユウキも彼女がいると{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0062",
+   "addr": "0x12DE",
+   "ins": 564,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "何かと安心するだろ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0063",
+   "addr": "0x1309",
+   "ins": 570,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な、な、何言ってんだ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0064",
+   "addr": "0x1356",
+   "ins": 579,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "別に、俺は・・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0065",
+   "addr": "0x1386",
+   "ins": 584,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} ありがとうございます{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0066",
+   "addr": "0x13BD",
+   "ins": 590,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい、ミユ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0067",
+   "addr": "0x13DB",
+   "ins": 591,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前、おじさんやおばさん心配しないのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0068",
+   "addr": "0x141A",
+   "ins": 597,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} 父さんも母さんも・・あの人達に・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0069",
+   "addr": "0x1499",
+   "ins": 614,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} まさか奴らに！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0070",
+   "addr": "0x14B9",
+   "ins": 616,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} ・・・・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0071",
+   "addr": "0x14EE",
+   "ins": 622,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} そうか・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0072",
+   "addr": "0x175D",
+   "ins": 750,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}ねぇ、ユウキ君{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0073",
+   "addr": "0x177B",
+   "ins": 751,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あのマリィさんて言う人素敵な人よね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0074",
+   "addr": "0x17ED",
+   "ins": 767,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ああ、奇麗な人だよな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0075",
+   "addr": "0x1838",
+   "ins": 776,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}私は、素敵な人って言っただけで{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0076",
+   "addr": "0x1866",
+   "ins": 777,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奇麗な人とは言ってないけど{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0077",
+   "addr": "0x1899",
+   "ins": 783,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} え・・・そうだっけ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0078",
+   "addr": "0x18D0",
+   "ins": 789,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}もう！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0079",
+   "addr": "0x18FA",
+   "ins": 794,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・これからよろしくね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA05_4:0080",
+   "addr": "0x192B",
+   "ins": 800,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ああ{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

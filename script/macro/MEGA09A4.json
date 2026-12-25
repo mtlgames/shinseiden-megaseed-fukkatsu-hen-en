@@ -1,0 +1,385 @@
+{
+ "file": "DATA/MACRO/2/MEGA09A4.MSB",
+ "entries": [
+  {
+   "id": "MEGA09A4:0000",
+   "addr": "0x01C9",
+   "ins": 73,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} さすがだぜ・・・バイオファイター・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0001",
+   "addr": "0x0226",
+   "ins": 82,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} おい、ルマは！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0002",
+   "addr": "0x0246",
+   "ins": 84,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}約束だったな・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0003",
+   "addr": "0x026A",
+   "ins": 85,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いいだろう、教えてやる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0004",
+   "addr": "0x0299",
+   "ins": 91,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0005",
+   "addr": "0x02B7",
+   "ins": 93,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}・・・俺達はずっと探し求めていた{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0006",
+   "addr": "0x02E9",
+   "ins": 94,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "遺伝子に耐えられる素体を・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0007",
+   "addr": "0x0332",
+   "ins": 103,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 耐えられる、何を！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0008",
+   "addr": "0x0369",
+   "ins": 109,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}いいか、おめぇはなぜ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0009",
+   "addr": "0x038F",
+   "ins": 110,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイオファイターになったと思う{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0010",
+   "addr": "0x03C6",
+   "ins": 116,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 俺はなりたくてなったんじゃない！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0011",
+   "addr": "0x03F8",
+   "ins": 118,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}ふっ・・なにも・・知らない奴だな{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0012",
+   "addr": "0x043E",
+   "ins": 123,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前ら兄弟はな・・特別な遺伝・・情報を{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0013",
+   "addr": "0x047C",
+   "ins": 128,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・だから・バイオファイターに・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0014",
+   "addr": "0x04B7",
+   "ins": 134,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0015",
+   "addr": "0x04E8",
+   "ins": 140,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}俺達は・・それを・・ずっと探していた{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0016",
+   "addr": "0x051F",
+   "ins": 141,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前の妹は{pause}・・・の融合が{pause}・・成功して{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0017",
+   "addr": "0x05A2",
+   "ins": 164,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}グフッ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0018",
+   "addr": "0x05BC",
+   "ins": 165,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ウガァァァァァァ！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0019",
+   "addr": "0x0638",
+   "ins": 188,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}セイ{color:0F}{nl} 誰だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0020",
+   "addr": "0x06DC",
+   "ins": 221,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}おしゃべりな奴は嫌いだね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0021",
+   "addr": "0x071A",
+   "ins": 227,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まったくだらしない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0022",
+   "addr": "0x0757",
+   "ins": 236,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} リグナ！お前が！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0023",
+   "addr": "0x078C",
+   "ins": 242,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}覚えておいでバイオファイター{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0024",
+   "addr": "0x07CE",
+   "ins": 248,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "この借りは必ずかえすからね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0025",
+   "addr": "0x0870",
+   "ins": 280,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ルマ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0026",
+   "addr": "0x08DC",
+   "ins": 296,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 見て、本部が！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0027",
+   "addr": "0x0962",
+   "ins": 320,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} みんなは無事なのか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0028",
+   "addr": "0x0A01",
+   "ins": 348,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} セイ、マリィとミユちゃんは！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0029",
+   "addr": "0x0A3F",
+   "ins": 353,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ・・・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0030",
+   "addr": "0x0AB0",
+   "ins": 374,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマがルマが奴等の手に・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0031",
+   "addr": "0x0B21",
+   "ins": 391,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}キカンが最後に言った言葉が気になるな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0032",
+   "addr": "0x0B55",
+   "ins": 392,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "融合が成功って{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0033",
+   "addr": "0x0B7B",
+   "ins": 397,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 融合？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0034",
+   "addr": "0x0BC2",
+   "ins": 411,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}それは俺たちにはわからん・・・が{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0035",
+   "addr": "0x0BF2",
+   "ins": 412,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "時間がないことだけは確かだな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0036",
+   "addr": "0x0C78",
+   "ins": 437,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}くそぉぉぉぉぉ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA09A4:0037",
+   "addr": "0x0C9A",
+   "ins": 438,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "待っていろよ、必ずお前を助けるからな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

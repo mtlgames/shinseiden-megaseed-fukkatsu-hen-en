@@ -1,0 +1,215 @@
+{
+ "file": "DATA/MACRO/4/BTL02_2.MSB",
+ "entries": [
+  {
+   "id": "BTL02_2:0000",
+   "addr": "0x0189",
+   "ins": 65,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0001",
+   "addr": "0x02FD",
+   "ins": 124,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0002",
+   "addr": "0x0303",
+   "ins": 125,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 クロイツフェルトを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0003",
+   "addr": "0x032C",
+   "ins": 126,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0004",
+   "addr": "0x0552",
+   "ins": 221,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} これで最後だ、バイオファイター！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0005",
+   "addr": "0x0601",
+   "ins": 246,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}く・・・{pause}お・・{pause}俺は・・{br}{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0006",
+   "addr": "0x062C",
+   "ins": 247,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ルマを・・・{pause}助けるまでは{pause}死ねないんだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0007",
+   "addr": "0x06A9",
+   "ins": 264,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} な、なに！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0008",
+   "addr": "0x07C8",
+   "ins": 325,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}形態変化！すごい！{pause}すごいわ！{br}{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0009",
+   "addr": "0x07F6",
+   "ins": 326,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "これがバイオファイターの力！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0010",
+   "addr": "0x0869",
+   "ins": 342,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}くっ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0011",
+   "addr": "0x088F",
+   "ins": 343,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ハ、ハッタリだ！今度こそ、死ね！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0012",
+   "addr": "0x08DA",
+   "ins": 352,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}な、なに！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0013",
+   "addr": "0x0900",
+   "ins": 353,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺様のスピードについてこられるってのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0014",
+   "addr": "0x0959",
+   "ins": 363,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} な、なに！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0015",
+   "addr": "0x0991",
+   "ins": 368,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}やはり、新しい能力が発現したようね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0016",
+   "addr": "0x09C3",
+   "ins": 369,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "なんとしても捕らえるのよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0017",
+   "addr": "0x0A94",
+   "ins": 408,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} お、俺の、四天王入りが・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0018",
+   "addr": "0x0B30",
+   "ins": 432,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ル、ルマ・・・待ってろ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0019",
+   "addr": "0x0B9F",
+   "ins": 449,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL02_2:0020",
+   "addr": "0x0C2B",
+   "ins": 473,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} すまない、力になれなくて・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

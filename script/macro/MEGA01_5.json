@@ -1,0 +1,1345 @@
+{
+ "file": "DATA/MACRO/MEGA01_5.MSB",
+ "entries": [
+  {
+   "id": "MEGA01_5:0000",
+   "addr": "0x00F8",
+   "ins": 40,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ・・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0001",
+   "addr": "0x011B",
+   "ins": 41,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} どうしてこんなことに！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0002",
+   "addr": "0x0184",
+   "ins": 56,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お、お前！{br}{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0003",
+   "addr": "0x01D9",
+   "ins": 68,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "おい、どういうことだ、説明しろ！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0004",
+   "addr": "0x0200",
+   "ins": 69,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺の体はどうなった！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0005",
+   "addr": "0x0226",
+   "ins": 70,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ルマはどこに！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0006",
+   "addr": "0x024E",
+   "ins": 75,
+   "speaker": "ロボット",
+   "box": "dialogue",
+   "jp": "{color:0E}ロボット{color:0F}{nl} {indent}・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0007",
+   "addr": "0x029A",
+   "ins": 86,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}メガシード、発動確認{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0008",
+   "addr": "0x02C3",
+   "ins": 87,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0009",
+   "addr": "0x02EC",
+   "ins": 95,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイオファイター登録・・Ｎｏ.１３{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0010",
+   "addr": "0x0313",
+   "ins": 97,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お、お前！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0011",
+   "addr": "0x0330",
+   "ins": 98,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "言え、俺に何をした！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0012",
+   "addr": "0x0476",
+   "ins": 164,
+   "speaker": "ロボット",
+   "box": "dialogue",
+   "jp": "{color:0E}ロボット{color:0F}{nl} {indent}・・我ガ名ハ、エディ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0013",
+   "addr": "0x049F",
+   "ins": 165,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}オ前ハ 完全ナル生命体 ニ　再生サレ{br}バイオファイター ニナッタ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0014",
+   "addr": "0x04FD",
+   "ins": 170,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}バ、バイオファイター・・・{br}な、なにを言ってる{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0015",
+   "addr": "0x053C",
+   "ins": 171,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "冗談だろ・・・元に戻せよ、な！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0016",
+   "addr": "0x0560",
+   "ins": 173,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0017",
+   "addr": "0x057F",
+   "ins": 174,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0018",
+   "addr": "0x059D",
+   "ins": 176,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい、どういうことだよ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0019",
+   "addr": "0x05C7",
+   "ins": 177,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺の体はどうなったんだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0020",
+   "addr": "0x05E5",
+   "ins": 179,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0021",
+   "addr": "0x0604",
+   "ins": 180,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0022",
+   "addr": "0x0634",
+   "ins": 185,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}こ、こんなことってあるかよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0023",
+   "addr": "0x0660",
+   "ins": 186,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺がなにをしたっていうんだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0024",
+   "addr": "0x0682",
+   "ins": 188,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0025",
+   "addr": "0x06A1",
+   "ins": 189,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0026",
+   "addr": "0x06BF",
+   "ins": 191,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 元に戻る方法はないのかよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0027",
+   "addr": "0x06EB",
+   "ins": 193,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0028",
+   "addr": "0x070A",
+   "ins": 194,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0029",
+   "addr": "0x07FB",
+   "ins": 242,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}小僧、変身を解いたのか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0030",
+   "addr": "0x0827",
+   "ins": 243,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まずいね・・・覚醒しつつある{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0031",
+   "addr": "0x085B",
+   "ins": 248,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}てめぇは！{br}ルマをどこにやった化け物！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0032",
+   "addr": "0x0895",
+   "ins": 250,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}私の名はヴァリオラ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0033",
+   "addr": "0x08BD",
+   "ins": 251,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "化け物だなんて、失礼なボウヤだね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0034",
+   "addr": "0x08E3",
+   "ins": 253,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}うるせぇ！化け物の名前なんて聞いてねぇ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0035",
+   "addr": "0x0940",
+   "ins": 261,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ルマを、妹を返せ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0036",
+   "addr": "0x0958",
+   "ins": 263,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}うるさい奴だね、黙りな！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0037",
+   "addr": "0x0987",
+   "ins": 264,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "我らの脅威となる前に殺してあげるよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0038",
+   "addr": "0x09D4",
+   "ins": 273,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} ランドベクター！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0039",
+   "addr": "0x0A72",
+   "ins": 300,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ル・・ルマ・・・一体・・・なにが{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0040",
+   "addr": "0x0AA3",
+   "ins": 301,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・俺はルマを探していて・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0041",
+   "addr": "0x0B25",
+   "ins": 319,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お、お前は・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0042",
+   "addr": "0x0B47",
+   "ins": 320,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{pause}じゃ、あの怪物は・・・・！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0043",
+   "addr": "0x0B7A",
+   "ins": 325,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な！何だ、この手！！{br}{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0044",
+   "addr": "0x0BA1",
+   "ins": 326,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "手が・・・{pause}足が{pause}、俺の体はどうなった！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0045",
+   "addr": "0x0BDF",
+   "ins": 331,
+   "speaker": "ロボット",
+   "box": "dialogue",
+   "jp": "{color:0E}ロボット{color:0F}{nl} {indent}・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0046",
+   "addr": "0x0C00",
+   "ins": 332,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0047",
+   "addr": "0x0C1E",
+   "ins": 334,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}いったい何が{pause}、俺が、俺じゃない！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0048",
+   "addr": "0x0C7F",
+   "ins": 346,
+   "speaker": "ロボット",
+   "box": "dialogue",
+   "jp": "{color:0E}ロボット{color:0F}{nl} {indent}メガシード、発動確認{br}・{br}・{br}・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0049",
+   "addr": "0x0CD1",
+   "ins": 355,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイオファイター登録{br}・{br}・{br}Ｎｏ.１３{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0050",
+   "addr": "0x0D20",
+   "ins": 364,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}お、お前！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0051",
+   "addr": "0x0D3D",
+   "ins": 365,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そうだ、俺に何をした！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0052",
+   "addr": "0x0D5B",
+   "ins": 367,
+   "speaker": "ロボット",
+   "box": "dialogue",
+   "jp": "{color:0E}ロボット{color:0F}{nl} {indent}・・我ガ名ハ、エディ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0053",
+   "addr": "0x0D84",
+   "ins": 368,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・{br}・{br}オ前ハ 完全ナル生命体 ニ　再生サレ{br}バイオファイター ニナッタ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0054",
+   "addr": "0x0DCC",
+   "ins": 370,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}バ、バイオファイター・・・{br}な、なにを言ってる{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0055",
+   "addr": "0x0E0B",
+   "ins": 371,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "冗談だろ・・・元に戻せよ、な！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0056",
+   "addr": "0x0E2F",
+   "ins": 373,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0057",
+   "addr": "0x0E4E",
+   "ins": 374,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0058",
+   "addr": "0x0E6C",
+   "ins": 376,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい、なんとかしろ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0059",
+   "addr": "0x0E92",
+   "ins": 377,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺の体はどうなったんだよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0060",
+   "addr": "0x0EB2",
+   "ins": 379,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0061",
+   "addr": "0x0ED1",
+   "ins": 380,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0062",
+   "addr": "0x0EEF",
+   "ins": 382,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}こ、こんなことってあるかよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0063",
+   "addr": "0x0F1B",
+   "ins": 383,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺がなにをしたっていうんだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0064",
+   "addr": "0x0F3D",
+   "ins": 385,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0065",
+   "addr": "0x0F5C",
+   "ins": 386,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0066",
+   "addr": "0x0F7A",
+   "ins": 388,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 元に戻る方法はないのかよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0067",
+   "addr": "0x0FA6",
+   "ins": 390,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0068",
+   "addr": "0x0FC5",
+   "ins": 391,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0069",
+   "addr": "0x0FE3",
+   "ins": 393,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}じゃ、俺はずっとこの姿のままなのか！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0070",
+   "addr": "0x1019",
+   "ins": 394,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "何か言えよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0071",
+   "addr": "0x102B",
+   "ins": 396,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・意識ヲ集中シ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0072",
+   "addr": "0x104F",
+   "ins": 397,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・{br}元ノ姿ヲ イメージセヨ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0073",
+   "addr": "0x106D",
+   "ins": 399,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} どうなるんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0074",
+   "addr": "0x108B",
+   "ins": 401,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0075",
+   "addr": "0x10AA",
+   "ins": 402,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0076",
+   "addr": "0x10C8",
+   "ins": 404,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ちっ、やればいいんだろ！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0077",
+   "addr": "0x1104",
+   "ins": 409,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{pause}やれば！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0078",
+   "addr": "0x1160",
+   "ins": 426,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・・戻った{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0079",
+   "addr": "0x1194",
+   "ins": 431,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・俺の手だ{pause}・・・俺の体だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0080",
+   "addr": "0x11B9",
+   "ins": 433,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0081",
+   "addr": "0x11D8",
+   "ins": 434,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0082",
+   "addr": "0x11F6",
+   "ins": 436,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そうだよ、これが俺だよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0083",
+   "addr": "0x121E",
+   "ins": 437,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "化け物なんかじゃなくて人間だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0084",
+   "addr": "0x1240",
+   "ins": 439,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0085",
+   "addr": "0x125F",
+   "ins": 440,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0086",
+   "addr": "0x1303",
+   "ins": 471,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}小僧、変身を解いたのか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0087",
+   "addr": "0x132F",
+   "ins": 472,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まずいね・・・覚醒しつつある{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0088",
+   "addr": "0x1389",
+   "ins": 485,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ば、化け物！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0089",
+   "addr": "0x13CC",
+   "ins": 494,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}失礼なボウヤだね、私の名はヴァリオラ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0090",
+   "addr": "0x1406",
+   "ins": 495,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今度こそ息の根を止めてあげるよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0091",
+   "addr": "0x143C",
+   "ins": 500,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そうか・・・思い出した{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0092",
+   "addr": "0x1489",
+   "ins": 508,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前がルマを・・・妹を返せ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0093",
+   "addr": "0x14D0",
+   "ins": 517,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}うるさい奴だね、黙りな！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0094",
+   "addr": "0x14FE",
+   "ins": 518,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "我らの脅威となる前に殺してあげるよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0095",
+   "addr": "0x154B",
+   "ins": 527,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} ランドベクター！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0096",
+   "addr": "0x169C",
+   "ins": 591,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}変身を解いたのはミスだね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0097",
+   "addr": "0x16CA",
+   "ins": 592,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いいざまだ、このままなぶり殺してやりな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0098",
+   "addr": "0x1723",
+   "ins": 604,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}変身拒否反応{br}・{br}確認{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0099",
+   "addr": "0x174A",
+   "ins": 605,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "生命維持{br}・{br}・{br}危険{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0100",
+   "addr": "0x176A",
+   "ins": 608,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "変身ノ必要性{br}・{br}・{br}有リ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0101",
+   "addr": "0x1799",
+   "ins": 613,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な・・・なに言ってんだよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0102",
+   "addr": "0x17C3",
+   "ins": 614,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "変身だと・・・俺は・・・人間だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0103",
+   "addr": "0x17FB",
+   "ins": 619,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}ふははは、どうした{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0104",
+   "addr": "0x1823",
+   "ins": 620,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "遠慮することない、変身してみな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0105",
+   "addr": "0x185C",
+   "ins": 626,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}うるせぇ・・・言ったはずだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0106",
+   "addr": "0x1888",
+   "ins": 627,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺は・・・{pause}俺は{pause}人間なんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0107",
+   "addr": "0x18A7",
+   "ins": 628,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} お前ら・・化け物と一緒に・・すんな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0108",
+   "addr": "0x18DB",
+   "ins": 630,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}口が減らないボウヤだね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0109",
+   "addr": "0x1907",
+   "ins": 631,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まぁいい、伝説なんてこんなものさ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0110",
+   "addr": "0x192C",
+   "ins": 632,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} とどめを刺して、娘を連れ帰るよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0111",
+   "addr": "0x19C8",
+   "ins": 656,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・ルマ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0112",
+   "addr": "0x19FD",
+   "ins": 661,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "やっぱり・・こいつらが・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0113",
+   "addr": "0x1A2F",
+   "ins": 666,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}ふ、たいしたことなかったね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0114",
+   "addr": "0x1A5F",
+   "ins": 667,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まぁ、あの娘は利用価値がありそうだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0115",
+   "addr": "0x1A87",
+   "ins": 669,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ゆ・・・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0116",
+   "addr": "0x1AC5",
+   "ins": 678,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゆるさねぇ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0117",
+   "addr": "0x1ADB",
+   "ins": 680,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}変身しないお前が{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0118",
+   "addr": "0x1B01",
+   "ins": 681,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "何を言っても無駄なんだよ、あきらめな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0119",
+   "addr": "0x1B44",
+   "ins": 688,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}強制変身モードへシフト{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0120",
+   "addr": "0x1B6C",
+   "ins": 689,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "変身対象者・・・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0121",
+   "addr": "0x1BB5",
+   "ins": 701,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "キーワード確認{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0122",
+   "addr": "0x1C10",
+   "ins": 719,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} なにするつもり！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0123",
+   "addr": "0x1CC1",
+   "ins": 750,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} イーデンゴー！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0124",
+   "addr": "0x1DFC",
+   "ins": 811,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ヴァリオラ{color:0F}{nl} {indent}こいつ！変身したの！{br}{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0125",
+   "addr": "0x1E28",
+   "ins": 812,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まずいね、お前達ひくんだよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0126",
+   "addr": "0x1EF7",
+   "ins": 852,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ・・・・・{br}・・ル、ルマ、ドコニ・・・ルマ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0127",
+   "addr": "0x1F4B",
+   "ins": 857,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}黙りな！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0128",
+   "addr": "0x1F69",
+   "ins": 858,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "誰が教えるかい！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0129",
+   "addr": "0x201A",
+   "ins": 895,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}どうした、バイオファイター{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0130",
+   "addr": "0x204A",
+   "ins": 896,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "教えてほしければ、実力で来な{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0131",
+   "addr": "0x217C",
+   "ins": 955,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}お前が伝説どおりか確かめてやる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0132",
+   "addr": "0x21F7",
+   "ins": 972,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} グォォォォォ！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_5:0133",
+   "addr": "0x2241",
+   "ins": 982,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

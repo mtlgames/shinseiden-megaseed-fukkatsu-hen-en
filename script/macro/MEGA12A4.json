@@ -1,0 +1,155 @@
+{
+ "file": "DATA/MACRO/3/MEGA12A4.MSB",
+ "entries": [
+  {
+   "id": "MEGA12A4:0000",
+   "addr": "0x01EA",
+   "ins": 83,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}スデニ最終データ転送・・・完了シテイル{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0001",
+   "addr": "0x023A",
+   "ins": 89,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・無駄ダ・・オ前達ニ明日ハナイ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0002",
+   "addr": "0x025F",
+   "ins": 90,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・最後ノ審判ハ下サレタ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0003",
+   "addr": "0x02C7",
+   "ins": 106,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 黙れ！機械野郎{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0004",
+   "addr": "0x034E",
+   "ins": 133,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}奴はどこにデータを転送したんだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0005",
+   "addr": "0x037C",
+   "ins": 134,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それも何のデータを！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0006",
+   "addr": "0x03BB",
+   "ins": 143,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 確か・・アルマ・・奴に送ったのかも{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0007",
+   "addr": "0x0437",
+   "ins": 159,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマが居る場所に！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0008",
+   "addr": "0x046E",
+   "ins": 165,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ああ、かもしれん{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0009",
+   "addr": "0x048E",
+   "ins": 166,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "だが、場所は奴から引き出してある{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0010",
+   "addr": "0x04FE",
+   "ins": 182,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}態勢を立て直して{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0011",
+   "addr": "0x051E",
+   "ins": 183,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今度は俺達が奴等にお礼する番だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0012",
+   "addr": "0x0562",
+   "ins": 192,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ・・・やっとお前に会える{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0013",
+   "addr": "0x05B6",
+   "ins": 201,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}バイドナー！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A4:0014",
+   "addr": "0x05D4",
+   "ins": 202,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "絶対に許さねえからな！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

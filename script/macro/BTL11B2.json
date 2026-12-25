@@ -1,0 +1,265 @@
+{
+ "file": "DATA/MACRO/5/BTL11B2.MSB",
+ "entries": [
+  {
+   "id": "BTL11B2:0000",
+   "addr": "0x024F",
+   "ins": 100,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0001",
+   "addr": "0x033D",
+   "ins": 137,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0002",
+   "addr": "0x0343",
+   "ins": 138,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 １０ターン以内に{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0003",
+   "addr": "0x0366",
+   "ins": 139,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　　　　 ブレスオーを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0004",
+   "addr": "0x0384",
+   "ins": 140,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0005",
+   "addr": "0x03CF",
+   "ins": 151,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} 無駄ダ、モウスグ爆発スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0006",
+   "addr": "0x040F",
+   "ins": 156,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} うるせぇ！機械の分際で！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0007",
+   "addr": "0x0439",
+   "ins": 158,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}魔神メイザース様ガ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0008",
+   "addr": "0x0461",
+   "ins": 159,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "復活スレバ全テガ終ワル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0009",
+   "addr": "0x049C",
+   "ins": 166,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 魔神メイザース・・・どういうことだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0010",
+   "addr": "0x04F5",
+   "ins": 177,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} 時間がない、急いでくれ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0011",
+   "addr": "0x054A",
+   "ins": 188,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 世間話をしている時間はなさそうだな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0012",
+   "addr": "0x059B",
+   "ins": 195,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} さっさとこのおもちゃを壊しましょう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0013",
+   "addr": "0x05DF",
+   "ins": 200,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}戦闘プログラム開始{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0014",
+   "addr": "0x0607",
+   "ins": 201,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メガシード破壊プログラム起動{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0015",
+   "addr": "0x0673",
+   "ins": 222,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}もう時間がない！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0016",
+   "addr": "0x0695",
+   "ins": 223,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "早くブレスオーを倒してくれ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0017",
+   "addr": "0x0701",
+   "ins": 244,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}基地は完全に乗っ取られた{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0018",
+   "addr": "0x072B",
+   "ins": 245,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジーンは終わりだ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0019",
+   "addr": "0x076E",
+   "ins": 256,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}コントロールプロセス終了{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0020",
+   "addr": "0x079C",
+   "ins": 257,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "破壊プロセスに移行する{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0021",
+   "addr": "0x07B8",
+   "ins": 258,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "任務完了{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0022",
+   "addr": "0x083B",
+   "ins": 285,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ま、まだ・・・俺には・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0023",
+   "addr": "0x08A8",
+   "ins": 302,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0024",
+   "addr": "0x0911",
+   "ins": 319,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11B2:0025",
+   "addr": "0x0976",
+   "ins": 336,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 信じてる・・・絶対・・・勝つって・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

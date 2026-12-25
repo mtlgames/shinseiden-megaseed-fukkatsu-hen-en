@@ -1,0 +1,515 @@
+{
+ "file": "SLPS_009.25",
+ "entries": [
+  {
+   "id": "SLPS:0x00E6A4",
+   "offset": "0x00E6A4",
+   "ram": "0x8001DEA4",
+   "len": 9,
+   "ptrs": [
+    "0x0768B0"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "波紋１回{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E6B0",
+   "offset": "0x00E6B0",
+   "ram": "0x8001DEB0",
+   "len": 13,
+   "ptrs": [
+    "0x0768EC"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "Btl Map17-22{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E6C0",
+   "offset": "0x00E6C0",
+   "ram": "0x8001DEC0",
+   "len": 12,
+   "ptrs": [
+    "0x0768E8"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "Btl Map9-16{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E6CC",
+   "offset": "0x00E6CC",
+   "ram": "0x8001DECC",
+   "len": 11,
+   "ptrs": [
+    "0x0768E4"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "Btl Map1-8{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E6D8",
+   "offset": "0x00E6D8",
+   "ram": "0x8001DED8",
+   "len": 15,
+   "ptrs": [
+    "0x076924"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "evt07:崩壊後夜{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E6E8",
+   "offset": "0x00E6E8",
+   "ram": "0x8001DEE8",
+   "len": 17,
+   "ptrs": [
+    "0x076920"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "evt07:河原(夕方){end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E6FC",
+   "offset": "0x00E6FC",
+   "ram": "0x8001DEFC",
+   "len": 17,
+   "ptrs": [
+    "0x07691C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "evt06:基地破壊後{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E710",
+   "offset": "0x00E710",
+   "ram": "0x8001DF10",
+   "len": 11,
+   "ptrs": [
+    "0x076918"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "evt05:椅子{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E71C",
+   "offset": "0x00E71C",
+   "ram": "0x8001DF1C",
+   "len": 13,
+   "ptrs": [
+    "0x076914"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "evt04:研究室{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E72C",
+   "offset": "0x00E72C",
+   "ram": "0x8001DF2C",
+   "len": 13,
+   "ptrs": [
+    "0x076910"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "evt03:司令室{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E73C",
+   "offset": "0x00E73C",
+   "ram": "0x8001DF3C",
+   "len": 11,
+   "ptrs": [
+    "0x07690C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "evt02:病室{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E748",
+   "offset": "0x00E748",
+   "ram": "0x8001DF48",
+   "len": 11,
+   "ptrs": [
+    "0x076908"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "evt01:河原{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E754",
+   "offset": "0x00E754",
+   "ram": "0x8001DF54",
+   "len": 11,
+   "ptrs": [
+    "0x07695C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map08:基地{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E760",
+   "offset": "0x00E760",
+   "ram": "0x8001DF60",
+   "len": 13,
+   "ptrs": [
+    "0x076958"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map07:基地前{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E770",
+   "offset": "0x00E770",
+   "ram": "0x8001DF70",
+   "len": 13,
+   "ptrs": [
+    "0x076954"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map06:市街地{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E780",
+   "offset": "0x00E780",
+   "ram": "0x8001DF80",
+   "len": 13,
+   "ptrs": [
+    "0x076950"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map05:墜落後{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E790",
+   "offset": "0x00E790",
+   "ram": "0x8001DF90",
+   "len": 15,
+   "ptrs": [
+    "0x07694C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map04:工事現場{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E7A0",
+   "offset": "0x00E7A0",
+   "ram": "0x8001DFA0",
+   "len": 13,
+   "ptrs": [
+    "0x076948"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map03:訓練所{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E7B0",
+   "offset": "0x00E7B0",
+   "ram": "0x8001DFB0",
+   "len": 19,
+   "ptrs": [
+    "0x076944"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map02:アスレチック{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E7C4",
+   "offset": "0x00E7C4",
+   "ram": "0x8001DFC4",
+   "len": 15,
+   "ptrs": [
+    "0x076940"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map01:ボート前{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E7D4",
+   "offset": "0x00E7D4",
+   "ram": "0x8001DFD4",
+   "len": 21,
+   "ptrs": [
+    "0x076994"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map16:ボート前(夕方){end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E7EC",
+   "offset": "0x00E7EC",
+   "ram": "0x8001DFEC",
+   "len": 21,
+   "ptrs": [
+    "0x076990"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map15:工事現場その後{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E804",
+   "offset": "0x00E804",
+   "ram": "0x8001E004",
+   "len": 17,
+   "ptrs": [
+    "0x07698C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map14:バイ基地前{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E818",
+   "offset": "0x00E818",
+   "ram": "0x8001E018",
+   "len": 13,
+   "ptrs": [
+    "0x076988"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map13:端末面{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E828",
+   "offset": "0x00E828",
+   "ram": "0x8001E028",
+   "len": 15,
+   "ptrs": [
+    "0x076984"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map12:月面基地{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E838",
+   "offset": "0x00E838",
+   "ram": "0x8001E038",
+   "len": 21,
+   "ptrs": [
+    "0x076980"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map11:バイドナー本部{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E850",
+   "offset": "0x00E850",
+   "ram": "0x8001E050",
+   "len": 17,
+   "ptrs": [
+    "0x07697C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map10:ジーン本部{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E864",
+   "offset": "0x00E864",
+   "ram": "0x8001E064",
+   "len": 11,
+   "ptrs": [
+    "0x076978"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map09:ダム{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E870",
+   "offset": "0x00E870",
+   "ram": "0x8001E070",
+   "len": 19,
+   "ptrs": [
+    "0x0769C4"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map22:基地前: 夕方{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E884",
+   "offset": "0x00E884",
+   "ram": "0x8001E084",
+   "len": 17,
+   "ptrs": [
+    "0x0769C0"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map21:壊本部夕方{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E898",
+   "offset": "0x00E898",
+   "ram": "0x8001E098",
+   "len": 19,
+   "ptrs": [
+    "0x0769BC"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map20:工事現場夕方{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E8AC",
+   "offset": "0x00E8AC",
+   "ram": "0x8001E0AC",
+   "len": 21,
+   "ptrs": [
+    "0x0769B8"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map19:アスレチック夜{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E8C4",
+   "offset": "0x00E8C4",
+   "ram": "0x8001E0C4",
+   "len": 23,
+   "ptrs": [
+    "0x0769B4"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map18:アスレチック夕方{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E8DC",
+   "offset": "0x00E8DC",
+   "ram": "0x8001E0DC",
+   "len": 19,
+   "ptrs": [
+    "0x0769B0"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "map17:ボート前(夜){end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "file": "DATA/MACRO/4/BTL01_1.MSB",
+ "entries": [
+  {
+   "id": "BTL01_1:0000",
+   "addr": "0x02C3",
+   "ins": 128,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0001",
+   "addr": "0x0462",
+   "ins": 184,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0002",
+   "addr": "0x0468",
+   "ins": 185,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 ベクターを４体以上倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0003",
+   "addr": "0x0491",
+   "ins": 186,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0004",
+   "addr": "0x04F8",
+   "ins": 204,
+   "speaker": "ロボット",
+   "box": "dialogue",
+   "jp": "{color:0E}ロボット{color:0F}{nl} {indent}・・・対象ノ生命力低下・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0005",
+   "addr": "0x0528",
+   "ins": 205,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メガシード保存ニハ回復ガ有効・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0006",
+   "addr": "0x054F",
+   "ins": 206,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "優先オプションヲ{color:0A}ヒーリング{color:0F}ニ変更{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0007",
+   "addr": "0x05CF",
+   "ins": 229,
+   "speaker": "ロボット",
+   "box": "dialogue",
+   "jp": "{color:0E}ロボット{color:0F}{nl} {indent}・・・対象ノ精神力、急激ニ消耗・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0008",
+   "addr": "0x0607",
+   "ins": 230,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ＢＰノ消費ヲ抑エヨ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0009",
+   "addr": "0x0624",
+   "ins": 231,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ＢＰノ消費ヲ抑エヨ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0010",
+   "addr": "0x0684",
+   "ins": 249,
+   "speaker": "ロボット",
+   "box": "dialogue",
+   "jp": "{color:0E}ロボット{color:0F}{nl} {indent}・・・戦況分析・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0011",
+   "addr": "0x06AD",
+   "ins": 250,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "現状デハ攻勢ガ最適ト判断{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0012",
+   "addr": "0x06CA",
+   "ins": 251,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "必殺技ノ使用ヲ薦メル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0013",
+   "addr": "0x0748",
+   "ins": 275,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ど、どうして、俺が・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_1:0014",
+   "addr": "0x07B3",
+   "ins": 292,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

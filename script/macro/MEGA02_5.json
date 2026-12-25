@@ -1,0 +1,595 @@
+{
+ "file": "DATA/MACRO/MEGA02_5.MSB",
+ "entries": [
+  {
+   "id": "MEGA02_5:0000",
+   "addr": "0x010B",
+   "ins": 45,
+   "speaker": "怪しい声",
+   "box": "dialogue",
+   "jp": "{color:0E}怪しい声{color:0F}{nl} {indent}あたしはバイドナーの三軍将の一人{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0001",
+   "addr": "0x013F",
+   "ins": 46,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "Ｄｒ.ミン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0002",
+   "addr": "0x01B2",
+   "ins": 69,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "、以後お見知りおきを{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0003",
+   "addr": "0x0222",
+   "ins": 88,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0004",
+   "addr": "0x023A",
+   "ins": 93,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺に・・・なんのようだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0005",
+   "addr": "0x0262",
+   "ins": 94,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あいつと同じように俺を殺しに来たのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0006",
+   "addr": "0x028C",
+   "ins": 96,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}そうね、消すように言われてるけど{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0007",
+   "addr": "0x02BC",
+   "ins": 97,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サンプルとして保存してあげる！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0008",
+   "addr": "0x02E0",
+   "ins": 99,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ちっ・・・化け物の・・・仲間か・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0009",
+   "addr": "0x0316",
+   "ins": 101,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}ば、化け物ですって！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0010",
+   "addr": "0x033A",
+   "ins": 102,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あたしが創ったミューソルジャーを！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0011",
+   "addr": "0x0362",
+   "ins": 104,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・化け物だから・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0012",
+   "addr": "0x038C",
+   "ins": 105,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "化け物って言って、なにが悪いんだよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0013",
+   "addr": "0x03B6",
+   "ins": 107,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}ふん、強がったところで{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0014",
+   "addr": "0x03DC",
+   "ins": 108,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "弱っているお前になにが出来る{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0015",
+   "addr": "0x03FD",
+   "ins": 109,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "おとなしくサンプルにおなり！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0016",
+   "addr": "0x04B3",
+   "ins": 144,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} ミン様{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0017",
+   "addr": "0x04E7",
+   "ins": 149,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}おお、クロイツフェルト！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0018",
+   "addr": "0x050F",
+   "ins": 150,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "さっきの奴はどうしたの{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0019",
+   "addr": "0x052B",
+   "ins": 152,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}はぁ、あの野郎すばしっこくって{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0020",
+   "addr": "0x0565",
+   "ins": 153,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "途中まで俺が優勢だったんですが・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0021",
+   "addr": "0x058F",
+   "ins": 155,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}・・・まぁいいわ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0022",
+   "addr": "0x05AF",
+   "ins": 156,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まず、こいつを捕らえるのよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0023",
+   "addr": "0x05CF",
+   "ins": 158,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}し、しかし・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0024",
+   "addr": "0x05FB",
+   "ins": 159,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こいつには、消去命令が出ているのでは{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0025",
+   "addr": "0x0625",
+   "ins": 161,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}いいこと、何と言っても{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0026",
+   "addr": "0x064B",
+   "ins": 162,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メガシード発動に成功した貴重なサンプル{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0027",
+   "addr": "0x0676",
+   "ins": 163,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "捕らえて、あたしの研究室へ運ぶのよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0028",
+   "addr": "0x06A0",
+   "ins": 165,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} しかし・・・ミン様、それじゃあ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0029",
+   "addr": "0x06DA",
+   "ins": 167,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} あんた、このあたしに逆らうつもり！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0030",
+   "addr": "0x070C",
+   "ins": 169,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}い、いえ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0031",
+   "addr": "0x0730",
+   "ins": 170,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そんなつもりは・・・申し訳御座いません{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0032",
+   "addr": "0x075C",
+   "ins": 172,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} さぁ、捕獲するのよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0033",
+   "addr": "0x079A",
+   "ins": 180,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} わかりました！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0034",
+   "addr": "0x07F8",
+   "ins": 194,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・おい・・・{pause}エディ・・・{br}{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0035",
+   "addr": "0x0828",
+   "ins": 195,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・お前・・だけでも{pause}逃げろ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0036",
+   "addr": "0x0861",
+   "ins": 200,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0037",
+   "addr": "0x08D4",
+   "ins": 223,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・邪魔だって・・言ってるんだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0038",
+   "addr": "0x0918",
+   "ins": 228,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0039",
+   "addr": "0x0942",
+   "ins": 233,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}ほほほほほほほ、美しい友情ってやつ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0040",
+   "addr": "0x0974",
+   "ins": 234,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いいわ、お前達仲よくサンプルしてあげる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0041",
+   "addr": "0x0A13",
+   "ins": 258,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} おっと、俺を忘れないでくれよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0042",
+   "addr": "0x0AC5",
+   "ins": 282,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} て、てめぇは！邪魔するつもりか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0043",
+   "addr": "0x0B01",
+   "ins": 284,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}悪いな、俺も仕事熱心でね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0044",
+   "addr": "0x0B3F",
+   "ins": 285,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "だから嫌われるって言ったろ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0045",
+   "addr": "0x0B5F",
+   "ins": 287,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} ふざけた野郎だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0046",
+   "addr": "0x0BAB",
+   "ins": 296,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} ミン様、こいつも同じようにサンプルに？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0047",
+   "addr": "0x0BFF",
+   "ins": 301,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}こいつは・・・{pause}まさかね・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0048",
+   "addr": "0x0C3F",
+   "ins": 306,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}貴様がバイドナーのボスか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0049",
+   "addr": "0x0C7E",
+   "ins": 308,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}だったらどうなのよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0050",
+   "addr": "0x0CA1",
+   "ins": 310,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}悪いがちょっと俺に付き合ってもらおうか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0051",
+   "addr": "0x0CEE",
+   "ins": 312,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}デートの誘いにしては強引ね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0052",
+   "addr": "0x0D18",
+   "ins": 313,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "高くつくわよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0053",
+   "addr": "0x0D2A",
+   "ins": 315,
+   "speaker": "もう一人のバイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}もう一人のバイオファイター{color:0F}{nl} {indent}それはどうかな・・・試してみるか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0054",
+   "addr": "0x0E40",
+   "ins": 364,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} けっ、邪魔者は任せたぜ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0055",
+   "addr": "0x0EED",
+   "ins": 388,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}いいか、おめぇら散開しな！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0056",
+   "addr": "0x0F5D",
+   "ins": 401,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "おいしいところは俺がもらうからよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0057",
+   "addr": "0x1062",
+   "ins": 451,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} {indent}またせたな、これからが本番だ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA02_5:0058",
+   "addr": "0x109A",
+   "ins": 452,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "おとなしく消え去りな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

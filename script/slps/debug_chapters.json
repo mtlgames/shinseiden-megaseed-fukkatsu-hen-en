@@ -1,0 +1,380 @@
+{
+ "file": "SLPS_009.25",
+ "entries": [
+  {
+   "id": "SLPS:0x00ED54",
+   "offset": "0x00ED54",
+   "ram": "0x8001E554",
+   "len": 11,
+   "ptrs": [
+    "0x076C80"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "第１０AB話{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00ED60",
+   "offset": "0x00ED60",
+   "ram": "0x8001E560",
+   "len": 9,
+   "ptrs": [
+    "0x076C7C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "第９AB話{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00ED6C",
+   "offset": "0x00ED6C",
+   "ram": "0x8001E56C",
+   "len": 11,
+   "ptrs": [
+    "0x076C78"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "第７,８A話{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00ED78",
+   "offset": "0x00ED78",
+   "ram": "0x8001E578",
+   "len": 11,
+   "ptrs": [
+    "0x076C74"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "第５、６話{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00ED84",
+   "offset": "0x00ED84",
+   "ram": "0x8001E584",
+   "len": 11,
+   "ptrs": [
+    "0x076C94"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "第１３Ｂ話{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00ED90",
+   "offset": "0x00ED90",
+   "ram": "0x8001E590",
+   "len": 11,
+   "ptrs": [
+    "0x076C90"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "第１２Ｂ話{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00ED9C",
+   "offset": "0x00ED9C",
+   "ram": "0x8001E59C",
+   "len": 11,
+   "ptrs": [
+    "0x076C8C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "第12A13A話{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00EDA8",
+   "offset": "0x00EDA8",
+   "ram": "0x8001E5A8",
+   "len": 9,
+   "ptrs": [
+    "0x076C88"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "第11AB話{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00EDB4",
+   "offset": "0x00EDB4",
+   "ram": "0x8001E5B4",
+   "len": 10,
+   "ptrs": [
+    "0x076D34"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "EffectAll{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00EDC0",
+   "offset": "0x00EDC0",
+   "ram": "0x8001E5C0",
+   "len": 11,
+   "ptrs": [
+    "0x076D30"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "EffectTest{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00EDCC",
+   "offset": "0x00EDCC",
+   "ram": "0x8001E5CC",
+   "len": 11,
+   "ptrs": [
+    "0x076D2C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "Macro Test{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00EDD8",
+   "offset": "0x00EDD8",
+   "ram": "0x8001E5D8",
+   "len": 9,
+   "ptrs": [
+    "0x076D28"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "Map Test{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00EDE4",
+   "offset": "0x00EDE4",
+   "ram": "0x8001E5E4",
+   "len": 11,
+   "ptrs": [
+    "0x076D24"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "BattleTest{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00EDF0",
+   "offset": "0x00EDF0",
+   "ram": "0x8001E5F0",
+   "len": 9,
+   "ptrs": [
+    "0x076D4C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "３話前半{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00EDFC",
+   "offset": "0x00EDFC",
+   "ram": "0x8001E5FC",
+   "len": 9,
+   "ptrs": [
+    "0x076D48"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "２話後半{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00EE08",
+   "offset": "0x00EE08",
+   "ram": "0x8001E608",
+   "len": 9,
+   "ptrs": [
+    "0x076D44"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "２話前半{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00EE14",
+   "offset": "0x00EE14",
+   "ram": "0x8001E614",
+   "len": 9,
+   "ptrs": [
+    "0x076D40"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "１話後半{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00EE20",
+   "offset": "0x00EE20",
+   "ram": "0x8001E620",
+   "len": 9,
+   "ptrs": [
+    "0x076D3C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "１話前半{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090624",
+   "offset": "0x090624",
+   "ram": "0x8009FE24",
+   "len": 7,
+   "ptrs": [
+    "0x076C70"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "第４話{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x09062C",
+   "offset": "0x09062C",
+   "ram": "0x8009FE2C",
+   "len": 7,
+   "ptrs": [
+    "0x076C6C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "第３話{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090634",
+   "offset": "0x090634",
+   "ram": "0x8009FE34",
+   "len": 7,
+   "ptrs": [
+    "0x076C68"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "第２話{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x09063C",
+   "offset": "0x09063C",
+   "ram": "0x8009FE3C",
+   "len": 7,
+   "ptrs": [
+    "0x076C64"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "第１話{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090644",
+   "offset": "0x090644",
+   "ram": "0x8009FE44",
+   "len": 7,
+   "ptrs": [
+    "0x076C98"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "Ending{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x09064C",
+   "offset": "0x09064C",
+   "ram": "0x8009FE4C",
+   "len": 7,
+   "ptrs": [
+    "0x076CCC"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "11以降{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090654",
+   "offset": "0x090654",
+   "ram": "0x8009FE54",
+   "len": 6,
+   "ptrs": [
+    "0x076CC8"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "1..10{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  }
+ ]
+}

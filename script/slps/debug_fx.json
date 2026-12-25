@@ -1,0 +1,712 @@
+{
+ "file": "SLPS_009.25",
+ "entries": [
+  {
+   "id": "SLPS:0x00E42C",
+   "offset": "0x00E42C",
+   "ram": "0x8001DC2C",
+   "len": 9,
+   "ptrs": [
+    "0x07677C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "爆発(大){end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E438",
+   "offset": "0x00E438",
+   "ram": "0x8001DC38",
+   "len": 9,
+   "ptrs": [
+    "0x076778"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "爆発(中){end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E444",
+   "offset": "0x00E444",
+   "ram": "0x8001DC44",
+   "len": 9,
+   "ptrs": [
+    "0x076774"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "爆発(小){end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E450",
+   "offset": "0x00E450",
+   "ram": "0x8001DC50",
+   "len": 9,
+   "ptrs": [
+    "0x076770"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "弾着(下){end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E45C",
+   "offset": "0x00E45C",
+   "ram": "0x8001DC5C",
+   "len": 9,
+   "ptrs": [
+    "0x07676C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "弾着(大){end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E468",
+   "offset": "0x00E468",
+   "ram": "0x8001DC68",
+   "len": 9,
+   "ptrs": [
+    "0x076768"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "黄色落雷{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E474",
+   "offset": "0x00E474",
+   "ram": "0x8001DC74",
+   "len": 9,
+   "ptrs": [
+    "0x076764"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "暗ドーム{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E480",
+   "offset": "0x00E480",
+   "ram": "0x8001DC80",
+   "len": 11,
+   "ptrs": [
+    "0x076760"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "暗赤ドーム{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E48C",
+   "offset": "0x00E48C",
+   "ram": "0x8001DC8C",
+   "len": 9,
+   "ptrs": [
+    "0x0767A0"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "死んだ時{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E498",
+   "offset": "0x00E498",
+   "ram": "0x8001DC98",
+   "len": 15,
+   "ptrs": [
+    "0x07679C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "星沢山回転上昇{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E4A8",
+   "offset": "0x00E4A8",
+   "ram": "0x8001DCA8",
+   "len": 17,
+   "ptrs": [
+    "0x076798"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "赤青緑ボディ上昇{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E4BC",
+   "offset": "0x00E4BC",
+   "ram": "0x8001DCBC",
+   "len": 15,
+   "ptrs": [
+    "0x076794"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "光の粒が集まる{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E4CC",
+   "offset": "0x00E4CC",
+   "ram": "0x8001DCCC",
+   "len": 15,
+   "ptrs": [
+    "0x076790"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "黄光輪が広がる{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E4DC",
+   "offset": "0x00E4DC",
+   "ram": "0x8001DCDC",
+   "len": 15,
+   "ptrs": [
+    "0x07678C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "赤光輪が広がる{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E4EC",
+   "offset": "0x00E4EC",
+   "ram": "0x8001DCEC",
+   "len": 15,
+   "ptrs": [
+    "0x076788"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "白光輪が広がる{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E4FC",
+   "offset": "0x00E4FC",
+   "ram": "0x8001DCFC",
+   "len": 13,
+   "ptrs": [
+    "0x076784"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "手榴弾の爆発{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E50C",
+   "offset": "0x00E50C",
+   "ram": "0x8001DD0C",
+   "len": 15,
+   "ptrs": [
+    "0x0767C4"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "希薄な光球明暗{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E51C",
+   "offset": "0x00E51C",
+   "ram": "0x8001DD1C",
+   "len": 11,
+   "ptrs": [
+    "0x0767C0"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "光のドーム{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E528",
+   "offset": "0x00E528",
+   "ram": "0x8001DD28",
+   "len": 15,
+   "ptrs": [
+    "0x0767BC"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "尾引星沢山拡散{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E538",
+   "offset": "0x00E538",
+   "ram": "0x8001DD38",
+   "len": 15,
+   "ptrs": [
+    "0x0767B8"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "尾引星沢山集合{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E548",
+   "offset": "0x00E548",
+   "ram": "0x8001DD48",
+   "len": 15,
+   "ptrs": [
+    "0x0767B4"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "星が沢山離れる{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E558",
+   "offset": "0x00E558",
+   "ram": "0x8001DD58",
+   "len": 15,
+   "ptrs": [
+    "0x0767B0"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "星が沢山集まる{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E568",
+   "offset": "0x00E568",
+   "ram": "0x8001DD68",
+   "len": 13,
+   "ptrs": [
+    "0x0767A8"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "光の輪広がる{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E578",
+   "offset": "0x00E578",
+   "ram": "0x8001DD78",
+   "len": 9,
+   "ptrs": [
+    "0x0767E8"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "スコープ{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E584",
+   "offset": "0x00E584",
+   "ram": "0x8001DD84",
+   "len": 11,
+   "ptrs": [
+    "0x0767E4"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "風が集まる{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E590",
+   "offset": "0x00E590",
+   "ram": "0x8001DD90",
+   "len": 11,
+   "ptrs": [
+    "0x0767E0"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "風が広がる{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E59C",
+   "offset": "0x00E59C",
+   "ram": "0x8001DD9C",
+   "len": 13,
+   "ptrs": [
+    "0x0767DC"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "ねじれビーム{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E5AC",
+   "offset": "0x00E5AC",
+   "ram": "0x8001DDAC",
+   "len": 13,
+   "ptrs": [
+    "0x0767D8"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "七色のビーム{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E5BC",
+   "offset": "0x00E5BC",
+   "ram": "0x8001DDBC",
+   "len": 17,
+   "ptrs": [
+    "0x0767D4"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "青希薄な光球暗明{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E5D0",
+   "offset": "0x00E5D0",
+   "ram": "0x8001DDD0",
+   "len": 17,
+   "ptrs": [
+    "0x0767D0"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "広希薄な光球暗明{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E5E4",
+   "offset": "0x00E5E4",
+   "ram": "0x8001DDE4",
+   "len": 16,
+   "ptrs": [
+    "0x076808"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "メイザース触手7{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E5F4",
+   "offset": "0x00E5F4",
+   "ram": "0x8001DDF4",
+   "len": 16,
+   "ptrs": [
+    "0x076804"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "メイザース触手6{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E604",
+   "offset": "0x00E604",
+   "ram": "0x8001DE04",
+   "len": 16,
+   "ptrs": [
+    "0x076800"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "メイザース触手5{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E614",
+   "offset": "0x00E614",
+   "ram": "0x8001DE14",
+   "len": 16,
+   "ptrs": [
+    "0x0767FC"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "メイザース触手4{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E624",
+   "offset": "0x00E624",
+   "ram": "0x8001DE24",
+   "len": 16,
+   "ptrs": [
+    "0x0767F8"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "メイザース触手3{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E634",
+   "offset": "0x00E634",
+   "ram": "0x8001DE34",
+   "len": 16,
+   "ptrs": [
+    "0x0767F4"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "メイザース触手2{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x00E644",
+   "offset": "0x00E644",
+   "ram": "0x8001DE44",
+   "len": 16,
+   "ptrs": [
+    "0x0767F0"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "メイザース触手1{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x0905B4",
+   "offset": "0x0905B4",
+   "ram": "0x8009FDB4",
+   "len": 7,
+   "ptrs": [
+    "0x0767AC"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "超音波{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x0905BC",
+   "offset": "0x0905BC",
+   "ram": "0x8009FDBC",
+   "len": 5,
+   "ptrs": [
+    "0x0767CC",
+    "0x0768A8"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "地震{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x0905C4",
+   "offset": "0x0905C4",
+   "ram": "0x8009FDC4",
+   "len": 7,
+   "ptrs": [
+    "0x076884"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "効果#5{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x0905CC",
+   "offset": "0x0905CC",
+   "ram": "0x8009FDCC",
+   "len": 7,
+   "ptrs": [
+    "0x076880"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "効果#4{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x0905D4",
+   "offset": "0x0905D4",
+   "ram": "0x8009FDD4",
+   "len": 7,
+   "ptrs": [
+    "0x07687C"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "効果#3{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x0905DC",
+   "offset": "0x0905DC",
+   "ram": "0x8009FDDC",
+   "len": 7,
+   "ptrs": [
+    "0x076878"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "効果#2{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x0905E4",
+   "offset": "0x0905E4",
+   "ram": "0x8009FDE4",
+   "len": 7,
+   "ptrs": [
+    "0x076874",
+    "0x090604"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "効果#1{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x0905F4",
+   "offset": "0x0905F4",
+   "ram": "0x8009FDF4",
+   "len": 5,
+   "ptrs": [
+    "0x0768AC"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "波紋{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x0905FC",
+   "offset": "0x0905FC",
+   "ram": "0x8009FDFC",
+   "len": 3,
+   "ptrs": [
+    "0x0768A4"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "光{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090600",
+   "offset": "0x090600",
+   "ram": "0x8009FE00",
+   "len": 3,
+   "ptrs": [
+    "0x0768A0"
+   ],
+   "code_refs": [],
+   "box": "debug_list",
+   "jp": "水{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  }
+ ]
+}

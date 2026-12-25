@@ -1,0 +1,625 @@
+{
+ "file": "DATA/MACRO/2/MEGA07_1.MSB",
+ "entries": [
+  {
+   "id": "MEGA07_1:0000",
+   "addr": "0x0131",
+   "ins": 50,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}ＢＥＷＳＳで反応が強いのは{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0001",
+   "addr": "0x015B",
+   "ins": 51,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "この辺りらしいが・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0002",
+   "addr": "0x01B1",
+   "ins": 63,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今のところは、何もなさそうだな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0003",
+   "addr": "0x01E7",
+   "ins": 68,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ユイそっちはどうなんだ？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0004",
+   "addr": "0x0221",
+   "ins": 73,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0005",
+   "addr": "0x0262",
+   "ins": 82,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}おい、ユイ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0006",
+   "addr": "0x027C",
+   "ins": 83,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "何むくれてる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0007",
+   "addr": "0x02B3",
+   "ins": 92,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 別にむくれてなんかないわ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0008",
+   "addr": "0x02DD",
+   "ins": 94,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 怒ってるじゃないか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0009",
+   "addr": "0x02FF",
+   "ins": 96,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}別に怒ってなんかいないわよ・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0010",
+   "addr": "0x0355",
+   "ins": 104,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "たださぁ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0011",
+   "addr": "0x036F",
+   "ins": 106,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ただ、何だよ？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0012",
+   "addr": "0x03B2",
+   "ins": 115,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}せっかく二人っきりで{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0013",
+   "addr": "0x03D6",
+   "ins": 116,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "観光地に来ているんだしー・・・・・{br}{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0014",
+   "addr": "0x0411",
+   "ins": 121,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "もう少しさぁー・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0015",
+   "addr": "0x0469",
+   "ins": 134,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} おい、あれを見てみろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0016",
+   "addr": "0x06E3",
+   "ins": 259,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}こちら、ユイ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0017",
+   "addr": "0x06FF",
+   "ins": 260,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "本部応答願います{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0018",
+   "addr": "0x0763",
+   "ins": 275,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}こちらジーン本部{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0019",
+   "addr": "0x0783",
+   "ins": 276,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "なんだユイ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0020",
+   "addr": "0x0792",
+   "ins": 277,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "もっと二人でゆっくりしてればいいのに{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0021",
+   "addr": "0x07F3",
+   "ins": 288,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}もう、冗談言っている場合じゃないわ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0022",
+   "addr": "0x0825",
+   "ins": 289,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイドナーを発見したのよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0023",
+   "addr": "0x0881",
+   "ins": 301,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}なに！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0024",
+   "addr": "0x08BE",
+   "ins": 310,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリィ、バイドナーが現れました！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0025",
+   "addr": "0x091C",
+   "ins": 323,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} 二人はそこで待機させて{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0026",
+   "addr": "0x09C2",
+   "ins": 350,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}ゼグ、ユウキ出撃！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0027",
+   "addr": "0x0A57",
+   "ins": 374,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}はい、わかりました{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0028",
+   "addr": "0x0A8D",
+   "ins": 379,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "行くぞ、ユウキ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0029",
+   "addr": "0x0ACF",
+   "ins": 390,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ああ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0030",
+   "addr": "0x0EE1",
+   "ins": 598,
+   "speaker": "ミューソルジャー",
+   "box": "dialogue",
+   "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}これが成功すれば我々の思うがままだ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0031",
+   "addr": "0x0F20",
+   "ins": 599,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "おい、準備は出来たか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0032",
+   "addr": "0x0F4C",
+   "ins": 604,
+   "speaker": "シーベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}シーベクター{color:0F}{nl} はい、セット完了しました{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0033",
+   "addr": "0x0F7C",
+   "ins": 606,
+   "speaker": "ミューソルジャー",
+   "box": "dialogue",
+   "jp": "{color:0E}ミューソルジャー{color:0F}{nl} よし、実験を始めろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0034",
+   "addr": "0x0FBF",
+   "ins": 612,
+   "speaker": "シーベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}シーベクター{color:0F}{nl} はっ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0035",
+   "addr": "0x10F2",
+   "ins": 674,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} もうセイ、ゼグ達が来るまで待てないの！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0036",
+   "addr": "0x115F",
+   "ins": 686,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}ああ、待てないね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0037",
+   "addr": "0x117F",
+   "ins": 687,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "敵を見過ごして後悔したくないからな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0038",
+   "addr": "0x1225",
+   "ins": 715,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} あ、セイ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0039",
+   "addr": "0x123E",
+   "ins": 716,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あ～あ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0040",
+   "addr": "0x1254",
+   "ins": 717,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "何だかユウキみたいになってきたわね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0041",
+   "addr": "0x133D",
+   "ins": 762,
+   "speaker": "ミューソルジャー",
+   "box": "dialogue",
+   "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}き、貴様{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0042",
+   "addr": "0x1361",
+   "ins": 763,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "また我らの邪魔をするつもりか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0043",
+   "addr": "0x1397",
+   "ins": 768,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}悪く思うな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0044",
+   "addr": "0x13B1",
+   "ins": 769,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "仕事なんでね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0045",
+   "addr": "0x13C3",
+   "ins": 771,
+   "speaker": "ミューソルジャー",
+   "box": "dialogue",
+   "jp": "{color:0E}ミューソルジャー{color:0F}{nl} クっ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0046",
+   "addr": "0x13EF",
+   "ins": 773,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} あきらめろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0047",
+   "addr": "0x140B",
+   "ins": 775,
+   "speaker": "ミューソルジャー",
+   "box": "dialogue",
+   "jp": "{color:0E}ミューソルジャー{color:0F}{nl} {indent}見たところ貴様一人{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0048",
+   "addr": "0x1439",
+   "ins": 776,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "この人数が相手で無茶をする奴{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0049",
+   "addr": "0x145B",
+   "ins": 778,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}俺だってバイオファイターなんだぜ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0050",
+   "addr": "0x148B",
+   "ins": 779,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "人数の差はハンデにしておいてやるよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0051",
+   "addr": "0x14EB",
+   "ins": 792,
+   "speaker": "ランドベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}ランドベクター{color:0F}{nl} ハ、ハンターン様！どうします！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0052",
+   "addr": "0x1523",
+   "ins": 794,
+   "speaker": "ハンターン",
+   "box": "dialogue",
+   "jp": "{color:0E}ハンターン{color:0F}{nl} 落ち着け！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0053",
+   "addr": "0x1569",
+   "ins": 804,
+   "speaker": "ランドベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}ランドベクター{color:0F}{nl} し、しかし！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0054",
+   "addr": "0x1591",
+   "ins": 806,
+   "speaker": "ハンターン",
+   "box": "dialogue",
+   "jp": "{color:0E}ハンターン{color:0F}{nl} {indent}ミン様は奴が本物のバイオファイター{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0055",
+   "addr": "0x15C9",
+   "ins": 807,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ではないとおっしゃった！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0056",
+   "addr": "0x15E6",
+   "ins": 808,
+   "speaker": "ハンターン",
+   "box": "dialogue",
+   "jp": "{color:0E}ハンターン{color:0F}{nl} ならば、我々で倒せる！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0057",
+   "addr": "0x1626",
+   "ins": 813,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} な、何だって！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0058",
+   "addr": "0x167B",
+   "ins": 825,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}いい加減なことを言って{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0059",
+   "addr": "0x16A1",
+   "ins": 826,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "動揺させても無駄だ！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0060",
+   "addr": "0x16BD",
+   "ins": 828,
+   "speaker": "ハンターン",
+   "box": "dialogue",
+   "jp": "{color:0E}ハンターン{color:0F}{nl} 嘘かどうか、戦ってみればわかる！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_1:0061",
+   "addr": "0x16F5",
+   "ins": 830,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 俺はバイオファイターだ！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

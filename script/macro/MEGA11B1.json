@@ -1,0 +1,325 @@
+{
+ "file": "DATA/MACRO/3/MEGA11B1.MSB",
+ "entries": [
+  {
+   "id": "MEGA11B1:0000",
+   "addr": "0x01B2",
+   "ins": 75,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} セイは{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0001",
+   "addr": "0x01DC",
+   "ins": 80,
+   "speaker": "スタッフ",
+   "box": "dialogue",
+   "jp": "{color:0E}スタッフ{color:0F}{nl} {indent}駄目ですね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0002",
+   "addr": "0x01FA",
+   "ins": 81,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "唯一つ救いなのは脳波ぐらいで{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0003",
+   "addr": "0x021B",
+   "ins": 82,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "これじゃ死んでいるのと変わりないです{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0004",
+   "addr": "0x0244",
+   "ins": 83,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} わかった・・・ありがとう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0005",
+   "addr": "0x02FB",
+   "ins": 115,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そう・・・セイ・・・あなたが・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0006",
+   "addr": "0x0343",
+   "ins": 121,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}マリィ{color:0F}{nl} {indent}許してほしい・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0007",
+   "addr": "0x0368",
+   "ins": 122,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "最後まで名乗れなかったことを・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0008",
+   "addr": "0x0427",
+   "ins": 157,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユイ{color:0F}{nl} マリィ！？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0009",
+   "addr": "0x0467",
+   "ins": 166,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} ユイか・・どうした・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0010",
+   "addr": "0x04EF",
+   "ins": 187,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユイ{color:0F}{nl} あ、あたしは・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0011",
+   "addr": "0x0513",
+   "ins": 190,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}マリィ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0012",
+   "addr": "0x063C",
+   "ins": 248,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あ、待ってください{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0013",
+   "addr": "0x0672",
+   "ins": 254,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "すみませんでした・・・叩いたりして{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0014",
+   "addr": "0x06AD",
+   "ins": 260,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}マリィ{color:0F}{nl} {indent}気にするな・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0015",
+   "addr": "0x06D0",
+   "ins": 261,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それより側にいてやれ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0016",
+   "addr": "0x06FE",
+   "ins": 268,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユイ{color:0F}{nl} はい{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0017",
+   "addr": "0x099B",
+   "ins": 401,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} どうなんです、セイは！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0018",
+   "addr": "0x09FF",
+   "ins": 415,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・残念だが・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0019",
+   "addr": "0x0A25",
+   "ins": 417,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0020",
+   "addr": "0x0A4F",
+   "ins": 422,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}嘘だろ？{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0021",
+   "addr": "0x0A69",
+   "ins": 423,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あいつが死ぬなんて・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0022",
+   "addr": "0x0A9A",
+   "ins": 428,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "死んじまったら終わりじゃないかよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0023",
+   "addr": "0x0AE7",
+   "ins": 437,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ・・・ユウキ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0024",
+   "addr": "0x0B15",
+   "ins": 442,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あいつはそんな弱い奴じゃない・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0025",
+   "addr": "0x0B49",
+   "ins": 443,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あいつが死ぬなんて・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0026",
+   "addr": "0x0CA4",
+   "ins": 508,
+   "speaker": "オペレーター",
+   "box": "dialogue",
+   "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}バイドナーらしき敵本部へ接近中{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0027",
+   "addr": "0x0CDA",
+   "ins": 509,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "総員第１種戦闘体制{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0028",
+   "addr": "0x0DA1",
+   "ins": 546,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}どうした！バイドナーか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0029",
+   "addr": "0x0E6D",
+   "ins": 580,
+   "speaker": "オペレーター",
+   "box": "dialogue",
+   "jp": "{color:0E}オペレーター{color:0F}{nl} ミューソルジャー反応ではありません{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0030",
+   "addr": "0x0EA6",
+   "ins": 581,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}確認を急げ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA11B1:0031",
+   "addr": "0x0EEA",
+   "ins": 590,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジーン特殊部隊出動！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

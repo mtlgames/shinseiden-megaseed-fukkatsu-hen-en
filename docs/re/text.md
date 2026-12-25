@@ -9,12 +9,12 @@
 - ASCII 0x20-0x7F is drawn as is, half width (6 px); full width is 12 px; lines are 16 px apart. **Verified (emu)**:
   English lines drawn in the dialogue box with no code change. The box holds 40 half-width columns and 4 rows, the name
   line included.
-- Half-width kana 0xA1+ use one byte. Disassembly.
+- Half-width kana 0xA1+ use one byte. Used once in `MEGA13A2@0x13AF` (`ﾏｼﾝ` = `CF BC DD`). Disassembly + phase 4 audit.
 
 ## Control codes
 | Code | Meaning | State |
 |---|---|---|
-| `01 xx` | colour: `0E` yellow (names), `0F` white | verified (emu) |
+| `01 xx` | colour: `0E` yellow (names), `0F` white, `0A` (used once in `BTL01_1@0x54F`) | verified (emu) for 0E/0F |
 | `02 lo hi` | wait that many frames | verified (emu) |
 | `03` | wait for the button | disassembly |
 | `04` | wait for the button, then clear the box | verified (emu) |

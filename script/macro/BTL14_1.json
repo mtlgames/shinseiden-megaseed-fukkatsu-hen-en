@@ -1,0 +1,75 @@
+{
+ "file": "DATA/MACRO/5/BTL14_1.MSB",
+ "entries": [
+  {
+   "id": "BTL14_1:0000",
+   "addr": "0x01E2",
+   "ins": 78,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_1:0001",
+   "addr": "0x0256",
+   "ins": 97,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_1:0002",
+   "addr": "0x025C",
+   "ins": 98,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 ブレスオーを全て倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_1:0003",
+   "addr": "0x0283",
+   "ins": 99,
+   "speaker": "敗北条件 全滅した場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 全滅した場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_1:0004",
+   "addr": "0x02F2",
+   "ins": 118,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 力になれなくて・・ごめん{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_1:0005",
+   "addr": "0x035B",
+   "ins": 135,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_1:0006",
+   "addr": "0x03C0",
+   "ins": 152,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 信じてる・・・絶対・・・勝つって・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

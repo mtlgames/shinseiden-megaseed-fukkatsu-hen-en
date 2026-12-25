@@ -4,26 +4,40 @@
 No code overlays seen. `tools/re_dis.py` writes the annotated listing to `work/re/slps.dis`.
 
 ## Text ranges (file offsets)
-Found by scanning for Shift-JIS and by reference; strings of 2-3 characters may be missing, so phase 4 must also walk the
-pointer tables. Verified only in that they decode; which screen shows each is a **guess** until the marker build.
+Audited in phase 4 by scanning Shift-JIS, pointer tables, `$gp`-relative accesses, and code `lui`/`addiu` refs;
+every entry is extracted in `script/slps/*.json` and proven referenced by at least one pointer slot or code instruction.
+Which screen shows each is still a **guess** until the marker build (phase 5).
 
 | Offsets | Text |
 |---|---|
-| 0x2800-0x2E20 | "%s: loading in the foreground" (looks like a debug message), weapon stats line, マシンスーツ |
-| 0x69F0-0x6A2C | options |
-| 0x6A94-0x6D1C | battle and map messages |
-| 0x7808-0x7F44 | attack names |
-| 0x7F58-0x805C | unit names |
-| 0x8BD8 | Meysarth's game-over line |
-| 0x8C44-0x8D00 | title and save menu |
-| 0x8D00-0x8F1C, 0xE468-0xEE20 | debug menus and lists |
-| 0x739E0, 0x73CB4, 0x73D24, 0x76384-0x765FC, 0x77268-0x77340 | menu and memory-card messages |
-| 0x7706B | save title 神聖伝メガシード (shown by the console's card manager) |
-| 0x90468 | ＯＮ |
+| 0x02800-0x02832 | "%sをフォアグラウンドで読み込み中" (debug loader message) |
+| 0x02DF4-0x02E18 | " 攻撃力 %3d  消費BP %2d", マシンスーツ |
+| 0x069F0-0x06A34 | options labels (モノラル, ステレオ, リスタート, カーソル, 音声切替, 文字速度) |
+| 0x06A94-0x06D29 | battle, macro-error, and map-info messages (0x06C28-0x06C3B is 5 code pointers) |
+| 0x07808-0x07810 | `--------` placeholder |
+| 0x07814-0x07F54 | attack names |
+| 0x07F58-0x0806A | unit names |
+| 0x08BD8-0x08C21 | Meysarth's game-over line |
+| 0x08C44-0x08C71 | title menu (ニューゲーム, データロード, コンティニュー) |
+| 0x08CB8-0x08CFC | save/load menu labels (0x08CC4 copied inline via `lwl`/`lwr` at 800447A0) |
+| 0x08D00-0x08EC6, 0x0E42C-0x0E653, 0x0E6A4-0x0E8EE, 0x0ED54-0x0EE28 | leftover debug menus and lists |
+| 0x739E0-0x739F6 | " 攻撃力 000  消費BP 00" template |
+| 0x73CB4-0x73CC0, 0x73D24-0x73D32 | confirm prompts (ターン終了？, 終了しますか？) |
+| 0x76384-0x763D4, 0x76420-0x7655E, 0x77268-0x7736A | save prompts and memory-card messages |
+| 0x765FC-0x7660F | `         HP      BP` status header |
+| 0x7706C-0x7707C | save title 神聖伝メガシード (after `SC\x11\x01` at 0x77068; copied as 0x200-byte header) |
+| 0x8F9FC-0x8FA70 | `.sdata`: battle commands (終了..移動) and unit forms (素体..究極) |
+| 0x90258-0x9029C, 0x902AC-0x902B8 | `.sdata`: options values and yes/no |
+| 0x902D0-0x9039F | `.sdata`: effect types, character names (未定義..ユウキ), movement types (空陸, 空, 水, 陸) |
+| 0x903E4-0x9043C | `.sdata`: yes/no, 後半/前半, short save/room labels (0x90410/0x90418 copied inline via `lw`/`lh`/`lb` at 80044920/80044940) |
+| 0x90450-0x904A0, 0x905B4-0x90602, 0x90624-0x90659 | `.sdata`: debug labels, ＯＮ/ＯＦＦ, effect names, short chapter labels |
 
 ## Pointers
 Plain 32-bit RAM addresses, either in tables (0x8C44 from file 0x7634C, 0x8D00 from 0x76594, 0xEDE4 from 0x76D24, 0x6AB0
-from 0x73D04) or built in code with `lui`/`addiu`. The code-built ones are commented in `work/re/slps.dis`. Disassembly.
+from 0x73D04, 0x8F9FC from 0x739C8, 0x90384 from 0x75A34, etc.) or built in code with `lui`/`addiu`. Every entry's
+pointer slots and code refs are recorded in `script/slps/*.json`. Four strings use inline word copies (`lwl`/`lwr` or
+`lw`/`lh`/`lb`) rather than string pointers: 0x08CC4, 0x7706C (header block from 0x77068), 0x90410, 0x90418.
+Note: `0x0EE95` is the kinsoku line-break table (`。，．ー－）」`), not text. `0x7E8AF` is non-text bytes in library data.
 
 ## Free space
 - **Not free:** 80010000-80012000. It is 8 KB of zeros in the file, but it is the save-data buffer (80043D28, 80044304 and

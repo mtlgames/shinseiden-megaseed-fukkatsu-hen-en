@@ -1,0 +1,245 @@
+{
+ "file": "SLPS_009.25",
+ "entries": [
+  {
+   "id": "SLPS:0x090304",
+   "offset": "0x090304",
+   "ram": "0x8009FB04",
+   "len": 7,
+   "ptrs": [
+    "0x006FC8",
+    "0x007598",
+    "0x075A30"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "未定義{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x09030C",
+   "offset": "0x09030C",
+   "ram": "0x8009FB0C",
+   "len": 7,
+   "ptrs": [
+    "0x075AE0"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "一般人{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090314",
+   "offset": "0x090314",
+   "ram": "0x8009FB14",
+   "len": 5,
+   "ptrs": [
+    "0x075AA4"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "レオ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x09031C",
+   "offset": "0x09031C",
+   "ram": "0x8009FB1C",
+   "len": 7,
+   "ptrs": [
+    "0x075A9C"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "マシン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090324",
+   "offset": "0x090324",
+   "ram": "0x8009FB24",
+   "len": 7,
+   "ptrs": [
+    "0x075A90"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "アルボ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x09032C",
+   "offset": "0x09032C",
+   "ram": "0x8009FB2C",
+   "len": 7,
+   "ptrs": [
+    "0x075A70"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "アルマ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090334",
+   "offset": "0x090334",
+   "ram": "0x8009FB34",
+   "len": 7,
+   "ptrs": [
+    "0x075A6C"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "リグナ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x09033C",
+   "offset": "0x09033C",
+   "ram": "0x8009FB3C",
+   "len": 5,
+   "ptrs": [
+    "0x075A68"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "ミン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090344",
+   "offset": "0x090344",
+   "ram": "0x8009FB44",
+   "len": 7,
+   "ptrs": [
+    "0x075A64"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "キカン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x09034C",
+   "offset": "0x09034C",
+   "ram": "0x8009FB4C",
+   "len": 7,
+   "ptrs": [
+    "0x075A54"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "マリィ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090354",
+   "offset": "0x090354",
+   "ram": "0x8009FB54",
+   "len": 5,
+   "ptrs": [
+    "0x075A50"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "ミユ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x09035C",
+   "offset": "0x09035C",
+   "ram": "0x8009FB5C",
+   "len": 5,
+   "ptrs": [
+    "0x075A4C"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "ルマ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090364",
+   "offset": "0x090364",
+   "ram": "0x8009FB64",
+   "len": 7,
+   "ptrs": [
+    "0x075A44"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "エディ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x09036C",
+   "offset": "0x09036C",
+   "ram": "0x8009FB6C",
+   "len": 5,
+   "ptrs": [
+    "0x075A40"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "ユイ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090374",
+   "offset": "0x090374",
+   "ram": "0x8009FB74",
+   "len": 5,
+   "ptrs": [
+    "0x075A3C"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "ゼグ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x09037C",
+   "offset": "0x09037C",
+   "ram": "0x8009FB7C",
+   "len": 5,
+   "ptrs": [
+    "0x075A38"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "セイ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090384",
+   "offset": "0x090384",
+   "ram": "0x8009FB84",
+   "len": 7,
+   "ptrs": [
+    "0x075A34"
+   ],
+   "code_refs": [],
+   "box": "char_name",
+   "jp": "ユウキ{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

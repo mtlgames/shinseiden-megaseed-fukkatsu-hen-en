@@ -1,0 +1,435 @@
+{
+ "file": "DATA/MACRO/3/MEGA12A1.MSB",
+ "entries": [
+  {
+   "id": "MEGA12A1:0000",
+   "addr": "0x0285",
+   "ins": 113,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}教えてください{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0001",
+   "addr": "0x02A3",
+   "ins": 114,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴等なにが目的なんですか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0002",
+   "addr": "0x030B",
+   "ins": 130,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} 前にも言ったはずだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0003",
+   "addr": "0x0341",
+   "ins": 135,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}バイドナーが人類に{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0004",
+   "addr": "0x0363",
+   "ins": 136,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マシンナリー・マークを埋め込んで{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0005",
+   "addr": "0x0388",
+   "ins": 137,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "操ろうとしているって{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0006",
+   "addr": "0x03DA",
+   "ins": 149,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "しかし、マシンナリー・マークは既に！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0007",
+   "addr": "0x0429",
+   "ins": 158,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いいか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0008",
+   "addr": "0x0441",
+   "ins": 159,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "我々ジーンの使命はバイドナーを倒し{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0009",
+   "addr": "0x0468",
+   "ins": 160,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "魔神の刻印を抹消すること{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0010",
+   "addr": "0x0498",
+   "ins": 165,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} それ以外に何もない！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0011",
+   "addr": "0x04F5",
+   "ins": 177,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} しかし！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0012",
+   "addr": "0x0532",
+   "ins": 186,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}三軍将を倒した今、奴等も必死になって{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0013",
+   "addr": "0x0568",
+   "ins": 187,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こちらを潰しに来る{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0014",
+   "addr": "0x0580",
+   "ins": 188,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "余計なことは考えず戦いに専念しろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0015",
+   "addr": "0x06CC",
+   "ins": 252,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} マリィ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0016",
+   "addr": "0x0748",
+   "ins": 274,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ったく、いつも大人って奴は{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0017",
+   "addr": "0x0774",
+   "ins": 275,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "都合が悪くなるとこれだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0018",
+   "addr": "0x07ED",
+   "ins": 295,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}しかたがない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0019",
+   "addr": "0x0809",
+   "ins": 296,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今はマリィの言ったように戦うしかないな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0020",
+   "addr": "0x086C",
+   "ins": 308,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ああ、奴等も黙っちゃいないだろう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0021",
+   "addr": "0x093C",
+   "ins": 346,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} これ以上黙って彼らに戦わせるなんて！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0022",
+   "addr": "0x0974",
+   "ins": 348,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}何を言っている{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0023",
+   "addr": "0x0992",
+   "ins": 349,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}三軍将が倒れた今{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0024",
+   "addr": "0x09B2",
+   "ins": 350,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴等の持ち駒はなくなった{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0025",
+   "addr": "0x09F7",
+   "ins": 359,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} しかし！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0026",
+   "addr": "0x0A13",
+   "ins": 361,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}君がそんなことでどうする{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0027",
+   "addr": "0x0A3C",
+   "ins": 362,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "しっかりしてもらわなくては困るな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0028",
+   "addr": "0x0A89",
+   "ins": 371,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} わたしにこれ以上嘘をつけと言うの{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0029",
+   "addr": "0x0ABD",
+   "ins": 373,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}そうでなければ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0030",
+   "addr": "0x0ADB",
+   "ins": 374,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "何の為に君を再生したかわからない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0031",
+   "addr": "0x0B16",
+   "ins": 380,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} わたしも、あなたの駒なのね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0032",
+   "addr": "0x0B44",
+   "ins": 382,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} 何を言っている{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0033",
+   "addr": "0x0B89",
+   "ins": 391,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いいわ、全てはあの子達にかかっている{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0034",
+   "addr": "0x0BC0",
+   "ins": 392,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "この地球の為にね・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0035",
+   "addr": "0x0D30",
+   "ins": 463,
+   "speaker": "オペレーター",
+   "box": "dialogue",
+   "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}バイドナーらしき敵本部へ接近中{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0036",
+   "addr": "0x0D66",
+   "ins": 464,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "総員第１種警戒体制{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0037",
+   "addr": "0x0DB5",
+   "ins": 476,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}どうした！{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0038",
+   "addr": "0x0DD1",
+   "ins": 477,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴等か！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0039",
+   "addr": "0x0DF1",
+   "ins": 482,
+   "speaker": "オペレーター",
+   "box": "dialogue",
+   "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}いえ、ミューソルジャーの{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0040",
+   "addr": "0x0E21",
+   "ins": 483,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "反応ではありません{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0041",
+   "addr": "0x0E39",
+   "ins": 485,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}バイドナーか、確認を急げ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA12A1:0042",
+   "addr": "0x0E78",
+   "ins": 490,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジーン特殊部隊出動！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

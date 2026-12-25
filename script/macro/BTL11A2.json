@@ -1,0 +1,395 @@
+{
+ "file": "DATA/MACRO/5/BTL11A2.MSB",
+ "entries": [
+  {
+   "id": "BTL11A2:0000",
+   "addr": "0x02D2",
+   "ins": 124,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0001",
+   "addr": "0x03B4",
+   "ins": 160,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0002",
+   "addr": "0x03BA",
+   "ins": 161,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 リグナを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0003",
+   "addr": "0x03D9",
+   "ins": 162,
+   "speaker": "敗北条件 ユウキかセイが倒された場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキかセイが倒された場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0004",
+   "addr": "0x043A",
+   "ins": 176,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}この気配・・・まさか！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0005",
+   "addr": "0x0462",
+   "ins": 177,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぐずぐずはしていられない、最後の手段よ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0006",
+   "addr": "0x04A0",
+   "ins": 182,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 来るか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0007",
+   "addr": "0x04BA",
+   "ins": 184,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}今夜は月が出ている{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0008",
+   "addr": "0x04DE",
+   "ins": 185,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今こそあたしの本当の力を見せてあげる！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0009",
+   "addr": "0x051C",
+   "ins": 190,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}我が神メイザースよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0010",
+   "addr": "0x0540",
+   "ins": 191,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "全能なるその偉大な力で我を導きたまえ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0011",
+   "addr": "0x05F6",
+   "ins": 225,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}こ、これがこいつの本来の姿だって・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0012",
+   "addr": "0x062E",
+   "ins": 226,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まるで・・・神話に出てくる・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0013",
+   "addr": "0x0677",
+   "ins": 235,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}そう、古来より恐れられ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0014",
+   "addr": "0x069F",
+   "ins": 236,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "下等な人間どもは私を見て叫ぶ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0015",
+   "addr": "0x06C6",
+   "ins": 237,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "悪魔とね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0016",
+   "addr": "0x06D4",
+   "ins": 239,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}まだ、まだ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0017",
+   "addr": "0x06F2",
+   "ins": 240,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "黙ってやられるわけにはいかねぇんだよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0018",
+   "addr": "0x071E",
+   "ins": 242,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} メガシード消え去りな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0019",
+   "addr": "0x07E0",
+   "ins": 275,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ユイ、それに・・・セイお前か！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0020",
+   "addr": "0x0822",
+   "ins": 280,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ああ、俺もやっとメガシードになれたよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0021",
+   "addr": "0x0856",
+   "ins": 282,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ったく、毎回おいしすぎるんだよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0022",
+   "addr": "0x089F",
+   "ins": 289,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} ぐっ、メガシードが二人に{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0023",
+   "addr": "0x08C8",
+   "ins": 290,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} だが、アルマ様が復活した今もう遅いわ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0024",
+   "addr": "0x0912",
+   "ins": 295,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}アルマってなんだ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0025",
+   "addr": "0x0936",
+   "ins": 296,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "何が目的だ、答えろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0026",
+   "addr": "0x0950",
+   "ins": 298,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}我らの計画は既に最終段階！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0027",
+   "addr": "0x097C",
+   "ins": 299,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "後はお前達メガシードさえいなければ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0028",
+   "addr": "0x09EE",
+   "ins": 318,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}アルマ様が復活した今{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0029",
+   "addr": "0x0A14",
+   "ins": 319,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前たちに明日はこない・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0030",
+   "addr": "0x0A37",
+   "ins": 320,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前達下等生物は・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0031",
+   "addr": "0x0A52",
+   "ins": 321,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "消えて・・なくなるだけ・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0032",
+   "addr": "0x0AD6",
+   "ins": 345,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} くっ、くそぉぉぉぉぉっ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0033",
+   "addr": "0x0B41",
+   "ins": 362,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0034",
+   "addr": "0x0BCD",
+   "ins": 386,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}冷静な・・・判断を失っては{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0035",
+   "addr": "0x0BF7",
+   "ins": 387,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・奴等に勝てない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0036",
+   "addr": "0x0C63",
+   "ins": 407,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0037",
+   "addr": "0x0CC8",
+   "ins": 424,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A2:0038",
+   "addr": "0x0CE6",
+   "ins": 425,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "file": "DATA/MACRO/3/MEGA13B2.MSB",
+ "entries": [
+  {
+   "id": "MEGA13B2:0000",
+   "addr": "0x01B6",
+   "ins": 76,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 銃声！あっちだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0001",
+   "addr": "0x04CA",
+   "ins": 237,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} なにしてるんだよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0002",
+   "addr": "0x0709",
+   "ins": 350,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 一体なにがあったんです{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0003",
+   "addr": "0x0741",
+   "ins": 355,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}お兄ちゃん、助けて！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0004",
+   "addr": "0x0765",
+   "ins": 356,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "この人がいきなり銃を向けて！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0005",
+   "addr": "0x07AC",
+   "ins": 365,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} だまされるな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0006",
+   "addr": "0x0803",
+   "ins": 377,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な、なんだよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0007",
+   "addr": "0x0821",
+   "ins": 378,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "どうしてだよ、説明しろよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0008",
+   "addr": "0x0841",
+   "ins": 380,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いいか、ユウキ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0009",
+   "addr": "0x0861",
+   "ins": 381,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こいつの姿はお前の妹だが、中身は別だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0010",
+   "addr": "0x08C4",
+   "ins": 393,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} お兄ちゃん助けて！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0011",
+   "addr": "0x08F9",
+   "ins": 399,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0012",
+   "addr": "0x09F0",
+   "ins": 449,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} やめろ、近づくな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0013",
+   "addr": "0x0B26",
+   "ins": 510,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 今だルマ、逃げろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0014",
+   "addr": "0x0B6F",
+   "ins": 519,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}やめるんだ、ユウキ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0015",
+   "addr": "0x0BA7",
+   "ins": 525,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こいつは！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0016",
+   "addr": "0x0C1E",
+   "ins": 550,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} いやぁぁぁぁぁぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0017",
+   "addr": "0x0D54",
+   "ins": 608,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0018",
+   "addr": "0x0DA3",
+   "ins": 620,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} 待て！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0019",
+   "addr": "0x0E5B",
+   "ins": 657,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} なにするんだ、本気かよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0020",
+   "addr": "0x0E97",
+   "ins": 662,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いいか、あの子はもうお前の妹じゃない{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0021",
+   "addr": "0x0ECE",
+   "ins": 663,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今やらなければ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0022",
+   "addr": "0x0EE2",
+   "ins": 665,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} うるせぇ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0023",
+   "addr": "0x1008",
+   "ins": 723,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} セイ、ユウキを追うんだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0024",
+   "addr": "0x1044",
+   "ins": 728,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} いったいなにが{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0025",
+   "addr": "0x1075",
+   "ins": 734,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}説明は後だ、ユウキが危ない！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0026",
+   "addr": "0x10B7",
+   "ins": 740,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "早く追え！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0027",
+   "addr": "0x1199",
+   "ins": 787,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}どうしてです・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0028",
+   "addr": "0x11BB",
+   "ins": 788,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ユウキの妹さんになにがあったんですか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B2:0029",
+   "addr": "0x11F7",
+   "ins": 793,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

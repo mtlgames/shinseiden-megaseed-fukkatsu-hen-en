@@ -1,0 +1,405 @@
+{
+ "file": "DATA/MACRO/2/MEGA10A2.MSB",
+ "entries": [
+  {
+   "id": "MEGA10A2:0000",
+   "addr": "0x023E",
+   "ins": 97,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} セイ！セイ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0001",
+   "addr": "0x02B3",
+   "ins": 118,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ・・・・ウ・・・ううん{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0002",
+   "addr": "0x03B9",
+   "ins": 169,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユイ、セイは操られていたんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0003",
+   "addr": "0x0451",
+   "ins": 194,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} でも！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0004",
+   "addr": "0x0467",
+   "ins": 196,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}それより、ユウキが心配だ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0005",
+   "addr": "0x0490",
+   "ins": 197,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アサルトコマンダーに運ぶから{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0006",
+   "addr": "0x04B1",
+   "ins": 198,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "治療してくれ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0007",
+   "addr": "0x04C3",
+   "ins": 200,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ええ・・わかったわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0008",
+   "addr": "0x05D1",
+   "ins": 253,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ・・・俺は・・・また奴等に操られたのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0009",
+   "addr": "0x0651",
+   "ins": 269,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} セイ、気がついた{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0010",
+   "addr": "0x0684",
+   "ins": 275,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユイ・・・俺・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0011",
+   "addr": "0x06A7",
+   "ins": 276,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ユウキを・・・俺・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0012",
+   "addr": "0x06D6",
+   "ins": 282,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}心配しないで、今ゼグが見ているわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0013",
+   "addr": "0x0706",
+   "ins": 283,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}それよりも{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0014",
+   "addr": "0x0720",
+   "ins": 284,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今はゆっくりと休んだほうがいいわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0015",
+   "addr": "0x0759",
+   "ins": 290,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0016",
+   "addr": "0x08E9",
+   "ins": 371,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ここは・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0017",
+   "addr": "0x091F",
+   "ins": 376,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} かなり消耗してるけど、大丈夫そうね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0018",
+   "addr": "0x0951",
+   "ins": 378,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そうか・・・俺・・・セイに・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0019",
+   "addr": "0x0983",
+   "ins": 379,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あいつは？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0020",
+   "addr": "0x09A6",
+   "ins": 385,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイ？{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0021",
+   "addr": "0x09BC",
+   "ins": 386,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今は休んでる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0022",
+   "addr": "0x09CE",
+   "ins": 388,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そうか・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0023",
+   "addr": "0x09EC",
+   "ins": 389,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "もう大丈夫、俺は心配ないから{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0024",
+   "addr": "0x0A21",
+   "ins": 395,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} そう・・・わかった{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0025",
+   "addr": "0x0B2F",
+   "ins": 446,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} セイ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0026",
+   "addr": "0x0B6E",
+   "ins": 455,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ・・・ユイか・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0027",
+   "addr": "0x0B90",
+   "ins": 457,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}しっかりしなさいよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0028",
+   "addr": "0x0BB2",
+   "ins": 458,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あんたらしくないじゃない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0029",
+   "addr": "0x0BD0",
+   "ins": 460,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユイ・・・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0030",
+   "addr": "0x0BF0",
+   "ins": 461,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "聞いてくれ・・・俺は・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0031",
+   "addr": "0x0C35",
+   "ins": 470,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} やめて！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0032",
+   "addr": "0x0C4D",
+   "ins": 472,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ユイ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0033",
+   "addr": "0x0C8C",
+   "ins": 481,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}聞きたくない！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0034",
+   "addr": "0x0CAA",
+   "ins": 482,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "疲れているだけ、少し休めば{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0035",
+   "addr": "0x0CCA",
+   "ins": 484,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ユイ！聞いてくれ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0036",
+   "addr": "0x0D11",
+   "ins": 493,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} いや！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0037",
+   "addr": "0x0D5F",
+   "ins": 506,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}いいから聞くんだ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0038",
+   "addr": "0x0D81",
+   "ins": 507,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺は・・本当は・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A2:0039",
+   "addr": "0x0DBB",
+   "ins": 516,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} あきらめたら駄目だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

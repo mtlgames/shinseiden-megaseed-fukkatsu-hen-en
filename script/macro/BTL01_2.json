@@ -1,0 +1,285 @@
+{
+ "file": "DATA/MACRO/4/BTL01_2.MSB",
+ "entries": [
+  {
+   "id": "BTL01_2:0000",
+   "addr": "0x0246",
+   "ins": 105,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0001",
+   "addr": "0x049F",
+   "ins": 185,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0002",
+   "addr": "0x04A5",
+   "ins": 186,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 ヴァリオラを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0003",
+   "addr": "0x04C8",
+   "ins": 187,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0004",
+   "addr": "0x0584",
+   "ins": 225,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} どうした、さっきの言葉は強がりかい{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0005",
+   "addr": "0x05CE",
+   "ins": 230,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・ルマ・・・ルマ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0006",
+   "addr": "0x05FE",
+   "ins": 232,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}安心したよ、バイオファイター{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0007",
+   "addr": "0x0630",
+   "ins": 233,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "水中では私のほうが有利だね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0008",
+   "addr": "0x0650",
+   "ins": 235,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} グォォォォォ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0009",
+   "addr": "0x0712",
+   "ins": 274,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}何っ、べ、別の形態変化だって？！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0010",
+   "addr": "0x0748",
+   "ins": 275,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "冗談じゃない、やはり覚醒している！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0011",
+   "addr": "0x08B9",
+   "ins": 332,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ、ルマハ・・・ドコダ！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0012",
+   "addr": "0x08E6",
+   "ins": 333,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "オシエロ！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0013",
+   "addr": "0x090A",
+   "ins": 338,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}誰が、お前に！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0014",
+   "addr": "0x092E",
+   "ins": 339,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "どうせ、もう手遅れだ、あきらめな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0015",
+   "addr": "0x0967",
+   "ins": 343,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ウォォォォォ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0016",
+   "addr": "0x0987",
+   "ins": 345,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} な、なに！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0017",
+   "addr": "0x09C6",
+   "ins": 353,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} ぐわぁぁぁぁぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0018",
+   "addr": "0x09EB",
+   "ins": 354,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}こ、これで・・終わりと・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0019",
+   "addr": "0x0A1D",
+   "ins": 355,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お・・・思うなよ・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0020",
+   "addr": "0x0A4D",
+   "ins": 360,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} バイドナーに栄光あれ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0021",
+   "addr": "0x0AC9",
+   "ins": 382,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・対象ハ反撃能力ニ欠ケル・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0022",
+   "addr": "0x0AFD",
+   "ins": 383,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "水中カラノ直接攻撃ガ最モ有効{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0023",
+   "addr": "0x0B75",
+   "ins": 406,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・戦闘評価・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0024",
+   "addr": "0x0B9C",
+   "ins": 407,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "雑兵ニ対シテＢＰノ消費ガ多過ギル{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0025",
+   "addr": "0x0BC1",
+   "ins": 408,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ＢＰヲ温存セヨ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0026",
+   "addr": "0x0C3F",
+   "ins": 432,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ル、ルマ・・・待ってろ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL01_2:0027",
+   "addr": "0x0CAE",
+   "ins": 449,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

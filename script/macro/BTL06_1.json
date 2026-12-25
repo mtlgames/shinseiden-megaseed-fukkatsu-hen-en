@@ -1,0 +1,95 @@
+{
+ "file": "DATA/MACRO/4/BTL06_1.MSB",
+ "entries": [
+  {
+   "id": "BTL06_1:0000",
+   "addr": "0x0188",
+   "ins": 64,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL06_1:0001",
+   "addr": "0x01F8",
+   "ins": 80,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL06_1:0002",
+   "addr": "0x01FE",
+   "ins": 81,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 ベクターを全て倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL06_1:0003",
+   "addr": "0x0223",
+   "ins": 82,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL06_1:0004",
+   "addr": "0x0262",
+   "ins": 90,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}あんたの相手はあたしじゃないのよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL06_1:0005",
+   "addr": "0x0292",
+   "ins": 91,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちゃんと戦ってデータを残しなさい{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL06_1:0006",
+   "addr": "0x02B7",
+   "ins": 92,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}死に急がなくても{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL06_1:0007",
+   "addr": "0x02D7",
+   "ins": 93,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "とっておきのデザートで殺してあげるわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL06_1:0008",
+   "addr": "0x037F",
+   "ins": 123,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマを返せぇぇぇぇぇ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

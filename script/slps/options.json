@@ -1,0 +1,218 @@
+{
+ "file": "SLPS_009.25",
+ "entries": [
+  {
+   "id": "SLPS:0x0069F0",
+   "offset": "0x0069F0",
+   "ram": "0x800161F0",
+   "len": 9,
+   "ptrs": [
+    "0x073C48"
+   ],
+   "code_refs": [],
+   "box": "options",
+   "jp": "モノラル{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0069FC",
+   "offset": "0x0069FC",
+   "ram": "0x800161FC",
+   "len": 9,
+   "ptrs": [
+    "0x073C44"
+   ],
+   "code_refs": [],
+   "box": "options",
+   "jp": "ステレオ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006A08",
+   "offset": "0x006A08",
+   "ram": "0x80016208",
+   "len": 11,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80032CC8",
+     "kind": "pair"
+    }
+   ],
+   "box": "options",
+   "jp": "リスタート{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006A14",
+   "offset": "0x006A14",
+   "ram": "0x80016214",
+   "len": 9,
+   "ptrs": [
+    "0x073C90"
+   ],
+   "code_refs": [],
+   "box": "options",
+   "jp": "カーソル{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006A20",
+   "offset": "0x006A20",
+   "ram": "0x80016220",
+   "len": 9,
+   "ptrs": [
+    "0x073C8C"
+   ],
+   "code_refs": [],
+   "box": "options",
+   "jp": "音声切替{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006A2C",
+   "offset": "0x006A2C",
+   "ram": "0x8001622C",
+   "len": 9,
+   "ptrs": [
+    "0x073C88"
+   ],
+   "code_refs": [],
+   "box": "options",
+   "jp": "文字速度{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090258",
+   "offset": "0x090258",
+   "ram": "0x8009FA58",
+   "len": 7,
+   "ptrs": [
+    "0x073C28"
+   ],
+   "code_refs": [],
+   "box": "options_val",
+   "jp": "おそい{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090260",
+   "offset": "0x090260",
+   "ram": "0x8009FA60",
+   "len": 7,
+   "ptrs": [
+    "0x073C24"
+   ],
+   "code_refs": [],
+   "box": "options_val",
+   "jp": "ふつう{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090268",
+   "offset": "0x090268",
+   "ram": "0x8009FA68",
+   "len": 7,
+   "ptrs": [
+    "0x073C20"
+   ],
+   "code_refs": [],
+   "box": "options_val",
+   "jp": "はやい{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090270",
+   "offset": "0x090270",
+   "ram": "0x8009FA70",
+   "len": 5,
+   "ptrs": [
+    "0x073C6C"
+   ],
+   "code_refs": [],
+   "box": "options_val",
+   "jp": "斜め{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090278",
+   "offset": "0x090278",
+   "ram": "0x8009FA78",
+   "len": 5,
+   "ptrs": [
+    "0x073C68"
+   ],
+   "code_refs": [],
+   "box": "options_val",
+   "jp": "ＹＸ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090280",
+   "offset": "0x090280",
+   "ram": "0x8009FA80",
+   "len": 5,
+   "ptrs": [
+    "0x073C64"
+   ],
+   "code_refs": [],
+   "box": "options_val",
+   "jp": "ＸＹ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090288",
+   "offset": "0x090288",
+   "ram": "0x8009FA88",
+   "len": 7,
+   "ptrs": [
+    "0x073C94"
+   ],
+   "code_refs": [],
+   "box": "options_val",
+   "jp": "セーブ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090290",
+   "offset": "0x090290",
+   "ram": "0x8009FA90",
+   "len": 7,
+   "ptrs": [
+    "0x073CC8"
+   ],
+   "code_refs": [],
+   "box": "options_val",
+   "jp": "いいえ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090298",
+   "offset": "0x090298",
+   "ram": "0x8009FA98",
+   "len": 5,
+   "ptrs": [
+    "0x073CC4"
+   ],
+   "code_refs": [],
+   "box": "options_val",
+   "jp": "はい{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

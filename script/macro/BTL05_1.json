@@ -1,0 +1,125 @@
+{
+ "file": "DATA/MACRO/4/BTL05_1.MSB",
+ "entries": [
+  {
+   "id": "BTL05_1:0000",
+   "addr": "0x0351",
+   "ins": 147,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL05_1:0001",
+   "addr": "0x0401",
+   "ins": 175,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL05_1:0002",
+   "addr": "0x0407",
+   "ins": 176,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 ベクターを全て倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL05_1:0003",
+   "addr": "0x042C",
+   "ins": 177,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL05_1:0004",
+   "addr": "0x046B",
+   "ins": 185,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}ふん、馬鹿どもめ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL05_1:0005",
+   "addr": "0x048F",
+   "ins": 186,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いい気になっていられるのは今だけじゃ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL05_1:0006",
+   "addr": "0x04B8",
+   "ins": 187,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ワシは仕上げに掛かるとしよう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL05_1:0007",
+   "addr": "0x0558",
+   "ins": 217,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} く、こんな所で・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL05_1:0008",
+   "addr": "0x05BF",
+   "ins": 234,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL05_1:0009",
+   "addr": "0x064B",
+   "ins": 258,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 後は頼んだぞ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL05_1:0010",
+   "addr": "0x06AE",
+   "ins": 275,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} みんな・・・すまない・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL05_1:0011",
+   "addr": "0x0719",
+   "ins": 292,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 奴等の力を甘く見たわ・・・ごめん{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

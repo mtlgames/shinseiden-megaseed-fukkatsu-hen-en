@@ -1,0 +1,976 @@
+{
+ "file": "SLPS_009.25",
+ "entries": [
+  {
+   "id": "SLPS:0x002DF4",
+   "offset": "0x002DF4",
+   "ram": "0x800125F4",
+   "len": 24,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80028DE8",
+     "kind": "pair"
+    }
+   ],
+   "box": "weapon_stat",
+   "jp": " 攻撃力 %3d  消費BP %2d{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x002E0C",
+   "offset": "0x002E0C",
+   "ram": "0x8001260C",
+   "len": 13,
+   "ptrs": [
+    "0x073A3C",
+    "0x073A44"
+   ],
+   "code_refs": [],
+   "box": "weapon_stat",
+   "jp": "マシンスーツ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006A94",
+   "offset": "0x006A94",
+   "ram": "0x80016294",
+   "len": 27,
+   "ptrs": [
+    "0x073D08"
+   ],
+   "code_refs": [],
+   "box": "battle_msg",
+   "jp": "ファイルが見つかりません！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006AB0",
+   "offset": "0x006AB0",
+   "ram": "0x800162B0",
+   "len": 54,
+   "ptrs": [
+    "0x073D04"
+   ],
+   "code_refs": [],
+   "box": "battle_msg",
+   "jp": "マクロ・エラー{nl}マクロコード上でエラーが発生しました！{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "macro debug error"
+  },
+  {
+   "id": "SLPS:0x006AE8",
+   "offset": "0x006AE8",
+   "ram": "0x800162E8",
+   "len": 48,
+   "ptrs": [
+    "0x073D00"
+   ],
+   "code_refs": [],
+   "box": "battle_msg",
+   "jp": "マクロ・エラー{nl}会話ウインドウが閉じていません！{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "macro debug error"
+  },
+  {
+   "id": "SLPS:0x006B18",
+   "offset": "0x006B18",
+   "ram": "0x80016318",
+   "len": 42,
+   "ptrs": [
+    "0x073CFC"
+   ],
+   "code_refs": [],
+   "box": "battle_msg",
+   "jp": "マクロ・エラー{nl}右の顔絵が閉じていません！{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "macro debug error"
+  },
+  {
+   "id": "SLPS:0x006B44",
+   "offset": "0x006B44",
+   "ram": "0x80016344",
+   "len": 42,
+   "ptrs": [
+    "0x073CF8"
+   ],
+   "code_refs": [],
+   "box": "battle_msg",
+   "jp": "マクロ・エラー{nl}左の顔絵が閉じていません！{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "macro debug error"
+  },
+  {
+   "id": "SLPS:0x006B70",
+   "offset": "0x006B70",
+   "ram": "0x80016370",
+   "len": 25,
+   "ptrs": [
+    "0x073CF4"
+   ],
+   "code_refs": [],
+   "box": "battle_msg",
+   "jp": "使用できる技がありません{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006B8C",
+   "offset": "0x006B8C",
+   "ram": "0x8001638C",
+   "len": 17,
+   "ptrs": [
+    "0x073CF0"
+   ],
+   "code_refs": [],
+   "box": "battle_msg",
+   "jp": "目標が遠すぎます{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006BA0",
+   "offset": "0x006BA0",
+   "ram": "0x800163A0",
+   "len": 19,
+   "ptrs": [
+    "0x073CEC"
+   ],
+   "code_refs": [],
+   "box": "battle_msg",
+   "jp": "移動力が足りません{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006BB4",
+   "offset": "0x006BB4",
+   "ram": "0x800163B4",
+   "len": 17,
+   "ptrs": [
+    "0x073CE8"
+   ],
+   "code_refs": [],
+   "box": "battle_msg",
+   "jp": "ＢＰが足りません{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006BC8",
+   "offset": "0x006BC8",
+   "ram": "0x800163C8",
+   "len": 36,
+   "ptrs": [
+    "0x073CE4"
+   ],
+   "code_refs": [],
+   "box": "battle_msg",
+   "jp": "目標がありません{nl}対象を選んで下さい{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006BEC",
+   "offset": "0x006BEC",
+   "ram": "0x800163EC",
+   "len": 27,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x800334A0",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "プレイヤーターン{nl}  Turn %d{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006C08",
+   "offset": "0x006C08",
+   "ram": "0x80016408",
+   "len": 25,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x800334B4",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "エネミーターン{nl}  Turn %d{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006C3C",
+   "offset": "0x006C3C",
+   "ram": "0x8001643C",
+   "len": 12,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033AE4",
+     "kind": "pair"
+    },
+    {
+     "pc": "0x80033C50",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "HP %3d/%3d{nl}{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "ASCII/format string"
+  },
+  {
+   "id": "SLPS:0x006C48",
+   "offset": "0x006C48",
+   "ram": "0x80016448",
+   "len": 11,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033B44",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "BP %3d/%3d{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "ASCII/format string"
+  },
+  {
+   "id": "SLPS:0x006C54",
+   "offset": "0x006C54",
+   "ram": "0x80016454",
+   "len": 12,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033C70",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "BP %3d/%3d{nl}{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "ASCII/format string"
+  },
+  {
+   "id": "SLPS:0x006C60",
+   "offset": "0x006C60",
+   "ram": "0x80016460",
+   "len": 9,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033C8C",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "ATK %3d{nl}{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "ASCII/format string"
+  },
+  {
+   "id": "SLPS:0x006C6C",
+   "offset": "0x006C6C",
+   "ram": "0x8001646C",
+   "len": 9,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033CA8",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "DEF %3d{nl}{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "ASCII/format string"
+  },
+  {
+   "id": "SLPS:0x006C78",
+   "offset": "0x006C78",
+   "ram": "0x80016478",
+   "len": 9,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033CC4",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "DEX %3d{nl}{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "ASCII/format string"
+  },
+  {
+   "id": "SLPS:0x006C84",
+   "offset": "0x006C84",
+   "ram": "0x80016484",
+   "len": 13,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033CF0",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "地形効果%2d{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006C94",
+   "offset": "0x006C94",
+   "ram": "0x80016494",
+   "len": 9,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033D80",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "X = %2d{nl}{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "ASCII/format string"
+  },
+  {
+   "id": "SLPS:0x006CA0",
+   "offset": "0x006CA0",
+   "ram": "0x800164A0",
+   "len": 9,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033DA0",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "Y = %2d{nl}{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "ASCII/format string"
+  },
+  {
+   "id": "SLPS:0x006CAC",
+   "offset": "0x006CAC",
+   "ram": "0x800164AC",
+   "len": 12,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033DBC",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "地形   %3d{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006CB8",
+   "offset": "0x006CB8",
+   "ram": "0x800164B8",
+   "len": 11,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033DE8",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "進入不可{nl}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006CC4",
+   "offset": "0x006CC4",
+   "ram": "0x800164C4",
+   "len": 13,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033E04",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "コスト  %2d{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006CD4",
+   "offset": "0x006CD4",
+   "ram": "0x800164D4",
+   "len": 14,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033E20",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "種別     %1d{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006CE4",
+   "offset": "0x006CE4",
+   "ram": "0x800164E4",
+   "len": 12,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033E5C",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "構造物 %3d{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006CF0",
+   "offset": "0x006CF0",
+   "ram": "0x800164F0",
+   "len": 14,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033E98",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "イベント %1X{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x006D00",
+   "offset": "0x006D00",
+   "ram": "0x80016500",
+   "len": 16,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033EC4",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "GRP %1d,TT %1d{nl}{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "ASCII/format string"
+  },
+  {
+   "id": "SLPS:0x006D10",
+   "offset": "0x006D10",
+   "ram": "0x80016510",
+   "len": 11,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80033F04",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "MapObject{nl}{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "ASCII/format string"
+  },
+  {
+   "id": "SLPS:0x006D1C",
+   "offset": "0x006D1C",
+   "ram": "0x8001651C",
+   "len": 15,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8003402C",
+     "kind": "pair"
+    }
+   ],
+   "box": "battle_msg",
+   "jp": "地形効果 +%2d{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0739E0",
+   "offset": "0x0739E0",
+   "ram": "0x800831E0",
+   "len": 23,
+   "ptrs": [
+    "0x073A00"
+   ],
+   "code_refs": [
+    {
+     "pc": "0x80028DC4",
+     "kind": "pair"
+    }
+   ],
+   "box": "weapon_stat_tpl",
+   "jp": " 攻撃力 000  消費BP 00{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x073CB4",
+   "offset": "0x073CB4",
+   "ram": "0x800834B4",
+   "len": 13,
+   "ptrs": [
+    "0x073CD0"
+   ],
+   "code_refs": [],
+   "box": "confirm_prompt",
+   "jp": "ターン終了？{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x073D24",
+   "offset": "0x073D24",
+   "ram": "0x80083524",
+   "len": 15,
+   "ptrs": [
+    "0x073D40"
+   ],
+   "code_refs": [],
+   "box": "confirm_prompt",
+   "jp": "終了しますか？{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0765FC",
+   "offset": "0x0765FC",
+   "ram": "0x80085DFC",
+   "len": 20,
+   "ptrs": [
+    "0x076610"
+   ],
+   "code_refs": [],
+   "box": "status_header",
+   "jp": "         HP      BP{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "column header"
+  },
+  {
+   "id": "SLPS:0x08F9FC",
+   "offset": "0x08F9FC",
+   "ram": "0x8009F1FC",
+   "len": 5,
+   "ptrs": [
+    "0x0739C8"
+   ],
+   "code_refs": [],
+   "box": "battle_cmd",
+   "jp": "終了{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA04",
+   "offset": "0x08FA04",
+   "ram": "0x8009F204",
+   "len": 5,
+   "ptrs": [
+    "0x0739C4"
+   ],
+   "code_refs": [],
+   "box": "battle_cmd",
+   "jp": "降車{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA0C",
+   "offset": "0x08FA0C",
+   "ram": "0x8009F20C",
+   "len": 5,
+   "ptrs": [
+    "0x0739C0"
+   ],
+   "code_refs": [],
+   "box": "battle_cmd",
+   "jp": "乗車{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA14",
+   "offset": "0x08FA14",
+   "ram": "0x8009F214",
+   "len": 5,
+   "ptrs": [
+    "0x0739BC"
+   ],
+   "code_refs": [],
+   "box": "battle_cmd",
+   "jp": "変身{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA1C",
+   "offset": "0x08FA1C",
+   "ram": "0x8009F21C",
+   "len": 5,
+   "ptrs": [
+    "0x0739B8"
+   ],
+   "code_refs": [],
+   "box": "battle_cmd",
+   "jp": "タメ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA24",
+   "offset": "0x08FA24",
+   "ram": "0x8009F224",
+   "len": 5,
+   "ptrs": [
+    "0x0739B4"
+   ],
+   "code_refs": [],
+   "box": "battle_cmd",
+   "jp": "攻撃{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA2C",
+   "offset": "0x08FA2C",
+   "ram": "0x8009F22C",
+   "len": 5,
+   "ptrs": [
+    "0x0739B0"
+   ],
+   "code_refs": [],
+   "box": "battle_cmd",
+   "jp": "移動{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA34",
+   "offset": "0x08FA34",
+   "ram": "0x8009F234",
+   "len": 5,
+   "ptrs": [
+    "0x073A0C",
+    "0x073A2C",
+    "0x073A38",
+    "0x073A40"
+   ],
+   "code_refs": [],
+   "box": "unit_form",
+   "jp": "素体{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA3C",
+   "offset": "0x08FA3C",
+   "ram": "0x8009F23C",
+   "len": 5,
+   "ptrs": [
+    "0x073A10",
+    "0x073A30"
+   ],
+   "code_refs": [],
+   "box": "unit_form",
+   "jp": "基本{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA44",
+   "offset": "0x08FA44",
+   "ram": "0x8009F244",
+   "len": 5,
+   "ptrs": [
+    "0x073A14"
+   ],
+   "code_refs": [],
+   "box": "unit_form",
+   "jp": "水中{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA4C",
+   "offset": "0x08FA4C",
+   "ram": "0x8009F24C",
+   "len": 5,
+   "ptrs": [
+    "0x073A18"
+   ],
+   "code_refs": [],
+   "box": "unit_form",
+   "jp": "高速{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA54",
+   "offset": "0x08FA54",
+   "ram": "0x8009F254",
+   "len": 5,
+   "ptrs": [
+    "0x073A1C"
+   ],
+   "code_refs": [],
+   "box": "unit_form",
+   "jp": "空中{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA5C",
+   "offset": "0x08FA5C",
+   "ram": "0x8009F25C",
+   "len": 5,
+   "ptrs": [
+    "0x073A20"
+   ],
+   "code_refs": [],
+   "box": "unit_form",
+   "jp": "攻撃{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA64",
+   "offset": "0x08FA64",
+   "ram": "0x8009F264",
+   "len": 5,
+   "ptrs": [
+    "0x073A24"
+   ],
+   "code_refs": [],
+   "box": "unit_form",
+   "jp": "防御{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x08FA6C",
+   "offset": "0x08FA6C",
+   "ram": "0x8009F26C",
+   "len": 5,
+   "ptrs": [
+    "0x073A28",
+    "0x073A34"
+   ],
+   "code_refs": [],
+   "box": "unit_form",
+   "jp": "究極{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0902D0",
+   "offset": "0x0902D0",
+   "ram": "0x8009FAD0",
+   "len": 7,
+   "ptrs": [
+    "0x007368"
+   ],
+   "code_refs": [],
+   "box": "effect_type",
+   "jp": "ランス{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0902D8",
+   "offset": "0x0902D8",
+   "ram": "0x8009FAD8",
+   "len": 4,
+   "ptrs": [
+    "0x007358",
+    "0x007528",
+    "0x007538",
+    "0x007548",
+    "0x007558",
+    "0x007568",
+    "0x007578",
+    "0x007588"
+   ],
+   "code_refs": [],
+   "box": "effect_type",
+   "jp": "???{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0902DC",
+   "offset": "0x0902DC",
+   "ram": "0x8009FADC",
+   "len": 5,
+   "ptrs": [
+    "0x007348"
+   ],
+   "code_refs": [],
+   "box": "effect_type",
+   "jp": "落雷{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0902E4",
+   "offset": "0x0902E4",
+   "ram": "0x8009FAE4",
+   "len": 7,
+   "ptrs": [
+    "0x007338"
+   ],
+   "code_refs": [],
+   "box": "effect_type",
+   "jp": "光の矢{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0902EC",
+   "offset": "0x0902EC",
+   "ram": "0x8009FAEC",
+   "len": 7,
+   "ptrs": [
+    "0x007328"
+   ],
+   "code_refs": [],
+   "box": "effect_type",
+   "jp": "神の拳{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0902F4",
+   "offset": "0x0902F4",
+   "ram": "0x8009FAF4",
+   "len": 7,
+   "ptrs": [
+    "0x007318"
+   ],
+   "code_refs": [],
+   "box": "effect_type",
+   "jp": "ドーム{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0902FC",
+   "offset": "0x0902FC",
+   "ram": "0x8009FAFC",
+   "len": 7,
+   "ptrs": [
+    "0x006FD8",
+    "0x0070E8",
+    "0x007148",
+    "0x007188"
+   ],
+   "code_refs": [],
+   "box": "effect_type",
+   "jp": "パンチ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x09038C",
+   "offset": "0x09038C",
+   "ram": "0x8009FB8C",
+   "len": 5,
+   "ptrs": [
+    "0x075AF0"
+   ],
+   "code_refs": [],
+   "box": "move_type",
+   "jp": "空陸{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090394",
+   "offset": "0x090394",
+   "ram": "0x8009FB94",
+   "len": 3,
+   "ptrs": [
+    "0x075AEC"
+   ],
+   "code_refs": [],
+   "box": "move_type",
+   "jp": "空{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090398",
+   "offset": "0x090398",
+   "ram": "0x8009FB98",
+   "len": 3,
+   "ptrs": [
+    "0x075AE8"
+   ],
+   "code_refs": [],
+   "box": "move_type",
+   "jp": "水{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x09039C",
+   "offset": "0x09039C",
+   "ram": "0x8009FB9C",
+   "len": 3,
+   "ptrs": [
+    "0x075AE4"
+   ],
+   "code_refs": [],
+   "box": "move_type",
+   "jp": "陸{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

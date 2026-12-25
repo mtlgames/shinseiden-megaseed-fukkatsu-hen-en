@@ -1,0 +1,275 @@
+{
+ "file": "DATA/MACRO/5/BTL13B1.MSB",
+ "entries": [
+  {
+   "id": "BTL13B1:0000",
+   "addr": "0x0195",
+   "ins": 64,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}三軍将が居なくなったとはいえ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0001",
+   "addr": "0x01C3",
+   "ins": 65,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "敵残存勢力はまだかなりある、気をつけろ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0002",
+   "addr": "0x03CE",
+   "ins": 162,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0003",
+   "addr": "0x0493",
+   "ins": 193,
+   "speaker": "レオ",
+   "box": "dialogue",
+   "jp": "{color:0E}レオ{color:0F}{nl} ・・・申し訳ありませんアルマ様！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0004",
+   "addr": "0x054B",
+   "ins": 224,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0005",
+   "addr": "0x0551",
+   "ins": 225,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 レオを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0006",
+   "addr": "0x056E",
+   "ins": 226,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0007",
+   "addr": "0x05EC",
+   "ins": 247,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} こいつらが三軍将を倒した奴等か{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0008",
+   "addr": "0x062E",
+   "ins": 252,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} てめぇ、誰だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0009",
+   "addr": "0x064E",
+   "ins": 254,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} {indent}私か、私の名はアルマ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0010",
+   "addr": "0x0674",
+   "ins": 255,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "この世界の守護者だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0011",
+   "addr": "0x068C",
+   "ins": 257,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 奴等が言っていたのはお前のことか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0012",
+   "addr": "0x06BE",
+   "ins": 259,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}お前達がいくらあがいても、もう終わりだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0013",
+   "addr": "0x06F6",
+   "ins": 260,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まもなくこの世界は{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0014",
+   "addr": "0x070D",
+   "ins": 261,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メイザース様の支配下になる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0015",
+   "addr": "0x072D",
+   "ins": 263,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}なに言ってんだよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0016",
+   "addr": "0x074F",
+   "ins": 264,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "簡単にはいそうですかって納得出来るかよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0017",
+   "addr": "0x077B",
+   "ins": 266,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} せいぜい無駄な抵抗をするんだな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0018",
+   "addr": "0x07E0",
+   "ins": 281,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}さすがメガシード{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0019",
+   "addr": "0x0802",
+   "ins": 282,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "悪いが、まだ起きたばかりでね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0020",
+   "addr": "0x0836",
+   "ins": 287,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} てめぇ、逃げるな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0021",
+   "addr": "0x085A",
+   "ins": 289,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} また今度遊んであげるよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0022",
+   "addr": "0x0909",
+   "ins": 321,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} くっ、くそぉぉぉぉぉっ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0023",
+   "addr": "0x0974",
+   "ins": 338,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0024",
+   "addr": "0x0A00",
+   "ins": 362,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} く、力が・・・俺では力になれないのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0025",
+   "addr": "0x0A75",
+   "ins": 379,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13B1:0026",
+   "addr": "0x0ADA",
+   "ins": 396,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 信じてる・・・絶対・・・勝つって・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

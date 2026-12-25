@@ -1,0 +1,775 @@
+{
+ "file": "DATA/MACRO/3/MEGA13A2.MSB",
+ "entries": [
+  {
+   "id": "MEGA13A2:0000",
+   "addr": "0x03D1",
+   "ins": 200,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0001",
+   "addr": "0x04BA",
+   "ins": 246,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}お、お兄ちゃん・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0002",
+   "addr": "0x04DF",
+   "ins": 247,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "その声はお兄ちゃんだよね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0003",
+   "addr": "0x050F",
+   "ins": 252,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ああ、助けに来たぞ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0004",
+   "addr": "0x0533",
+   "ins": 254,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} ・・・でも・・・あの姿・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0005",
+   "addr": "0x0572",
+   "ins": 260,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0006",
+   "addr": "0x058C",
+   "ins": 261,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あ、あれは・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0007",
+   "addr": "0x05B6",
+   "ins": 266,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}・・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0008",
+   "addr": "0x05EB",
+   "ins": 274,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・ごめんなさい・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0009",
+   "addr": "0x0609",
+   "ins": 276,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} なにがだよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0010",
+   "addr": "0x0638",
+   "ins": 282,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}だって・・・その姿見て{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0011",
+   "addr": "0x0685",
+   "ins": 291,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・あたし・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0012",
+   "addr": "0x069D",
+   "ins": 293,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・いいんだ・・・もう・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0013",
+   "addr": "0x06DE",
+   "ins": 299,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}お兄ちゃん！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0014",
+   "addr": "0x06FA",
+   "ins": 300,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・あんまりあたしを待たせないでよね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0015",
+   "addr": "0x0739",
+   "ins": 306,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ごめん{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0016",
+   "addr": "0x0769",
+   "ins": 311,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} ふふ・・・これであいこだね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0017",
+   "addr": "0x0806",
+   "ins": 338,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}エディ・・・一つだけ教えてくれ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0018",
+   "addr": "0x0835",
+   "ins": 339,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アルマは本当に{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0019",
+   "addr": "0x0848",
+   "ins": 340,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイオファイターだったのか？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0020",
+   "addr": "0x0903",
+   "ins": 375,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} ・・・・カツテ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0021",
+   "addr": "0x0922",
+   "ins": 376,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}ファル ト ビューク ト言ウ兄妹ヲ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0022",
+   "addr": "0x0953",
+   "ins": 377,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイオファイター トシテ 覚醒サセタ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0023",
+   "addr": "0x097A",
+   "ins": 378,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}ファル ハ メイザースニ 取リ込マレ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0024",
+   "addr": "0x09AD",
+   "ins": 379,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・アルマ ト ナッタ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0025",
+   "addr": "0x0A12",
+   "ins": 394,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}ソシテ兄ノ ビューク ハ メガシードニ覚醒{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0026",
+   "addr": "0x0A4B",
+   "ins": 395,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "敵トナッタ妹ト 戦ッタ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0027",
+   "addr": "0x0A78",
+   "ins": 400,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}それって・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0028",
+   "addr": "0x0A96",
+   "ins": 401,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まるでユウキとルマちゃんみたいじゃ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0029",
+   "addr": "0x0B3C",
+   "ins": 429,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}ビュークハ アルマヲ封印{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0030",
+   "addr": "0x0B66",
+   "ins": 430,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイドナーノ支配者 メイザース ニ挑ンデ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0031",
+   "addr": "0x0B91",
+   "ins": 431,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・・・・共ニ 滅ビタ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0032",
+   "addr": "0x0BC0",
+   "ins": 436,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}一度・・・滅びただって{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0033",
+   "addr": "0x0BE6",
+   "ins": 437,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴ら、そんな昔に存在していたのか・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0034",
+   "addr": "0x0C3E",
+   "ins": 448,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}シカシ メイザース ハ 長イ年月 ヲ 経テ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0035",
+   "addr": "0x0C75",
+   "ins": 449,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "復活シタ・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0036",
+   "addr": "0x0C8F",
+   "ins": 450,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "私ノ センサーガ感知 再ビ地上ニ 降リタ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0037",
+   "addr": "0x0CB9",
+   "ins": 451,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} メイザースヲ 滅ボス タメニ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0038",
+   "addr": "0x0D3D",
+   "ins": 470,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} エディ・・・お前、一体{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0039",
+   "addr": "0x0D9D",
+   "ins": 483,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}私ハ メガシード ヲ 保存スル イレモノ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0040",
+   "addr": "0x0DD2",
+   "ins": 484,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "トシテ 造ラレタ　ロボット・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0041",
+   "addr": "0x0E1D",
+   "ins": 492,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}君ハ １３人目 ノ バイオファイター{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0042",
+   "addr": "0x0E51",
+   "ins": 493,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・・ソシテ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0043",
+   "addr": "0x0E9C",
+   "ins": 505,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メガシード発動ニ 成功シタ ３人目ノ男{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0044",
+   "addr": "0x0F49",
+   "ins": 537,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} な、なんなんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0045",
+   "addr": "0x0F80",
+   "ins": 544,
+   "speaker": "アナウンス",
+   "box": "dialogue",
+   "jp": "{color:0E}アナウンス{color:0F}{nl} {indent}メンテナンスシステム中止{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0046",
+   "addr": "0x0FAE",
+   "ins": 545,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "再起動プログラムローディング{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0047",
+   "addr": "0x0FD0",
+   "ins": 546,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "カウントダウン・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0048",
+   "addr": "0x0FE9",
+   "ins": 547,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "１０・・・９・・・８・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0049",
+   "addr": "0x1056",
+   "ins": 566,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}なんかやばそうだな{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0050",
+   "addr": "0x108C",
+   "ins": 571,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "早くここから脱出しよう！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0051",
+   "addr": "0x10E9",
+   "ins": 586,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 大丈夫か！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0052",
+   "addr": "0x112A",
+   "ins": 595,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} ええ、あたしは大丈夫{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0053",
+   "addr": "0x11C3",
+   "ins": 624,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} いったいなにが！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0054",
+   "addr": "0x120A",
+   "ins": 633,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} ・・・メイザース反応増大！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0055",
+   "addr": "0x1276",
+   "ins": 649,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}メイザース！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0056",
+   "addr": "0x1295",
+   "ins": 650,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "おいエディ、メイザースって何だよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0057",
+   "addr": "0x12BB",
+   "ins": 652,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}太古ノ昔ニ存在シタ文明ノ遺産{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0058",
+   "addr": "0x12E9",
+   "ins": 653,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}優レタ科学技術ヲ持ッテイタガ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0059",
+   "addr": "0x1317",
+   "ins": 654,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "滅ンデシマッタ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0060",
+   "addr": "0x1350",
+   "ins": 663,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 超古代文明ってやつか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0061",
+   "addr": "0x137B",
+   "ins": 667,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}滅ビノ前ニ科学者達ニヨッテ造ラレタ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0062",
+   "addr": "0x13AF",
+   "ins": 668,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ソノ名ハ・・・魔神（ﾏｼﾝ）メイザース{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0063",
+   "addr": "0x13F1",
+   "ins": 675,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} {indent}我の眠りを覚ます者どもよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0064",
+   "addr": "0x1435",
+   "ins": 682,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "神である我の眠りを覚ますことは{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0065",
+   "addr": "0x1458",
+   "ins": 683,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "万死に値する{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0066",
+   "addr": "0x1470",
+   "ins": 686,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "この地球にあだなす者どもよ愚か者よ・・・滅ぶがよい！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0067",
+   "addr": "0x14CB",
+   "ins": 696,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0068",
+   "addr": "0x14F8",
+   "ins": 703,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{clear}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0069",
+   "addr": "0x1510",
+   "ins": 708,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}お、お兄ちゃん！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0070",
+   "addr": "0x156B",
+   "ins": 722,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{clear}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0071",
+   "addr": "0x1583",
+   "ins": 727,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} これは！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0072",
+   "addr": "0x15B0",
+   "ins": 734,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{clear}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0073",
+   "addr": "0x15ED",
+   "ins": 746,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイ！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0074",
+   "addr": "0x1619",
+   "ins": 753,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{clear}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0075",
+   "addr": "0x1656",
+   "ins": 765,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 俺達をどうするつもりだ！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A2:0076",
+   "addr": "0x1693",
+   "ins": 772,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{clear}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

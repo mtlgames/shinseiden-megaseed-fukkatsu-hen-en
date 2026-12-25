@@ -1,0 +1,295 @@
+{
+ "file": "DATA/MACRO/2/MEGA10B1.MSB",
+ "entries": [
+  {
+   "id": "MEGA10B1:0000",
+   "addr": "0x024E",
+   "ins": 107,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} エディどうだ？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0001",
+   "addr": "0x02AD",
+   "ins": 122,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} ユウキ・・・駄目ダ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0002",
+   "addr": "0x031B",
+   "ins": 138,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} マリィ達はどうしたのかしら？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0003",
+   "addr": "0x036C",
+   "ins": 147,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}姿は見えないな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0004",
+   "addr": "0x038A",
+   "ins": 148,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "この中にも見あたらないぞ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0005",
+   "addr": "0x03BB",
+   "ins": 154,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}これだけ探しても見つからないって・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0006",
+   "addr": "0x0405",
+   "ins": 160,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}まだ奴等との戦闘はあるんだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0007",
+   "addr": "0x042F",
+   "ins": 161,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "とにかくマリィ達を探そう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0008",
+   "addr": "0x0479",
+   "ins": 172,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} マリィー！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0009",
+   "addr": "0x04B7",
+   "ins": 180,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ミユちゃーん、返事してー！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0010",
+   "addr": "0x0506",
+   "ins": 189,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 奴等、絶対にゆるさねぇ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0011",
+   "addr": "0x0600",
+   "ins": 239,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} ふ、無駄なあがきを{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0012",
+   "addr": "0x0623",
+   "ins": 240,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} まぁ、奴にしては良くやったほうだけどね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0013",
+   "addr": "0x070C",
+   "ins": 279,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} 三軍将のキカン{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0014",
+   "addr": "0x0776",
+   "ins": 295,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} 同じく、リグナ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0015",
+   "addr": "0x07CE",
+   "ins": 308,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} くっ！こんな時に{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0016",
+   "addr": "0x07EE",
+   "ins": 310,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} こんな時だから来たのさ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0017",
+   "addr": "0x083B",
+   "ins": 319,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} セイは！セイを返して！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0018",
+   "addr": "0x0861",
+   "ins": 321,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} あきらめるんだね！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0019",
+   "addr": "0x0897",
+   "ins": 326,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}しかし・・さすがだな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0020",
+   "addr": "0x08BD",
+   "ins": 327,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "変身までしたミンを倒すとはなぁ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0021",
+   "addr": "0x0906",
+   "ins": 336,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} いいかげん観念して、ルマを返しやがれ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0022",
+   "addr": "0x093E",
+   "ins": 338,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}お前の妹か・・ミンの奴が管轄だったな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0023",
+   "addr": "0x0974",
+   "ins": 339,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "最後を飾る立派な業績を残していったぞ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0024",
+   "addr": "0x09B1",
+   "ins": 345,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマになにをした！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0025",
+   "addr": "0x09D5",
+   "ins": 347,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} 教えるわけにはいかんな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0026",
+   "addr": "0x09FD",
+   "ins": 349,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} お前らぁぁぁぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0027",
+   "addr": "0x0A32",
+   "ins": 355,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}わかってねぇな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10B1:0028",
+   "addr": "0x0A52",
+   "ins": 356,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "無駄なんだよ！おめぇらじゃなぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

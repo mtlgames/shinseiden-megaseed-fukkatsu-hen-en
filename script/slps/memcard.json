@@ -1,0 +1,317 @@
+{
+ "file": "SLPS_009.25",
+ "entries": [
+  {
+   "id": "SLPS:0x076384",
+   "offset": "0x076384",
+   "ram": "0x80085B84",
+   "len": 25,
+   "ptrs": [
+    "0x0763E4"
+   ],
+   "code_refs": [],
+   "box": "save_prompt",
+   "jp": "セーブをやり直しますか？{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0763A0",
+   "offset": "0x0763A0",
+   "ram": "0x80085BA0",
+   "len": 25,
+   "ptrs": [
+    "0x0763F8"
+   ],
+   "code_refs": [
+    {
+     "pc": "0x80044D80",
+     "kind": "pair"
+    },
+    {
+     "pc": "0x80045030",
+     "kind": "pair"
+    }
+   ],
+   "box": "save_prompt",
+   "jp": "セーブしてもいいですか？{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0763BC",
+   "offset": "0x0763BC",
+   "ram": "0x80085BBC",
+   "len": 25,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80045020",
+     "kind": "pair"
+    }
+   ],
+   "box": "save_prompt",
+   "jp": "上書きしてもいいですか？{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x076420",
+   "offset": "0x076420",
+   "ram": "0x80085C20",
+   "len": 73,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80044C48",
+     "kind": "pair"
+    },
+    {
+     "pc": "0x80044EE4",
+     "kind": "pair"
+    },
+    {
+     "pc": "0x80045194",
+     "kind": "pair"
+    }
+   ],
+   "box": "memcard_msg",
+   "jp": "メモリーカードの空きブロックが足りません別のメモリーカードを使って下さい{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x07646C",
+   "offset": "0x07646C",
+   "ram": "0x80085C6C",
+   "len": 60,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80044DD8",
+     "kind": "pair"
+    },
+    {
+     "pc": "0x800450A8",
+     "kind": "pair"
+    }
+   ],
+   "box": "memcard_msg",
+   "jp": "メモリーカードに書き込み中{nl}メモリーカードを抜かないで下さい{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0764A8",
+   "offset": "0x0764A8",
+   "ram": "0x80085CA8",
+   "len": 68,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80044ADC",
+     "kind": "pair"
+    }
+   ],
+   "box": "memcard_msg",
+   "jp": "メモリーカードをチェックしています{nl}メモリーカードを抜かないで下さい{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0764EC",
+   "offset": "0x0764EC",
+   "ram": "0x80085CEC",
+   "len": 56,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80044BA0",
+     "kind": "pair"
+    }
+   ],
+   "box": "memcard_msg",
+   "jp": "データのバージョンが違います{nl}このデータは使用できません{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x076524",
+   "offset": "0x076524",
+   "ram": "0x80085D24",
+   "len": 25,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80044C08",
+     "kind": "pair"
+    },
+    {
+     "pc": "0x80044C80",
+     "kind": "pair"
+    },
+    {
+     "pc": "0x80044F98",
+     "kind": "pair"
+    }
+   ],
+   "box": "memcard_msg",
+   "jp": "セーブデータがありません{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x076540",
+   "offset": "0x076540",
+   "ram": "0x80085D40",
+   "len": 31,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80044E2C",
+     "kind": "pair"
+    },
+    {
+     "pc": "0x800450EC",
+     "kind": "pair"
+    }
+   ],
+   "box": "memcard_msg",
+   "jp": "メモリーカードが交換されました{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x07706C",
+   "offset": "0x07706C",
+   "ram": "0x8008686C",
+   "len": 17,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8005E670",
+     "kind": "lwr"
+    }
+   ],
+   "box": "memcard_title",
+   "jp": "神聖伝メガシード{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "PS1 memory card Shift-JIS title; keep SC\\x11\\x01 at 0x77068; inside 0x200-byte memcard header block starting at 80086868"
+  },
+  {
+   "id": "SLPS:0x077268",
+   "offset": "0x077268",
+   "ram": "0x80086A68",
+   "len": 33,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8005E660",
+     "kind": "pair"
+    },
+    {
+     "pc": "0x8005E914",
+     "kind": "pair"
+    },
+    {
+     "pc": "0x8005EAC0",
+     "kind": "pair"
+    }
+   ],
+   "box": "memcard_msg",
+   "jp": "メモリーカードが差されていません{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x07728C",
+   "offset": "0x07728C",
+   "ram": "0x80086A8C",
+   "len": 29,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8005E964",
+     "kind": "pair"
+    },
+    {
+     "pc": "0x8005EC30",
+     "kind": "pair"
+    }
+   ],
+   "box": "memcard_msg",
+   "jp": "メモリーカードが壊れています{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0772AC",
+   "offset": "0x0772AC",
+   "ram": "0x80086AAC",
+   "len": 44,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8005EB00",
+     "kind": "pair"
+    }
+   ],
+   "box": "memcard_msg",
+   "jp": "メモリーカードがフォーマット{nl}されていません{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0772D8",
+   "offset": "0x0772D8",
+   "ram": "0x80086AD8",
+   "len": 62,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8005EB40",
+     "kind": "pair"
+    }
+   ],
+   "box": "memcard_msg",
+   "jp": "メモリーカードをフォーマットしますか？{nl}○（はい）×（いいえ）{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x077318",
+   "offset": "0x077318",
+   "ram": "0x80086B18",
+   "len": 37,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8005EBA0",
+     "kind": "pair"
+    }
+   ],
+   "box": "memcard_msg",
+   "jp": "メモリーカードをフォーマットしました{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x077340",
+   "offset": "0x077340",
+   "ram": "0x80086B40",
+   "len": 43,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8005EBE0",
+     "kind": "pair"
+    }
+   ],
+   "box": "memcard_msg",
+   "jp": "メモリーカードのフォーマットに失敗しました{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

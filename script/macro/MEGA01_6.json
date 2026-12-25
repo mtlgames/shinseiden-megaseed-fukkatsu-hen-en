@@ -1,0 +1,95 @@
+{
+ "file": "DATA/MACRO/MEGA01_6.MSB",
+ "entries": [
+  {
+   "id": "MEGA01_6:0000",
+   "addr": "0x0067",
+   "ins": 9,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} どうした、さっきの言葉は強がりかい{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_6:0001",
+   "addr": "0x00B1",
+   "ins": 14,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・ルマ・・・ルマ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_6:0002",
+   "addr": "0x00E1",
+   "ins": 16,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}安心したよ、バイオファイター{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_6:0003",
+   "addr": "0x0113",
+   "ins": 17,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "水中では私のほうが有利だね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_6:0004",
+   "addr": "0x0133",
+   "ins": 19,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} グォォォォォ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_6:0005",
+   "addr": "0x01F5",
+   "ins": 57,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}く、発現！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_6:0006",
+   "addr": "0x0215",
+   "ins": 58,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こいつ覚醒してるの！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_6:0007",
+   "addr": "0x0241",
+   "ins": 63,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ、ルマヲ・・カエセ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_6:0008",
+   "addr": "0x026B",
+   "ins": 65,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} 死んで行くお前に、誰が教えるか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

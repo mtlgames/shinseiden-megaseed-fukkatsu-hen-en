@@ -1,0 +1,905 @@
+{
+ "file": "DATA/MACRO/3/MEGA13B1.MSB",
+ "entries": [
+  {
+   "id": "MEGA13B1:0000",
+   "addr": "0x00EC",
+   "ins": 37,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} あなたがやったの{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0001",
+   "addr": "0x0110",
+   "ins": 39,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} なんのことだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0002",
+   "addr": "0x0153",
+   "ins": 48,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}とぼけないで{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0003",
+   "addr": "0x0184",
+   "ins": 53,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "、セイのことよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0004",
+   "addr": "0x01BC",
+   "ins": 61,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "覚醒させたんでしょ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0005",
+   "addr": "0x01D6",
+   "ins": 63,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}・・なんだ、君なら喜んでいると思ったが{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0006",
+   "addr": "0x020C",
+   "ins": 64,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちがうのか？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0007",
+   "addr": "0x0220",
+   "ins": 66,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}あたりまえよ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0008",
+   "addr": "0x023F",
+   "ins": 67,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あの子をこれ以上苦しませるつもり{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0009",
+   "addr": "0x0264",
+   "ins": 68,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いっそあのまま眠っていた方が幸せだわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0010",
+   "addr": "0x0290",
+   "ins": 70,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}戦力は多い方が良い{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0011",
+   "addr": "0x02B3",
+   "ins": 71,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "三軍将が居なくなったとはいえ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0012",
+   "addr": "0x02D4",
+   "ins": 72,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まだ奴がいる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0013",
+   "addr": "0x030D",
+   "ins": 81,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}大丈夫、この間のブレスオーとの戦いで{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0014",
+   "addr": "0x0343",
+   "ins": 82,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "データが残っていたわ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0015",
+   "addr": "0x0370",
+   "ins": 87,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "これで奴も終わりよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0016",
+   "addr": "0x038A",
+   "ins": 89,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} ・・・そうかな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0017",
+   "addr": "0x03AA",
+   "ins": 91,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} まだなにか？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0018",
+   "addr": "0x03CA",
+   "ins": 93,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}気づかないか{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0019",
+   "addr": "0x03E7",
+   "ins": 94,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ルマという少女が奴等にさらわれ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0020",
+   "addr": "0x0410",
+   "ins": 95,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そして戻ってきた{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0021",
+   "addr": "0x044D",
+   "ins": 104,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} まさか！そんなはずないわ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0022",
+   "addr": "0x047B",
+   "ins": 106,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}考えすぎかもしれんが{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0023",
+   "addr": "0x049F",
+   "ins": 107,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "君も同じ目にあってるではないか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0024",
+   "addr": "0x04C5",
+   "ins": 109,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}それは・・・もし、本当なら{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0025",
+   "addr": "0x04F1",
+   "ins": 110,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ユウキには辛い戦いになる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0026",
+   "addr": "0x0511",
+   "ins": 112,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}・・・あのメガシードを受け継いだ少年か{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0027",
+   "addr": "0x0548",
+   "ins": 113,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メガシードを受け継ぐ者は皆{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0028",
+   "addr": "0x0567",
+   "ins": 114,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "同じ運命を辿るのか・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0029",
+   "addr": "0x05C5",
+   "ins": 129,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}結果は見えているとでも？{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0030",
+   "addr": "0x0616",
+   "ins": 138,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "なら、あの子になんて言えばいいの？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0031",
+   "addr": "0x0640",
+   "ins": 140,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} 仕方がないことだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0032",
+   "addr": "0x0687",
+   "ins": 149,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そんなこと！わかってる{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0033",
+   "addr": "0x06B0",
+   "ins": 150,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それが人類、いえ地球の為だという事を！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0034",
+   "addr": "0x0701",
+   "ins": 158,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "でも！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0035",
+   "addr": "0x070F",
+   "ins": 160,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}いいか、もし奴が動きだしたら{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0036",
+   "addr": "0x073B",
+   "ins": 161,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "どうなるかわかっているはずだ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0037",
+   "addr": "0x075D",
+   "ins": 162,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "人は・・・・・・{pause}人でいられなくなる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0038",
+   "addr": "0x07AD",
+   "ins": 171,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0039",
+   "addr": "0x07C9",
+   "ins": 173,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}一時の感情に流され{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0040",
+   "addr": "0x07EB",
+   "ins": 174,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "大局を見失ってどうする{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0041",
+   "addr": "0x0806",
+   "ins": 175,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "君はそれで過去と同じ過ちをするつもりか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0042",
+   "addr": "0x0859",
+   "ins": 184,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そんなつもりは・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0043",
+   "addr": "0x087F",
+   "ins": 185,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ただ、あんなことは私だけで十分・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0044",
+   "addr": "0x08AB",
+   "ins": 187,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} 後悔しているのか？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0045",
+   "addr": "0x08CF",
+   "ins": 189,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いいえ、むしろ感謝しているわ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0046",
+   "addr": "0x08FD",
+   "ins": 190,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴等に復讐出来るのだから{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0047",
+   "addr": "0x0970",
+   "ins": 212,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}わたしだ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0048",
+   "addr": "0x098B",
+   "ins": 213,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・・そうか・・・わかった{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0049",
+   "addr": "0x09FC",
+   "ins": 232,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} 彼女が気がついたそうよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0050",
+   "addr": "0x0A26",
+   "ins": 234,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}歴史は繰り返される・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0051",
+   "addr": "0x0A4E",
+   "ins": 235,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "よくある言い回しだが、それを忘れるな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0052",
+   "addr": "0x0A7A",
+   "ins": 237,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0053",
+   "addr": "0x0BCE",
+   "ins": 303,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 大丈夫なのか？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0054",
+   "addr": "0x0C00",
+   "ins": 308,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}もう、心配性なんだから{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0055",
+   "addr": "0x0C26",
+   "ins": 309,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "大丈夫だって{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0056",
+   "addr": "0x0C4C",
+   "ins": 316,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 失礼するよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0057",
+   "addr": "0x0D49",
+   "ins": 365,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} ルマちゃん、大丈夫！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0058",
+   "addr": "0x0D7F",
+   "ins": 370,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} ミユさん、なんでここに{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0059",
+   "addr": "0x0DA5",
+   "ins": 372,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}あたしもユウキ君同様{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0060",
+   "addr": "0x0DC9",
+   "ins": 373,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ここでお世話になってるの{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0061",
+   "addr": "0x0DE7",
+   "ins": 375,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} お兄ちゃん・・・も？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0062",
+   "addr": "0x0E1D",
+   "ins": 380,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ああ、後で説明する{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0063",
+   "addr": "0x0EF1",
+   "ins": 418,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}感動の再会を邪魔して悪いんだが{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0064",
+   "addr": "0x0F1F",
+   "ins": 419,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "彼女に聞きたいことがある{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0065",
+   "addr": "0x0F4F",
+   "ins": 424,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} あたしに・・・ですか？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0066",
+   "addr": "0x0F75",
+   "ins": 426,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}バイドナーに囚われている間{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0067",
+   "addr": "0x0F9F",
+   "ins": 427,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴らは君に何か言っていなかったか？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0068",
+   "addr": "0x0FC7",
+   "ins": 429,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} 何か・・・ですか？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0069",
+   "addr": "0x0FE9",
+   "ins": 431,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}そう・・・適正がどうしたとか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0070",
+   "addr": "0x1015",
+   "ins": 432,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "素質があるとか・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0071",
+   "addr": "0x1067",
+   "ins": 445,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} セイ、何が言いたい！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0072",
+   "addr": "0x108D",
+   "ins": 447,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユウキ、気持ちはわかる{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0073",
+   "addr": "0x10B4",
+   "ins": 448,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "だが・・・・・・非常に重要なことだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0074",
+   "addr": "0x1114",
+   "ins": 461,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}・・・さぁ・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0075",
+   "addr": "0x1132",
+   "ins": 462,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お兄ちゃんが襲われた後の記憶が{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0076",
+   "addr": "0x1155",
+   "ins": 463,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あんまりなくって・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0077",
+   "addr": "0x1171",
+   "ins": 465,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} そうか・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0078",
+   "addr": "0x11C6",
+   "ins": 479,
+   "speaker": "アナウンス",
+   "box": "dialogue",
+   "jp": "{color:0E}アナウンス{color:0F}{nl} {indent}敵バイドナー戦闘員多数接近！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0079",
+   "addr": "0x11F8",
+   "ins": 480,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジーン特殊部隊はただちに戦闘態勢へ移行{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0080",
+   "addr": "0x1236",
+   "ins": 485,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}やつら、ここの場所を！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0081",
+   "addr": "0x125D",
+   "ins": 486,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "やはりブレスオーの奴が・・・{pause}いくぞ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0082",
+   "addr": "0x1365",
+   "ins": 534,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ、ごめん・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0083",
+   "addr": "0x138A",
+   "ins": 535,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "全てを説明する時間がないんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0084",
+   "addr": "0x13BE",
+   "ins": 540,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}お兄ちゃん・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0085",
+   "addr": "0x13DE",
+   "ins": 541,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あたしは大丈夫よ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0086",
+   "addr": "0x141F",
+   "ins": 550,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} 私がルマちゃんを見てるから{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0087",
+   "addr": "0x146E",
+   "ins": 559,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そうか・・・{pause}でも・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0088",
+   "addr": "0x14D0",
+   "ins": 571,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わかった、行って来る{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13B1:0089",
+   "addr": "0x1558",
+   "ins": 598,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} すぐ戻るから{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "file": "DATA/MACRO/4/BTL07_1.MSB",
+ "entries": [
+  {
+   "id": "BTL07_1:0000",
+   "addr": "0x0396",
+   "ins": 162,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0001",
+   "addr": "0x04E7",
+   "ins": 215,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0002",
+   "addr": "0x04ED",
+   "ins": 216,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 ＭＭＡＳ装置を全て破壊する{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0003",
+   "addr": "0x051A",
+   "ins": 217,
+   "speaker": "",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 {indent}ユウキかセイかユイが{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0004",
+   "addr": "0x053F",
+   "ins": 218,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "倒れた場合{color:0F}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0005",
+   "addr": "0x0610",
+   "ins": 259,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}おっと、そこまでだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0006",
+   "addr": "0x0632",
+   "ins": 260,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "おい、セイ黙ってバイドナーとデートか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0007",
+   "addr": "0x065B",
+   "ins": 261,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ユイが怒るぞ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0008",
+   "addr": "0x0694",
+   "ins": 270,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}な、なに言ってるのよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0009",
+   "addr": "0x06BF",
+   "ins": 273,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "って・・・ゼグ、ユウキ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0010",
+   "addr": "0x06DD",
+   "ins": 275,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 待たせたな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0011",
+   "addr": "0x0709",
+   "ins": 280,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} あんまり遅いんで弱い奴しか残ってないぜ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0012",
+   "addr": "0x07A1",
+   "ins": 305,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} ターゲット・・バイオファイター・・確認{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0013",
+   "addr": "0x0817",
+   "ins": 319,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} お前は、ブレスオー！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0014",
+   "addr": "0x083D",
+   "ins": 321,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} バイオファイター消去プロジェクト再開{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0015",
+   "addr": "0x0889",
+   "ins": 326,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} こんな時に・・俺が行く！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0016",
+   "addr": "0x08B1",
+   "ins": 328,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}奴の目的は俺だけだ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0017",
+   "addr": "0x08D6",
+   "ins": 329,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "みんなは装置を破壊してくれ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0018",
+   "addr": "0x096E",
+   "ins": 359,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} {indent}お前達、いつまでそんな奴等に{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0019",
+   "addr": "0x099C",
+   "ins": 360,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "てこずっている{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0020",
+   "addr": "0x09F4",
+   "ins": 374,
+   "speaker": "ハンターン",
+   "box": "dialogue",
+   "jp": "{color:0E}ハンターン{color:0F}{nl} こ、これはリグナ様、申し訳ありません{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0021",
+   "addr": "0x0A40",
+   "ins": 379,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0022",
+   "addr": "0x0A54",
+   "ins": 381,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}わたしはバイドナー三軍将の一人{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0023",
+   "addr": "0x0A84",
+   "ins": 382,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "リグナ神使{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0024",
+   "addr": "0x0A93",
+   "ins": 383,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "我々の邪魔はさせん！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0025",
+   "addr": "0x0AC8",
+   "ins": 392,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} これは・・・どこかで聞いたことが・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0026",
+   "addr": "0x0B1F",
+   "ins": 399,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}エマージェンシー！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0027",
+   "addr": "0x0B43",
+   "ins": 400,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "セイ影響確率９８％{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0028",
+   "addr": "0x0B62",
+   "ins": 404,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} そうだ！この音でセイの奴{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0029",
+   "addr": "0x0C84",
+   "ins": 461,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} うわぁぁぁぁぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0030",
+   "addr": "0x0CB6",
+   "ins": 466,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ねぇ、どうしたのセイ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0031",
+   "addr": "0x0CDC",
+   "ins": 468,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} うう・・・うォォォォォ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0032",
+   "addr": "0x0D16",
+   "ins": 473,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} セイ、いい子だからこっちへおいで{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0033",
+   "addr": "0x0D48",
+   "ins": 475,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} セイ、行っちゃダメよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0034",
+   "addr": "0x0D6E",
+   "ins": 477,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}ええーい、うるさいガキだね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0035",
+   "addr": "0x0D9A",
+   "ins": 478,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "セイ、そいつもついでに連れておいでよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0036",
+   "addr": "0x0E2E",
+   "ins": 500,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} なにするのセイ、馬鹿なことはやめて{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0037",
+   "addr": "0x0E8E",
+   "ins": 513,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ブレスオー{nl} {indent}障害・・・多数{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0038",
+   "addr": "0x0EAE",
+   "ins": 514,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "プロジェクト一時休止{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0039",
+   "addr": "0x0F46",
+   "ins": 544,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} く、こんな所で・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0040",
+   "addr": "0x0FBE",
+   "ins": 564,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0041",
+   "addr": "0x104A",
+   "ins": 588,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 後は頼んだぞ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0042",
+   "addr": "0x10AD",
+   "ins": 605,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} みんな・・・すまない・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_1:0043",
+   "addr": "0x1118",
+   "ins": 622,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 約束・・・忘れないでね・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

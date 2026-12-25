@@ -1,0 +1,175 @@
+{
+ "file": "DATA/MACRO/4/BTL07_2.MSB",
+ "entries": [
+  {
+   "id": "BTL07_2:0000",
+   "addr": "0x058B",
+   "ins": 271,
+   "speaker": "ハンターン",
+   "box": "dialogue",
+   "jp": "{color:0E}ハンターン{color:0F}{nl} バイオファイターを近づけさせるな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0001",
+   "addr": "0x0604",
+   "ins": 289,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0002",
+   "addr": "0x06D0",
+   "ins": 320,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0003",
+   "addr": "0x06D6",
+   "ins": 321,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 セイかユイを救出する{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0004",
+   "addr": "0x06FD",
+   "ins": 322,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　　　　 （隣接すれば救出）{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0005",
+   "addr": "0x071D",
+   "ins": 323,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0006",
+   "addr": "0x078E",
+   "ins": 339,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} おい、セイ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0007",
+   "addr": "0x07BE",
+   "ins": 344,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} うがァァァァァ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0008",
+   "addr": "0x07DE",
+   "ins": 346,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} こいつ暴走してる！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0009",
+   "addr": "0x086A",
+   "ins": 369,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 大丈夫か！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0010",
+   "addr": "0x0898",
+   "ins": 374,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ・・・ユウキ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0011",
+   "addr": "0x08FE",
+   "ins": 393,
+   "speaker": "ハンターン",
+   "box": "dialogue",
+   "jp": "{color:0E}ハンターン{color:0F}{nl} {indent}くっ・・・さすがだ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0012",
+   "addr": "0x092C",
+   "ins": 394,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・リグナ様・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0013",
+   "addr": "0x0943",
+   "ins": 395,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "申し訳・・・ございま・・せん{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0014",
+   "addr": "0x09C9",
+   "ins": 419,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ごめん、助けられなくて・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0015",
+   "addr": "0x0A38",
+   "ins": 436,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL07_2:0016",
+   "addr": "0x0AA1",
+   "ins": 453,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ・・後はお前が・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

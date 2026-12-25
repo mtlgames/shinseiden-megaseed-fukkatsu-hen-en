@@ -1,0 +1,280 @@
+{
+ "file": "SLPS_009.25",
+ "entries": [
+  {
+   "id": "SLPS:0x007F58",
+   "offset": "0x007F58",
+   "ram": "0x80017758",
+   "len": 13,
+   "ptrs": [
+    "0x075ADC"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "ジーンの隊員{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007F68",
+   "offset": "0x007F68",
+   "ram": "0x80017768",
+   "len": 11,
+   "ptrs": [
+    "0x075AD8"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "レーザー砲{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007F74",
+   "offset": "0x007F74",
+   "ram": "0x80017774",
+   "len": 13,
+   "ptrs": [
+    "0x075AD4"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "ＭＭＡＳ装置{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007F84",
+   "offset": "0x007F84",
+   "ram": "0x80017784",
+   "len": 9,
+   "ptrs": [
+    "0x075ACC",
+    "0x075AD0"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "椅子の人{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007F90",
+   "offset": "0x007F90",
+   "ram": "0x80017790",
+   "len": 13,
+   "ptrs": [
+    "0x075AB8",
+    "0x075ABC",
+    "0x075AC0",
+    "0x075AC4",
+    "0x075AC8"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "倒れている人{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007FA0",
+   "offset": "0x007FA0",
+   "ram": "0x800177A0",
+   "len": 13,
+   "ptrs": [
+    "0x075AB4"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "アルマ親衛隊{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007FB0",
+   "offset": "0x007FB0",
+   "ram": "0x800177B0",
+   "len": 15,
+   "ptrs": [
+    "0x075AB0"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "スカイベクター{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007FC0",
+   "offset": "0x007FC0",
+   "ram": "0x800177C0",
+   "len": 13,
+   "ptrs": [
+    "0x075AAC"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "シーベクター{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007FD0",
+   "offset": "0x007FD0",
+   "ram": "0x800177D0",
+   "len": 15,
+   "ptrs": [
+    "0x075AA8"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "ランドベクター{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007FE0",
+   "offset": "0x007FE0",
+   "ram": "0x800177E0",
+   "len": 13,
+   "ptrs": [
+    "0x075AA0"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "サイトメガロ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x007FF0",
+   "offset": "0x007FF0",
+   "ram": "0x800177F0",
+   "len": 13,
+   "ptrs": [
+    "0x075A98"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "キャサヌール{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x008000",
+   "offset": "0x008000",
+   "ram": "0x80017800",
+   "len": 11,
+   "ptrs": [
+    "0x075A94"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "ハンターン{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x00800C",
+   "offset": "0x00800C",
+   "ram": "0x8001780C",
+   "len": 9,
+   "ptrs": [
+    "0x075A8C"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "ラクロス{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x008018",
+   "offset": "0x008018",
+   "ram": "0x80017818",
+   "len": 11,
+   "ptrs": [
+    "0x075A88"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "ミクソーマ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x008024",
+   "offset": "0x008024",
+   "ram": "0x80017824",
+   "len": 17,
+   "ptrs": [
+    "0x075A84"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "クロイツフェルト{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x008038",
+   "offset": "0x008038",
+   "ram": "0x80017838",
+   "len": 11,
+   "ptrs": [
+    "0x075A80"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "ヴァリオラ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x008044",
+   "offset": "0x008044",
+   "ram": "0x80017844",
+   "len": 11,
+   "ptrs": [
+    "0x075A74",
+    "0x075A78",
+    "0x075A7C"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "メイザース{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x008050",
+   "offset": "0x008050",
+   "ram": "0x80017850",
+   "len": 11,
+   "ptrs": [
+    "0x075A58",
+    "0x075A5C",
+    "0x075A60"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "ブレスオー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x00805C",
+   "offset": "0x00805C",
+   "ram": "0x8001785C",
+   "len": 15,
+   "ptrs": [
+    "0x075A48"
+   ],
+   "code_refs": [],
+   "box": "unit_name",
+   "jp": "Ａ・コマンダー{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

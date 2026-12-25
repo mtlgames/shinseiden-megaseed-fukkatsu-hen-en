@@ -1,0 +1,85 @@
+{
+ "file": "DATA/MACRO/4/MEGAEND4.MSB",
+ "entries": [
+  {
+   "id": "MEGAEND4:0000",
+   "addr": "0x0123",
+   "ins": 49,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} こんなところでなにを？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND4:0001",
+   "addr": "0x0170",
+   "ins": 58,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}空に・・・・流れ星が出ていたんで{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND4:0002",
+   "addr": "0x01A0",
+   "ins": 59,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "願い事をしていたんです{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND4:0003",
+   "addr": "0x01CF",
+   "ins": 65,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} 何を祈ったの{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND4:0004",
+   "addr": "0x0213",
+   "ins": 76,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ミユ{color:0F}{nl} {indent}みんなが・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND4:0005",
+   "addr": "0x0232",
+   "ins": 77,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ユウキ君が・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND4:0006",
+   "addr": "0x0249",
+   "ins": 78,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "無事に帰ってこれますようにって{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND4:0007",
+   "addr": "0x0293",
+   "ins": 89,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}マリィ{color:0F}{nl} そうか・・・・・・{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "file": "DATA/MACRO/2/MEGA08A3.MSB",
+ "entries": [
+  {
+   "id": "MEGA08A3:0000",
+   "addr": "0x0267",
+   "ins": 109,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}俺達にあの偽物を倒すことが出来ない以上{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0001",
+   "addr": "0x029D",
+   "ins": 110,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "どうしようもないな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0002",
+   "addr": "0x02ED",
+   "ins": 123,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} でも、黙っているわけにはいかないし{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0003",
+   "addr": "0x0331",
+   "ins": 128,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0004",
+   "addr": "0x0373",
+   "ins": 138,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} セイ、どうしたの？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0005",
+   "addr": "0x03A8",
+   "ins": 144,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ん・・何でもない・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0006",
+   "addr": "0x03CE",
+   "ins": 146,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} そう・・・この間の戦闘から変よ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0007",
+   "addr": "0x040F",
+   "ins": 152,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ああ大丈夫、気にしないでくれ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0008",
+   "addr": "0x0442",
+   "ins": 156,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} そう・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0009",
+   "addr": "0x0584",
+   "ins": 215,
+   "speaker": "オペレーター",
+   "box": "dialogue",
+   "jp": "{color:0E}オペレーター{color:0F}{nl} 敵バイドナーは第１６番地区に現れました{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0010",
+   "addr": "0x064E",
+   "ins": 247,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}総員第一種戦闘配置！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0011",
+   "addr": "0x0688",
+   "ins": 253,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジーン特殊部隊出動{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0012",
+   "addr": "0x06A6",
+   "ins": 256,
+   "speaker": "一同",
+   "box": "dialogue",
+   "jp": "{color:0E}一同{color:0F}{nl} 了解！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0013",
+   "addr": "0x090E",
+   "ins": 381,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0014",
+   "addr": "0x093C",
+   "ins": 386,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} セイ、どうした{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0015",
+   "addr": "0x0981",
+   "ins": 395,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}マリィ！俺は・・・俺の身体は・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0016",
+   "addr": "0x09B3",
+   "ins": 396,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・俺に投与されているメガシードは・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0017",
+   "addr": "0x0A04",
+   "ins": 404,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "本物のバイオファイターなんでしょうか？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0018",
+   "addr": "0x0A30",
+   "ins": 406,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}あたりまえだ、どうした、突然{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0019",
+   "addr": "0x0ABD",
+   "ins": 428,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}いえ、何でもないです{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0020",
+   "addr": "0x0AE2",
+   "ins": 429,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・・・・・行ってきます{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0021",
+   "addr": "0x0B96",
+   "ins": 464,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} ・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0022",
+   "addr": "0x0DD0",
+   "ins": 566,
+   "speaker": "偽バイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}偽バイオファイター{color:0F}{nl} 性懲りもなくまた来たのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0023",
+   "addr": "0x0E2B",
+   "ins": 575,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 俺が倒れても、仲間がきっとお前を倒す！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0024",
+   "addr": "0x0E76",
+   "ins": 581,
+   "speaker": "偽バイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}仲間だと・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0025",
+   "addr": "0x0EA2",
+   "ins": 582,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前達の中に我らと同じ者がいてもか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0026",
+   "addr": "0x0ECA",
+   "ins": 584,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 誰がてめぇの仲間だって言うんだよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0027",
+   "addr": "0x0EFE",
+   "ins": 586,
+   "speaker": "偽バイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}なんだ、お前知らないのか{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0028",
+   "addr": "0x0F35",
+   "ins": 587,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それで仲間だと、笑わせてくれる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0029",
+   "addr": "0x0FBA",
+   "ins": 611,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} でたらめなこと言わないで！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA08A3:0030",
+   "addr": "0x1009",
+   "ins": 620,
+   "speaker": "偽バイオファイター",
+   "box": "dialogue",
+   "jp": "{color:0E}偽バイオファイター{color:0F}{nl} {indent}幸せな奴等だ！やってしまえ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

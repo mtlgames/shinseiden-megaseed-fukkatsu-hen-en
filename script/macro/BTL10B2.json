@@ -1,0 +1,435 @@
+{
+ "file": "DATA/MACRO/5/BTL10B2.MSB",
+ "entries": [
+  {
+   "id": "BTL10B2:0000",
+   "addr": "0x0361",
+   "ins": 151,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0001",
+   "addr": "0x0534",
+   "ins": 213,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0002",
+   "addr": "0x053A",
+   "ins": 214,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 キカンを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0003",
+   "addr": "0x0559",
+   "ins": 215,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0004",
+   "addr": "0x05B2",
+   "ins": 229,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}ふっ、さすがはメガシードって所か{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0005",
+   "addr": "0x05E4",
+   "ins": 230,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺も本来の姿に戻らないとダメそうだな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0006",
+   "addr": "0x0620",
+   "ins": 235,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} お前もだと！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0007",
+   "addr": "0x063E",
+   "ins": 237,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}ああ、今の姿では力も能力も{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0008",
+   "addr": "0x066A",
+   "ins": 238,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "十分発揮出来ないからな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0009",
+   "addr": "0x0685",
+   "ins": 239,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "本来の姿に戻るとパワーのコントロールが{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0010",
+   "addr": "0x06B0",
+   "ins": 240,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "出来なくて、つい簡単に殺してしまう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0011",
+   "addr": "0x06EA",
+   "ins": 245,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}お前はどのくらい保つかな・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0012",
+   "addr": "0x071A",
+   "ins": 246,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "くっくく、せいぜい俺を楽しませてくれよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0013",
+   "addr": "0x0758",
+   "ins": 251,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} ウガガガガガガ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0014",
+   "addr": "0x0802",
+   "ins": 285,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} どれ、相手をしてやる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0015",
+   "addr": "0x0863",
+   "ins": 301,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}さぁて{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0016",
+   "addr": "0x087B",
+   "ins": 302,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "どいつから血祭りにあげてやろうか・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0017",
+   "addr": "0x0934",
+   "ins": 324,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} セイ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0018",
+   "addr": "0x095C",
+   "ins": 329,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 大丈夫か・・ユイ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0019",
+   "addr": "0x097C",
+   "ins": 331,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 本当にセイなの{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0020",
+   "addr": "0x099A",
+   "ins": 333,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}ああ・・・俺だ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0021",
+   "addr": "0x09BE",
+   "ins": 334,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "待たせ・・・たな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0022",
+   "addr": "0x09D4",
+   "ins": 336,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 本当に大丈夫なの！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0023",
+   "addr": "0x0A77",
+   "ins": 356,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} はぁ・・はぁ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0024",
+   "addr": "0x0AAB",
+   "ins": 361,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}貴様ぁ、ミューソルジャーの分際で！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0025",
+   "addr": "0x0ADF",
+   "ins": 362,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ほぉ・・・その体で俺とやるつもりかよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0026",
+   "addr": "0x0B09",
+   "ins": 364,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}・・・ああ・・お前ぐらいなら・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0027",
+   "addr": "0x0B39",
+   "ins": 365,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "これで・・十分だ・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0028",
+   "addr": "0x0B66",
+   "ins": 371,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}ふっ、俺もなめられたもんだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0029",
+   "addr": "0x0B99",
+   "ins": 374,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "おめぇ・・・死ぬぜ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0030",
+   "addr": "0x0BE8",
+   "ins": 389,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}な、なぜだ・・俺が・・負けるなんて・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0031",
+   "addr": "0x0C20",
+   "ins": 390,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "くっ、やはり・・伝説の通り{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0032",
+   "addr": "0x0C3F",
+   "ins": 391,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・というわけか・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0033",
+   "addr": "0x0C58",
+   "ins": 392,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}・・・でももう遅い{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0034",
+   "addr": "0x0C7C",
+   "ins": 393,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アルマ様が復活なされた・・・今{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0035",
+   "addr": "0x0C9F",
+   "ins": 394,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前らに明日は来ない・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0036",
+   "addr": "0x0CBC",
+   "ins": 395,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}自分達の生い立ちを呪うがいい{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0037",
+   "addr": "0x0CEA",
+   "ins": 396,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・・じゃあな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0038",
+   "addr": "0x0D66",
+   "ins": 420,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマを返せぇぇぇぇぇ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0039",
+   "addr": "0x0DCF",
+   "ins": 437,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0040",
+   "addr": "0x0E5B",
+   "ins": 461,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} すまない・・・俺は・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0041",
+   "addr": "0x0EC4",
+   "ins": 478,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} すまない・・・撤退する{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL10B2:0042",
+   "addr": "0x0F2B",
+   "ins": 495,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 信じてる・・・絶対・・・勝つって・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

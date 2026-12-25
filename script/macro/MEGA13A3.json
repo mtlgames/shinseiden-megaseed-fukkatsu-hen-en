@@ -1,0 +1,565 @@
+{
+ "file": "DATA/MACRO/3/MEGA13A3.MSB",
+ "entries": [
+  {
+   "id": "MEGA13A3:0000",
+   "addr": "0x0205",
+   "ins": 90,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} メ、メイザース{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0001",
+   "addr": "0x0251",
+   "ins": 101,
+   "speaker": "一同",
+   "box": "dialogue",
+   "jp": "{color:0E}一同{color:0F}{nl} ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0002",
+   "addr": "0x029F",
+   "ins": 118,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}・・我は・・万物ノ創造主・・メイザース{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0003",
+   "addr": "0x02EF",
+   "ins": 123,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "我の眠りを妨げ・・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0004",
+   "addr": "0x030C",
+   "ins": 124,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "再び我の邪魔をするか、愚か者{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0005",
+   "addr": "0x0340",
+   "ins": 129,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}機械のくせに、神様になったつもりかよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0006",
+   "addr": "0x0376",
+   "ins": 130,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ふざけんな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0007",
+   "addr": "0x039B",
+   "ins": 136,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}貴様たちは考えたことがあるのか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0008",
+   "addr": "0x03CF",
+   "ins": 137,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "一度この世界が滅んだことを{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0009",
+   "addr": "0x03EF",
+   "ins": 139,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} それはお前を造った文明のことだろ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0010",
+   "addr": "0x0421",
+   "ins": 141,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}それもある・・・だが人間を含めた{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0011",
+   "addr": "0x0457",
+   "ins": 142,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "全生命体が滅んだとしたらどうだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0012",
+   "addr": "0x047B",
+   "ins": 144,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}なに言ってる{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0013",
+   "addr": "0x0499",
+   "ins": 145,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そんなことあるわけないだろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0014",
+   "addr": "0x04BA",
+   "ins": 146,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}俺達や他の生き物だって{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0015",
+   "addr": "0x04E2",
+   "ins": 147,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こうして生きているじゃねぇか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0016",
+   "addr": "0x0504",
+   "ins": 149,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}それでは汝らに問う{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0017",
+   "addr": "0x052D",
+   "ins": 150,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "なぜお前達に生き物全てに{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0018",
+   "addr": "0x054A",
+   "ins": 151,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マシンナリー・マークが存在するのだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0019",
+   "addr": "0x0572",
+   "ins": 153,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} そ、それは・・・{pause}お前らが埋め込んだから{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0020",
+   "addr": "0x05AB",
+   "ins": 155,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}愚かな、一体この世界にどのくらいの{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0021",
+   "addr": "0x05E3",
+   "ins": 156,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "生命体が存在すると思っている{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0022",
+   "addr": "0x0605",
+   "ins": 158,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}そ、それは・・・{pause}う、うるせぇ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0023",
+   "addr": "0x0636",
+   "ins": 159,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}生物の授業を聞きに来たわけじゃねぇ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0024",
+   "addr": "0x067F",
+   "ins": 164,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・ユウキ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0025",
+   "addr": "0x069D",
+   "ins": 165,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・メイザースノ言ッテイルコトハ本当ダ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0026",
+   "addr": "0x06C9",
+   "ins": 167,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} おい、お前まで冗談言うつもりか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0027",
+   "addr": "0x070B",
+   "ins": 172,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}我の使命はこの世界の復活と{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0028",
+   "addr": "0x073B",
+   "ins": 173,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "秩序を保つこと{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0029",
+   "addr": "0x074E",
+   "ins": 174,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "再びこの世界が破壊されぬ為に存在する{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0030",
+   "addr": "0x0777",
+   "ins": 175,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}しかし・・・メガシード{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0031",
+   "addr": "0x07A4",
+   "ins": 176,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前は我が造りし生命ではない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0032",
+   "addr": "0x07C5",
+   "ins": 177,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "我の管理出来ない、完全なる生命体だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0033",
+   "addr": "0x07EC",
+   "ins": 178,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}そんなものを手に入れた人間どもが{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0034",
+   "addr": "0x0822",
+   "ins": 179,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "なにをするかわかっている{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0035",
+   "addr": "0x083F",
+   "ins": 180,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}我の手を離れ、かつてのようにこの世界を{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0036",
+   "addr": "0x087B",
+   "ins": 181,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "滅ぼすだけだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0037",
+   "addr": "0x08B2",
+   "ins": 190,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} だからって俺たち人間を滅ぼすのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0038",
+   "addr": "0x08E2",
+   "ins": 192,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}滅ぼすわけではない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0039",
+   "addr": "0x090A",
+   "ins": 193,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}我が管理しこの世界に秩序を取り戻す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0040",
+   "addr": "0x0942",
+   "ins": 194,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マシンナリー・マークはその為に{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0041",
+   "addr": "0x0965",
+   "ins": 195,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "必要なモノ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0042",
+   "addr": "0x0974",
+   "ins": 196,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}我は、この世界を復活する為に{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0043",
+   "addr": "0x09A6",
+   "ins": 197,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "エネルギーを使い尽くしてしまった{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0044",
+   "addr": "0x09CC",
+   "ins": 198,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "だが、悠久の時を経て我は復活する{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0045",
+   "addr": "0x09F1",
+   "ins": 199,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}今こそ人類を、いや全ての生命を{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0046",
+   "addr": "0x0A25",
+   "ins": 200,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "コントロールし秩序を得るのだ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0047",
+   "addr": "0x0A47",
+   "ins": 201,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "故にメガシード、お前の存在が邪魔だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0048",
+   "addr": "0x0A83",
+   "ins": 206,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}俺たち人間はそんなに愚かじゃない{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0049",
+   "addr": "0x0AB4",
+   "ins": 207,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前に操られなくても何とかしてみせる！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0050",
+   "addr": "0x0AF3",
+   "ins": 213,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}無駄なことだ、我に逆らいし者どもよ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0051",
+   "addr": "0x0B2C",
+   "ins": 214,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "創造主である我の手によって{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0052",
+   "addr": "0x0B4B",
+   "ins": 215,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "消滅するがよい{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0053",
+   "addr": "0x0B9A",
+   "ins": 231,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}はいそうですかって納得できるかよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0054",
+   "addr": "0x0BDF",
+   "ins": 236,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}みんな、行くぜ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A3:0055",
+   "addr": "0x0C01",
+   "ins": 237,
+   "speaker": "一同",
+   "box": "dialogue",
+   "jp": "{color:0E}一同{color:0F}{nl} おう！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

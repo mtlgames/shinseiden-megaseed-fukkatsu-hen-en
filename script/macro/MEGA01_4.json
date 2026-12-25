@@ -1,0 +1,515 @@
+{
+ "file": "DATA/MACRO/MEGA01_4.MSB",
+ "entries": [
+  {
+   "id": "MEGA01_4:0000",
+   "addr": "0x007E",
+   "ins": 12,
+   "speaker": "ランドベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}力の差がありすぎる{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0001",
+   "addr": "0x00AA",
+   "ins": 13,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "て、撤退だぁぁぁぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0002",
+   "addr": "0x01B2",
+   "ins": 67,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}・・・う、ううん{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0003",
+   "addr": "0x021E",
+   "ins": 83,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}あたし{br}　・{br}　・{br}お兄・・ちゃん{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0004",
+   "addr": "0x0260",
+   "ins": 89,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ルマ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0005",
+   "addr": "0x02AD",
+   "ins": 98,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}あたし・・・確か怪物に・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0006",
+   "addr": "0x0357",
+   "ins": 127,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} そうだ、お兄ちゃん大丈夫なの！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0007",
+   "addr": "0x03AB",
+   "ins": 137,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・そ、それは・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0008",
+   "addr": "0x04A0",
+   "ins": 184,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} てめぇ！ルマになにする！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0009",
+   "addr": "0x04DC",
+   "ins": 189,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} こいつは、メガシードの代わりになる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0010",
+   "addr": "0x0514",
+   "ins": 191,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} メガシード・・・なんのことだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0011",
+   "addr": "0x0544",
+   "ins": 193,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}何も知らないんだね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0012",
+   "addr": "0x056C",
+   "ins": 194,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まぁいいわ、これで帳消しになる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0013",
+   "addr": "0x05A2",
+   "ins": 199,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ルマ{color:0F}{nl} {indent}ちょっと、何するのよ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0014",
+   "addr": "0x05C9",
+   "ins": 200,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いや、放してよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0015",
+   "addr": "0x05F6",
+   "ins": 207,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} もらっていくぞ！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0016",
+   "addr": "0x0661",
+   "ins": 224,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ルマ{color:0F}{nl} お兄ちゃーーーーん！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0017",
+   "addr": "0x06B9",
+   "ins": 238,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}ルマ！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0018",
+   "addr": "0x06F9",
+   "ins": 246,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}おい・・冗談だろ・・・{br}戻ってこいよ！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0019",
+   "addr": "0x0773",
+   "ins": 261,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ルマァァァァァァッ！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0020",
+   "addr": "0x07E5",
+   "ins": 280,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}・・・う、ううん・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0021",
+   "addr": "0x088D",
+   "ins": 308,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} ば、化物！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0022",
+   "addr": "0x08B9",
+   "ins": 313,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} グオォォォ・・・{pause}ル・・・・{pause}ルマ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0023",
+   "addr": "0x08FD",
+   "ins": 318,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}な、なによ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0024",
+   "addr": "0x0917",
+   "ins": 319,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "化物がなんであたしの名前知ってるの！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0025",
+   "addr": "0x0941",
+   "ins": 321,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ル・・・{pause}ルマ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0026",
+   "addr": "0x0966",
+   "ins": 323,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}やめて、あんたみたいな化け物に{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0027",
+   "addr": "0x0994",
+   "ins": 324,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "知り合いはいないわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0028",
+   "addr": "0x09AC",
+   "ins": 326,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ・・・{pause}ルマ・・・{pause}ルマ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0029",
+   "addr": "0x0A03",
+   "ins": 335,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} イヤ！こないでって言ってるでしょ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0030",
+   "addr": "0x0C3B",
+   "ins": 447,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} 化け物になっても妹は覚えているのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0031",
+   "addr": "0x0C85",
+   "ins": 452,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}何・・どういうこと{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0032",
+   "addr": "0x0CA7",
+   "ins": 453,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・お兄ちゃんを返してよ!{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0033",
+   "addr": "0x0CC6",
+   "ins": 455,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}にぶい子だね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0034",
+   "addr": "0x0CE8",
+   "ins": 456,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前の兄なら、そこにいるじゃないか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0035",
+   "addr": "0x0D6B",
+   "ins": 479,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ルマ{color:0F}{nl} {indent}・・・！！{pause}そ、そんな・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0036",
+   "addr": "0x0DE2",
+   "ins": 496,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "本当に・・・・{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0037",
+   "addr": "0x0E08",
+   "ins": 501,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お兄ちゃんなの！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0038",
+   "addr": "0x0E43",
+   "ins": 510,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ル{pause}・・・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0039",
+   "addr": "0x0E62",
+   "ins": 511,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ルマ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0040",
+   "addr": "0x0F42",
+   "ins": 556,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ルマ{color:0F}{nl} ！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0041",
+   "addr": "0x0FFF",
+   "ins": 594,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ル・マ！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0042",
+   "addr": "0x1041",
+   "ins": 603,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} こいつは、メガシードの代わりになる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0043",
+   "addr": "0x1079",
+   "ins": 605,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ・・・{pause}ルマ・・・{pause}ルマ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0044",
+   "addr": "0x10AB",
+   "ins": 607,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} {indent}ふははは、お前の妹なら{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0045",
+   "addr": "0x10D7",
+   "ins": 608,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あの方のお役に立てそうだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0046",
+   "addr": "0x1107",
+   "ins": 613,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} もらっていくぞバイオファイター{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0047",
+   "addr": "0x1180",
+   "ins": 630,
+   "speaker": "ルマ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ルマ{color:0F}{nl} お兄ちゃーーーーん！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0048",
+   "addr": "0x11C6",
+   "ins": 641,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}ルマ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0049",
+   "addr": "0x1208",
+   "ins": 649,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}ルマヲ・・ルマを返せ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_4:0050",
+   "addr": "0x126F",
+   "ins": 664,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ウオォォォォォォォォォォ！！{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,715 @@
+{
+ "file": "DATA/MACRO/4/BTL03_2.MSB",
+ "entries": [
+  {
+   "id": "BTL03_2:0000",
+   "addr": "0x028B",
+   "ins": 113,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0001",
+   "addr": "0x0520",
+   "ins": 216,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0002",
+   "addr": "0x0526",
+   "ins": 217,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 ミクソーマを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0003",
+   "addr": "0x0549",
+   "ins": 218,
+   "speaker": "敗北条件 ユウキかセイが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキかセイが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0004",
+   "addr": "0x05BE",
+   "ins": 239,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} な、なんだ、この音は{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0005",
+   "addr": "0x06C0",
+   "ins": 288,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ・・・う・・・うわぁぁぁぁぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0006",
+   "addr": "0x07FB",
+   "ins": 335,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} おい、どうしたんだよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0007",
+   "addr": "0x0835",
+   "ins": 340,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} グオォォォォォォ！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0008",
+   "addr": "0x08B5",
+   "ins": 362,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な、なにしやがる！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0009",
+   "addr": "0x08D9",
+   "ins": 363,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "てめぇ、やっぱりダマしやがったな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0010",
+   "addr": "0x0917",
+   "ins": 370,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な、なんだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0011",
+   "addr": "0x0933",
+   "ins": 371,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "てめぇ、やろうってのか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0012",
+   "addr": "0x0951",
+   "ins": 373,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}う・・・ううう{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0013",
+   "addr": "0x096F",
+   "ins": 374,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{pause}ウアァァァァァァァ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0014",
+   "addr": "0x0A91",
+   "ins": 419,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}な、なんだ・・・こいつ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0015",
+   "addr": "0x0AB9",
+   "ins": 420,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "どっちの味方なんだ！？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0016",
+   "addr": "0x0B16",
+   "ins": 437,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} {indent}ほほほほほ、やはりね{br}{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0017",
+   "addr": "0x0B3D",
+   "ins": 438,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "思ったとおりだわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0018",
+   "addr": "0x0B65",
+   "ins": 443,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 誰だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0019",
+   "addr": "0x0BE0",
+   "ins": 464,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}あたしを覚えてないなんて{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0020",
+   "addr": "0x0C08",
+   "ins": 465,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まったく、あんたバカ？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0021",
+   "addr": "0x0C24",
+   "ins": 467,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0022",
+   "addr": "0x0C39",
+   "ins": 468,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前は、この間の・・・アレな奴{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0023",
+   "addr": "0x0C5D",
+   "ins": 470,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}いい、もう一度言うから{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0024",
+   "addr": "0x0C83",
+   "ins": 471,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "よく覚えておきなさいよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0025",
+   "addr": "0x0C9E",
+   "ins": 472,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}この世で最高の頭脳と美貌の持ち主{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0026",
+   "addr": "0x0CCE",
+   "ins": 473,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "三軍将の一人、Ｄｒ.ミンよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0027",
+   "addr": "0x0CED",
+   "ins": 475,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}・・・・で{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0028",
+   "addr": "0x0D09",
+   "ins": 476,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こいつに何をしたんだよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0029",
+   "addr": "0x0D27",
+   "ins": 478,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}何・・・って、あたしはこの男の{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0030",
+   "addr": "0x0D55",
+   "ins": 479,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マシンナリー・マークを利用しただけよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0031",
+   "addr": "0x0D7F",
+   "ins": 481,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・マシン・・ナリー・・マーク・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0032",
+   "addr": "0x0DB5",
+   "ins": 483,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} もう！本当におバカな奴ね！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0033",
+   "addr": "0x0DF1",
+   "ins": 488,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} {indent}つまり、その男の自我はない{br}{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0034",
+   "addr": "0x0E1E",
+   "ins": 489,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まだ不完全だが{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0035",
+   "addr": "0x0E31",
+   "ins": 490,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "我々の操り人形だということ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0036",
+   "addr": "0x0E63",
+   "ins": 495,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ・・・う・・・ううう・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0037",
+   "addr": "0x0E9F",
+   "ins": 500,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}おっと、今戻られては面白くない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0038",
+   "addr": "0x0ECD",
+   "ins": 501,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "さぁ、もっとやってちょうだい！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0039",
+   "addr": "0x0F03",
+   "ins": 506,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} 了解{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0040",
+   "addr": "0x0F46",
+   "ins": 518,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} うぉぉォォォ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0041",
+   "addr": "0x100A",
+   "ins": 557,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0042",
+   "addr": "0x1030",
+   "ins": 562,
+   "speaker": "ミクソーマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミクソーマ{color:0F}{nl} お前は、このミクソーマが相手してやる！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0043",
+   "addr": "0x10B8",
+   "ins": 578,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{page}{color:0E}ミクソーマ{color:0F}{nl} 食らえ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0044",
+   "addr": "0x1124",
+   "ins": 600,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} う・・ううう・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0045",
+   "addr": "0x115F",
+   "ins": 607,
+   "speaker": "ミクソーマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミクソーマ{color:0F}{nl} まだ、まだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0046",
+   "addr": "0x11B5",
+   "ins": 622,
+   "speaker": "ミクソーマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミクソーマ{color:0F}{nl} どうした、バイオファイター{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0047",
+   "addr": "0x120F",
+   "ins": 634,
+   "speaker": "ミクソーマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミクソーマ{color:0F}{nl} {indent}ふはははは{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0048",
+   "addr": "0x122F",
+   "ins": 635,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そろそろ力尽きてきたか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0049",
+   "addr": "0x124A",
+   "ins": 636,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "え、バイオファイターさんよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0050",
+   "addr": "0x127C",
+   "ins": 641,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・うグッ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0051",
+   "addr": "0x12A7",
+   "ins": 645,
+   "speaker": "ミクソーマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミクソーマ{color:0F}{nl} {indent}すでに弱っている貴様に{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0052",
+   "addr": "0x12D3",
+   "ins": 646,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "この高さは耐えられまい！{br}{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0053",
+   "addr": "0x12F1",
+   "ins": 647,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "死ね！バイオファイター！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0054",
+   "addr": "0x14E6",
+   "ins": 744,
+   "speaker": "ミクソーマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミクソーマ{color:0F}{nl} {indent}な、なに！翼だと！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0055",
+   "addr": "0x1522",
+   "ins": 749,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ま、まさか形態変化！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0056",
+   "addr": "0x1677",
+   "ins": 815,
+   "speaker": "ミン",
+   "box": "dialogue",
+   "jp": "{color:0E}ミン{color:0F}{nl} {indent}さすがはメガシードね{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0057",
+   "addr": "0x169B",
+   "ins": 816,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あたしを傷つけたのは許せないけど{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0058",
+   "addr": "0x16C0",
+   "ins": 817,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "成長ぶりに免じて見逃してあげるわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0059",
+   "addr": "0x172E",
+   "ins": 836,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} {indent}これがメガシードの力か{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0060",
+   "addr": "0x1756",
+   "ins": 837,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "興味深いな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0061",
+   "addr": "0x1765",
+   "ins": 838,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} {indent}生き延びられれば{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0062",
+   "addr": "0x1787",
+   "ins": 839,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "満月の晩にでも再会しよう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0063",
+   "addr": "0x1800",
+   "ins": 862,
+   "speaker": "ミクソーマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミクソーマ{color:0F}{nl} な、なんで俺がぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0064",
+   "addr": "0x188C",
+   "ins": 886,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ、必ず助けてやる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0065",
+   "addr": "0x18F3",
+   "ins": 903,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0066",
+   "addr": "0x197F",
+   "ins": 927,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 俺は・・・俺は・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0067",
+   "addr": "0x19E4",
+   "ins": 944,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}くっ・・・こんなところで！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0068",
+   "addr": "0x1A0E",
+   "ins": 945,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "生身では、これが限界か！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0069",
+   "addr": "0x1A7E",
+   "ins": 965,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ごめん、力になれなくて{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL03_2:0070",
+   "addr": "0x1AA4",
+   "ins": 966,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あれが完成してればこんな奴等に！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

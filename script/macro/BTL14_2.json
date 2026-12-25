@@ -1,0 +1,495 @@
+{
+ "file": "DATA/MACRO/5/BTL14_2.MSB",
+ "entries": [
+  {
+   "id": "BTL14_2:0000",
+   "addr": "0x02AA",
+   "ins": 123,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0001",
+   "addr": "0x0724",
+   "ins": 329,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0002",
+   "addr": "0x072A",
+   "ins": 330,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 メイザースを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0003",
+   "addr": "0x074D",
+   "ins": 331,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0004",
+   "addr": "0x07AC",
+   "ins": 346,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}ふははははは、さすがメガシード{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0005",
+   "addr": "0x07E0",
+   "ins": 347,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "この程度の相手をさせて申し訳ない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0006",
+   "addr": "0x0805",
+   "ins": 348,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}さぁ、ワタシのかわいい子らよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0007",
+   "addr": "0x0837",
+   "ins": 349,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こやつを消去してしまえ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0008",
+   "addr": "0x0867",
+   "ins": 354,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}てめぇ、汚ねぇぞ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0009",
+   "addr": "0x088B",
+   "ins": 355,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "俺とサシで勝負しろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0010",
+   "addr": "0x08B8",
+   "ins": 361,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}ふはははははは、消え去れメガシード{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0011",
+   "addr": "0x08F0",
+   "ins": 362,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "永遠にな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0012",
+   "addr": "0x09C0",
+   "ins": 408,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}メイザース、強すぎる{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0013",
+   "addr": "0x09E6",
+   "ins": 409,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こんな奴、倒すことなんかできるのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0014",
+   "addr": "0x0B15",
+   "ins": 463,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} おいおい、だらしないぞ泣き言なんて{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0015",
+   "addr": "0x0B59",
+   "ins": 468,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} セイ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0016",
+   "addr": "0x0BBB",
+   "ins": 484,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} やっぱりあたし達がいないと困るみたいね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0017",
+   "addr": "0x0BF1",
+   "ins": 486,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ユイ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0018",
+   "addr": "0x0C62",
+   "ins": 507,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} なんとか間に合ったようだな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0019",
+   "addr": "0x0C8C",
+   "ins": 509,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ゼグ、みんなどうやって{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0020",
+   "addr": "0x0CC6",
+   "ins": 514,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}あの後シャトルを使って{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0021",
+   "addr": "0x0CEC",
+   "ins": 515,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前を追ってきたのさ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0022",
+   "addr": "0x0D05",
+   "ins": 516,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メイザース覚悟しろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0023",
+   "addr": "0x0D44",
+   "ins": 525,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}くっくくくくく{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0024",
+   "addr": "0x0D68",
+   "ins": 526,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前達が侵入した事を{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0025",
+   "addr": "0x0D81",
+   "ins": 527,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "知らないとでも思っているのか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0026",
+   "addr": "0x0DA2",
+   "ins": 528,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "これで我に拳を上げる者を{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0027",
+   "addr": "0x0DBF",
+   "ins": 529,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "完全に消去出来る{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0028",
+   "addr": "0x0DE7",
+   "ins": 534,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} お前の計算通りってことか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0029",
+   "addr": "0x0E22",
+   "ins": 540,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}そうだ、お前達が居なくなった地上など{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0030",
+   "addr": "0x0E5C",
+   "ins": 541,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "たやすく制圧できる{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0031",
+   "addr": "0x0E73",
+   "ins": 542,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "既にその準備に入ったがな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0032",
+   "addr": "0x0EA3",
+   "ins": 547,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} その前にお前を叩き潰すわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0033",
+   "addr": "0x0ECB",
+   "ins": 549,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} さぁ、デリートしてしまえ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0034",
+   "addr": "0x0F29",
+   "ins": 562,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}魔神メイザース！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0035",
+   "addr": "0x0F4B",
+   "ins": 563,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ルマのかたきだ、ぶっ壊してやる！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0036",
+   "addr": "0x0F83",
+   "ins": 568,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} ふ、お前ごときに我を倒すことは不可能！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0037",
+   "addr": "0x1175",
+   "ins": 658,
+   "speaker": "メイザース",
+   "box": "dialogue",
+   "jp": "{color:0E}メイザース{color:0F}{nl} {indent}そろそろ終わりにしてやる・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0038",
+   "addr": "0x11AA",
+   "ins": 659,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メガシード！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0039",
+   "addr": "0x12DB",
+   "ins": 723,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 奴を・・・倒すのは・・・俺・・・だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0040",
+   "addr": "0x134E",
+   "ins": 738,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ふはははははは{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0041",
+   "addr": "0x136E",
+   "ins": 739,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "永き戦いについに終止符がうたれた！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0042",
+   "addr": "0x1395",
+   "ins": 740,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "これで我の世界創造は完成する{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0043",
+   "addr": "0x13B6",
+   "ins": 741,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "さらばだメガシード、永遠にな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0044",
+   "addr": "0x13D7",
+   "ins": 742,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ふはははははは{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0045",
+   "addr": "0x142C",
+   "ins": 759,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} 後ハ・・・頼ム・・・ユウキ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0046",
+   "addr": "0x14BC",
+   "ins": 783,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 力になれなくて・・ごめん{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0047",
+   "addr": "0x1525",
+   "ins": 800,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 必ず、奴を止めろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL14_2:0048",
+   "addr": "0x1588",
+   "ins": 817,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} なんで！ここまで来たのに！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

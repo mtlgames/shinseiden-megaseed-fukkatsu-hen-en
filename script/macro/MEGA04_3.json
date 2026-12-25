@@ -1,0 +1,105 @@
+{
+ "file": "DATA/MACRO/MEGA04_3.MSB",
+ "entries": [
+  {
+   "id": "MEGA04_3:0000",
+   "addr": "0x00B9",
+   "ins": 25,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} ちっ、邪魔が入りおったか・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_3:0001",
+   "addr": "0x00F7",
+   "ins": 29,
+   "speaker": "？？？",
+   "box": "dialogue",
+   "jp": "{color:0E}？？？{color:0F}{nl} こんなもんだろ、引くぞ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_3:0002",
+   "addr": "0x0184",
+   "ins": 52,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} こ、これはキカン軍師{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_3:0003",
+   "addr": "0x01AC",
+   "ins": 54,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} ブレスオーの奴が気になるな・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_3:0004",
+   "addr": "0x01DE",
+   "ins": 56,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}と、いいますと・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_3:0005",
+   "addr": "0x0206",
+   "ins": 57,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "やはり落下の衝撃で・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_3:0006",
+   "addr": "0x0224",
+   "ins": 59,
+   "speaker": "キカン",
+   "box": "dialogue",
+   "jp": "{color:0E}キカン{color:0F}{nl} {indent}それもあるが・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_3:0007",
+   "addr": "0x0248",
+   "ins": 60,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴ぁ俺達とは違うからな{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_3:0008",
+   "addr": "0x0264",
+   "ins": 61,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まぁいい、行くぞ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_3:0009",
+   "addr": "0x02A7",
+   "ins": 73,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} はっ{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

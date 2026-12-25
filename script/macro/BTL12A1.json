@@ -1,0 +1,135 @@
+{
+ "file": "DATA/MACRO/5/BTL12A1.MSB",
+ "entries": [
+  {
+   "id": "BTL12A1:0000",
+   "addr": "0x01A5",
+   "ins": 65,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}オペレーションシフト{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12A1:0001",
+   "addr": "0x01D0",
+   "ins": 66,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・ターゲットロック{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12A1:0002",
+   "addr": "0x01EA",
+   "ins": 67,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メガシード消去プログラム再起動{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12A1:0003",
+   "addr": "0x024F",
+   "ins": 85,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12A1:0004",
+   "addr": "0x02E3",
+   "ins": 110,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12A1:0005",
+   "addr": "0x02E9",
+   "ins": 111,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 ブレスオーを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12A1:0006",
+   "addr": "0x030C",
+   "ins": 112,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12A1:0007",
+   "addr": "0x0381",
+   "ins": 131,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} くっ、くそぉぉぉぉぉっ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12A1:0008",
+   "addr": "0x03EC",
+   "ins": 148,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12A1:0009",
+   "addr": "0x0478",
+   "ins": 172,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} く、力が・・・俺では力になれないのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12A1:0010",
+   "addr": "0x04ED",
+   "ins": 189,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12A1:0011",
+   "addr": "0x0552",
+   "ins": 206,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12A1:0012",
+   "addr": "0x0570",
+   "ins": 207,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

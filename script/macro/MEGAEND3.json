@@ -1,0 +1,935 @@
+{
+ "file": "DATA/MACRO/3/MEGAEND3.MSB",
+ "entries": [
+  {
+   "id": "MEGAEND3:0000",
+   "addr": "0x0243",
+   "ins": 110,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 終わったぜ・・・・ルマ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0001",
+   "addr": "0x02A8",
+   "ins": 122,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} さぁ、地球へ帰ろう！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0002",
+   "addr": "0x02DE",
+   "ins": 127,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}そうね・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0003",
+   "addr": "0x02FC",
+   "ins": 128,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マリィやミユちゃんが待ってるもんね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0004",
+   "addr": "0x035B",
+   "ins": 140,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 特にユウキはね！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0005",
+   "addr": "0x03B3",
+   "ins": 153,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} な、なにいってんだよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0006",
+   "addr": "0x0400",
+   "ins": 162,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 帰るぞ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0007",
+   "addr": "0x055B",
+   "ins": 232,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ちっ、道連れにするつもりか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0008",
+   "addr": "0x05C1",
+   "ins": 245,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 急ぐぞ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0009",
+   "addr": "0x0A45",
+   "ins": 476,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 時間がない、急げ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0010",
+   "addr": "0x0C2C",
+   "ins": 571,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、エディ後はお前達だけだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0011",
+   "addr": "0x1655",
+   "ins": 1114,
+   "speaker": "ブレスオーＮｏ５３１",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオーＮｏ５３１{color:0F}{nl} 戦闘プログラム開始！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0012",
+   "addr": "0x16AE",
+   "ins": 1123,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} こいつ最後まで邪魔するつもりか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0013",
+   "addr": "0x1705",
+   "ins": 1132,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ！時間がない！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0014",
+   "addr": "0x178F",
+   "ins": 1154,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ゼグ、ごめん！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0015",
+   "addr": "0x181A",
+   "ins": 1178,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、なにを・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0016",
+   "addr": "0x1850",
+   "ins": 1183,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} エディ、扉を閉めろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0017",
+   "addr": "0x1946",
+   "ins": 1234,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、エディ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0018",
+   "addr": "0x1991",
+   "ins": 1245,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}セイ{color:0F}{nl} お前死ぬつもりじゃないだろうな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0019",
+   "addr": "0x19EB",
+   "ins": 1256,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユイ{color:0F}{nl} {indent}ユウキ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0020",
+   "addr": "0x1A02",
+   "ins": 1257,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミユちゃんやマリィが待ってるんだから{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0021",
+   "addr": "0x1A57",
+   "ins": 1268,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}みんな・・後を頼む・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0022",
+   "addr": "0x1A80",
+   "ins": 1269,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} エディ、上げてくれ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0023",
+   "addr": "0x1DE6",
+   "ins": 1451,
+   "speaker": "オペレーター",
+   "box": "dialogue",
+   "jp": "{color:0E}オペレーター{color:0F}{nl} 月に高エネルギー反応！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0024",
+   "addr": "0x1E39",
+   "ins": 1461,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}マリィ{color:0F}{nl} 何か起こったわね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0025",
+   "addr": "0x1E81",
+   "ins": 1470,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ミユ{color:0F}{nl} ユウキ君・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0026",
+   "addr": "0x20B4",
+   "ins": 1571,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} ユウキの奴なにやってる！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0027",
+   "addr": "0x2101",
+   "ins": 1580,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユイ{color:0F}{nl} 大丈夫・・・よね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0028",
+   "addr": "0x2122",
+   "ins": 1582,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}セイ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0029",
+   "addr": "0x2158",
+   "ins": 1589,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 通信が入ってる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0030",
+   "addr": "0x2230",
+   "ins": 1634,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} みんな無事か{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0031",
+   "addr": "0x22CC",
+   "ins": 1661,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユイ{color:0F}{nl} それが・・・ユウキとエディがまだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0032",
+   "addr": "0x2310",
+   "ins": 1667,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} どういうことだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0033",
+   "addr": "0x2357",
+   "ins": 1676,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ミユ{color:0F}{nl} マリィさん、それじゃあユウキ君は！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0034",
+   "addr": "0x2615",
+   "ins": 1820,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ユウキから連絡ないんですか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0035",
+   "addr": "0x26A5",
+   "ins": 1841,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} どうした！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0036",
+   "addr": "0x27C9",
+   "ins": 1895,
+   "speaker": "オペレーター",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}オペレーター{color:0F}{nl} {indent}高エネルギー反応なお増大{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0037",
+   "addr": "0x27FA",
+   "ins": 1896,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "月で大規模な爆発があった模様です{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0038",
+   "addr": "0x286A",
+   "ins": 1912,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ミユ{color:0F}{nl} 嫌ぁぁぁぁ！ユウキ君！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0039",
+   "addr": "0x29DA",
+   "ins": 1982,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 冗談だろ！ユウキ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0040",
+   "addr": "0x2A24",
+   "ins": 1992,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}セイ{color:0F}{nl} 馬鹿野郎！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0041",
+   "addr": "0x2A67",
+   "ins": 2002,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユイ{color:0F}{nl} そんな・・・うそ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0042",
+   "addr": "0x2D1F",
+   "ins": 2147,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} ユウキ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0043",
+   "addr": "0x2D5E",
+   "ins": 2156,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} ユウキ君・・・・・・・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0044",
+   "addr": "0x2F60",
+   "ins": 2258,
+   "speaker": "オペレーター",
+   "box": "dialogue",
+   "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}反応あります！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0045",
+   "addr": "0x2F86",
+   "ins": 2259,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いました・・・メガシードです{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0046",
+   "addr": "0x31B7",
+   "ins": 2370,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 見て！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0047",
+   "addr": "0x32BC",
+   "ins": 2416,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}セイ{color:0F}{nl} ったく最後まで心配させやがって{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0048",
+   "addr": "0x3310",
+   "ins": 2425,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ゼグ{color:0F}{nl} 帰ったらまた説教しなきゃな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0049",
+   "addr": "0x3397",
+   "ins": 2450,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 無事なんだな{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0050",
+   "addr": "0x33C5",
+   "ins": 2456,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}ああ、もう駄目かと思ったけど{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0051",
+   "addr": "0x33F7",
+   "ins": 2458,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "準備しているやつがあったから助かったぜ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0052",
+   "addr": "0x344B",
+   "ins": 2468,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}俺達のシャトルでは回収できない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0053",
+   "addr": "0x347C",
+   "ins": 2470,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あっちで落ち合おう{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0054",
+   "addr": "0x3494",
+   "ins": 2473,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} わかった{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0055",
+   "addr": "0x34D7",
+   "ins": 2483,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}待ってるからね・・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0056",
+   "addr": "0x3516",
+   "ins": 2490,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "みんなで{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0057",
+   "addr": "0x3527",
+   "ins": 2494,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ああ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0058",
+   "addr": "0x356C",
+   "ins": 2504,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 悪い{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0059",
+   "addr": "0x359F",
+   "ins": 2513,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0060",
+   "addr": "0x35BF",
+   "ins": 2520,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0061",
+   "addr": "0x35DF",
+   "ins": 2527,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "もうすぐ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0062",
+   "addr": "0x3605",
+   "ins": 2534,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0063",
+   "addr": "0x3625",
+   "ins": 2541,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0064",
+   "addr": "0x3645",
+   "ins": 2548,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "電磁層に{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0065",
+   "addr": "0x366B",
+   "ins": 2555,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0066",
+   "addr": "0x368B",
+   "ins": 2562,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0067",
+   "addr": "0x36AB",
+   "ins": 2569,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0068",
+   "addr": "0x399C",
+   "ins": 2724,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} ユウキ、無事なの{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0069",
+   "addr": "0x39BD",
+   "ins": 2725,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ああ、足があるから幽霊じゃないな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0070",
+   "addr": "0x3A3A",
+   "ins": 2741,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}待ってる・・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0071",
+   "addr": "0x3A5C",
+   "ins": 2742,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "帰ってきたら・・・話があるの{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0072",
+   "addr": "0x3CFF",
+   "ins": 2871,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}エディ{color:0F}{nl} ドウシテ・・・ウソヲ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0073",
+   "addr": "0x3D4B",
+   "ins": 2881,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ・・・なんでかな・・・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0074",
+   "addr": "0x3D87",
+   "ins": 2888,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}エディ{color:0F}{nl} {indent}コノカプセルハ、アノ爆発ニヨッテ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0075",
+   "addr": "0x3DBA",
+   "ins": 2889,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "機能ガ不完全、トテモ大気圏突破ハ無理{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0076",
+   "addr": "0x3DF6",
+   "ins": 2895,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}エディ{color:0F}{nl} 生存確率ハ・・・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0077",
+   "addr": "0x3E2C",
+   "ins": 2902,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} いいよ、別に・・・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0078",
+   "addr": "0x3E51",
+   "ins": 2905,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}エディ{color:0F}{nl} ・・・・・・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0079",
+   "addr": "0x3E8D",
+   "ins": 2913,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}最後に・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0080",
+   "addr": "0x3EAC",
+   "ins": 2914,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "恨んだりしたけど・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0081",
+   "addr": "0x3EC9",
+   "ins": 2915,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こんな事になってすまない{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0082",
+   "addr": "0x3EF9",
+   "ins": 2921,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} メガシードが消えちまうな・・・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0083",
+   "addr": "0x3F3D",
+   "ins": 2928,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}エディ{color:0F}{nl} {indent}謝ルノハ、コチラノ方ダ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0084",
+   "addr": "0x3F7A",
+   "ins": 2934,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "君ノ妹サンマデ巻込ンデシマッタ・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0085",
+   "addr": "0x3FA5",
+   "ins": 2935,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "スマナイ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0086",
+   "addr": "0x3FB3",
+   "ins": 2938,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ・・・・・・・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0087",
+   "addr": "0x40B1",
+   "ins": 2984,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} 地球ノ引力ニツカマッタ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0088",
+   "addr": "0x40FE",
+   "ins": 2994,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} 地球か・・・{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0089",
+   "addr": "0x412F",
+   "ins": 3000,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} {indent}なぁ・・俺・・この星の命を守ったのか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0090",
+   "addr": "0x4166",
+   "ins": 3001,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それとも生き残るチャンスを放棄したのか{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0091",
+   "addr": "0x41A5",
+   "ins": 3008,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}エディ{color:0F}{nl} 大気圏突入！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGAEND3:0092",
+   "addr": "0x41D7",
+   "ins": 3015,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ユウキ{color:0F}{nl} ごめん、約束守れそうにないな・・・{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

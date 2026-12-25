@@ -1,0 +1,405 @@
+{
+ "file": "DATA/MACRO/5/BTL12B1.MSB",
+ "entries": [
+  {
+   "id": "BTL12B1:0000",
+   "addr": "0x0389",
+   "ins": 161,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0001",
+   "addr": "0x044A",
+   "ins": 192,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0002",
+   "addr": "0x0450",
+   "ins": 193,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 マシンを全て倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0003",
+   "addr": "0x0473",
+   "ins": 194,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0004",
+   "addr": "0x04C7",
+   "ins": 208,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}駄目だ、間に合わない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0005",
+   "addr": "0x04ED",
+   "ins": 209,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ここを捨てて脱出しろ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0006",
+   "addr": "0x050D",
+   "ins": 212,
+   "speaker": "アナウンス",
+   "box": "dialogue",
+   "jp": "{color:0E}アナウンス{color:0F}{nl} 自爆システム作動カウントダウン{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0007",
+   "addr": "0x0553",
+   "ins": 217,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} くそぉぉぉぉ間に合わないのかよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0008",
+   "addr": "0x058B",
+   "ins": 220,
+   "speaker": "アナウンス",
+   "box": "dialogue",
+   "jp": "{color:0E}アナウンス{color:0F}{nl} １０・・・９・・・８・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0009",
+   "addr": "0x05DA",
+   "ins": 227,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 駄目だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0010",
+   "addr": "0x05F6",
+   "ins": 230,
+   "speaker": "アナウンス",
+   "box": "dialogue",
+   "jp": "{color:0E}アナウンス{color:0F}{nl} ７・・・６・・・５・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0011",
+   "addr": "0x0643",
+   "ins": 237,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} どうして、誰か止めてぇぇぇぇ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0012",
+   "addr": "0x0677",
+   "ins": 240,
+   "speaker": "アナウンス",
+   "box": "dialogue",
+   "jp": "{color:0E}アナウンス{color:0F}{nl} ４・・・３・・・２・・・１・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0013",
+   "addr": "0x06AC",
+   "ins": 241,
+   "speaker": "アナウンス",
+   "box": "dialogue",
+   "jp": "{color:0E}アナウンス{color:0F}{nl} {indent}自爆システム解除されました{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0014",
+   "addr": "0x06DC",
+   "ins": 242,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "これより通常プログラムにシフトします{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0015",
+   "addr": "0x0718",
+   "ins": 247,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}どうしたんだ？{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0016",
+   "addr": "0x0738",
+   "ins": 248,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "爆発しないぜ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0017",
+   "addr": "0x075C",
+   "ins": 253,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}システムが復旧中で詳しくはわからない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0018",
+   "addr": "0x0792",
+   "ins": 254,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "誰かが中枢部の電源装置を破壊したようだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0019",
+   "addr": "0x08C7",
+   "ins": 313,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} なんとか間に合ったみたいだな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0020",
+   "addr": "0x0912",
+   "ins": 320,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} セイ、大丈夫なの！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0021",
+   "addr": "0x0934",
+   "ins": 322,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}ああ、まだ体が思うように動かない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0022",
+   "addr": "0x0964",
+   "ins": 323,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "心配・・・かけたな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0023",
+   "addr": "0x098E",
+   "ins": 328,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} いったい何があったんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0024",
+   "addr": "0x09B6",
+   "ins": 330,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}詳しくは俺もわからないが・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0025",
+   "addr": "0x09E4",
+   "ins": 331,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ただ、気がつく前に声が聞こえたんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0026",
+   "addr": "0x0A2B",
+   "ins": 338,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 声って{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0027",
+   "addr": "0x0A41",
+   "ins": 340,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}仲間があぶない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0028",
+   "addr": "0x0A5F",
+   "ins": 341,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前の力が必要だって{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0029",
+   "addr": "0x0A86",
+   "ins": 345,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} それは・・・誰？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0030",
+   "addr": "0x0AA6",
+   "ins": 347,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} わからない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0031",
+   "addr": "0x0AD2",
+   "ins": 352,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ユイの声じゃないのかよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0032",
+   "addr": "0x0B0C",
+   "ins": 357,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}な、なにいってんのよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0033",
+   "addr": "0x0B30",
+   "ins": 358,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "一緒に戦ってたじゃない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0034",
+   "addr": "0x0B4B",
+   "ins": 359,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "もう、いいかげんにしてよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0035",
+   "addr": "0x0BD6",
+   "ins": 385,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ま、まだ・・・俺には・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0036",
+   "addr": "0x0C43",
+   "ins": 402,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0037",
+   "addr": "0x0CCF",
+   "ins": 426,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} く、力が・・・俺では力になれないのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0038",
+   "addr": "0x0D44",
+   "ins": 443,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL12B1:0039",
+   "addr": "0x0DA9",
+   "ins": 460,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 信じてる・・・絶対・・・勝つって・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

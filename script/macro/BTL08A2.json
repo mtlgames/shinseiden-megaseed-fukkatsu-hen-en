@@ -1,0 +1,545 @@
+{
+ "file": "DATA/MACRO/5/BTL08A2.MSB",
+ "entries": [
+  {
+   "id": "BTL08A2:0000",
+   "addr": "0x03B6",
+   "ins": 162,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0001",
+   "addr": "0x054D",
+   "ins": 225,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0002",
+   "addr": "0x0553",
+   "ins": 226,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 キャサヌールを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0003",
+   "addr": "0x0578",
+   "ins": 227,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0004",
+   "addr": "0x05C4",
+   "ins": 238,
+   "speaker": "キャサヌール",
+   "box": "dialogue",
+   "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}無駄なことだと、わかったか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0005",
+   "addr": "0x05F6",
+   "ins": 239,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前は俺には勝てないんだよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0006",
+   "addr": "0x062A",
+   "ins": 244,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} お・・・俺は・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0007",
+   "addr": "0x066D",
+   "ins": 251,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、自分を信じるんだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0008",
+   "addr": "0x0697",
+   "ins": 253,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ゼグ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0009",
+   "addr": "0x06D2",
+   "ins": 260,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} そうよ、あんたはまだ負けていない！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0010",
+   "addr": "0x0704",
+   "ins": 262,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・ユイ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0011",
+   "addr": "0x073F",
+   "ins": 269,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}お前は妹を助けるんだろ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0012",
+   "addr": "0x0765",
+   "ins": 270,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こんな所で倒れてどうする！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0013",
+   "addr": "0x0785",
+   "ins": 272,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・セイ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0014",
+   "addr": "0x07C0",
+   "ins": 279,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}メガシード真ノ力・・・唱エヨ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0015",
+   "addr": "0x07EE",
+   "ins": 280,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・ビューク・イーデンゴー{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0016",
+   "addr": "0x0810",
+   "ins": 282,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・エディ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0017",
+   "addr": "0x0840",
+   "ins": 287,
+   "speaker": "キャサヌール",
+   "box": "dialogue",
+   "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}えーい、うるさい！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0018",
+   "addr": "0x086A",
+   "ins": 288,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こいつはもう終わりだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0019",
+   "addr": "0x0886",
+   "ins": 290,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・みんな・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0020",
+   "addr": "0x08AA",
+   "ins": 292,
+   "speaker": "キャサヌール",
+   "box": "dialogue",
+   "jp": "{color:0E}キャサヌール{color:0F}{nl} さぁ、覚悟をきめろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0021",
+   "addr": "0x08D6",
+   "ins": 294,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}越えてやる！俺はお前を！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0022",
+   "addr": "0x0900",
+   "ins": 295,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いや、俺自身を超えてやる！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0023",
+   "addr": "0x0941",
+   "ins": 302,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} 唱エヨ、ビューク・イーデンゴー{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0024",
+   "addr": "0x0971",
+   "ins": 304,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}うぉぉぉぉぉぉっ！！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0025",
+   "addr": "0x0997",
+   "ins": 305,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ビュウゥク・イィィィデンゴォォォォ！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0026",
+   "addr": "0x0A5E",
+   "ins": 342,
+   "speaker": "キャサヌール",
+   "box": "dialogue",
+   "jp": "{color:0E}キャサヌール{color:0F}{nl} そ、そんな・・馬鹿な！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0027",
+   "addr": "0x0AAB",
+   "ins": 349,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}バイオファイター究極形態{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0028",
+   "addr": "0x0AD5",
+   "ins": 350,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メガシード{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0029",
+   "addr": "0x0AF7",
+   "ins": 355,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} メガシード・・・これがか・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0030",
+   "addr": "0x0B37",
+   "ins": 360,
+   "speaker": "キャサヌール",
+   "box": "dialogue",
+   "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}そ、そんな！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0031",
+   "addr": "0x0B5B",
+   "ins": 361,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "な、なんだ・・・こいつのパワーは・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0032",
+   "addr": "0x0B86",
+   "ins": 362,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "くそぉー！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0033",
+   "addr": "0x0C45",
+   "ins": 400,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} お、お前はあの時のミューソルジャー！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0034",
+   "addr": "0x0C8D",
+   "ins": 405,
+   "speaker": "キャサヌール",
+   "box": "dialogue",
+   "jp": "{color:0E}キャサヌール{color:0F}{nl} おのれ、よくも俺様の変身を！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0035",
+   "addr": "0x0CC1",
+   "ins": 407,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}いいかげん、あきらめろ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0036",
+   "addr": "0x0CE9",
+   "ins": 408,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "所詮偽者のてめぇの力じゃ無理なんだよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0037",
+   "addr": "0x0D13",
+   "ins": 410,
+   "speaker": "キャサヌール",
+   "box": "dialogue",
+   "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}冗談じゃない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0038",
+   "addr": "0x0D44",
+   "ins": 413,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "たとえ貴様が究極形態だろうと{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0039",
+   "addr": "0x0D65",
+   "ins": 414,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "このまま黙ってやられはしない！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0040",
+   "addr": "0x0DE3",
+   "ins": 436,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}さぁ、約束だったろ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0041",
+   "addr": "0x0E07",
+   "ins": 437,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ルマの居場所を教えろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0042",
+   "addr": "0x0E35",
+   "ins": 442,
+   "speaker": "キャサヌール",
+   "box": "dialogue",
+   "jp": "{color:0E}キャサヌール{color:0F}{nl} {indent}・・・ふっ・・・もう遅いわ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0043",
+   "addr": "0x0E6D",
+   "ins": 443,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "我ら・・アルマ様・・復活の・・為・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0044",
+   "addr": "0x0E97",
+   "ins": 445,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}おい、アルマって何だよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0045",
+   "addr": "0x0EC0",
+   "ins": 447,
+   "speaker": "キャサヌール",
+   "box": "dialogue",
+   "jp": "{color:0E}キャサヌール{color:0F}{nl} ・・・申し訳ありませんアルマ様！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0046",
+   "addr": "0x0F13",
+   "ins": 456,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}アルマの復活の為{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0047",
+   "addr": "0x0F36",
+   "ins": 457,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "いったいアルマって・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0048",
+   "addr": "0x0FB8",
+   "ins": 481,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 俺自身に・・・負けたのか・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0049",
+   "addr": "0x1029",
+   "ins": 498,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0050",
+   "addr": "0x10B5",
+   "ins": 522,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} 後は頼んだぞ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0051",
+   "addr": "0x1118",
+   "ins": 539,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} すまない・・・撤退する{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0052",
+   "addr": "0x117F",
+   "ins": 556,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL08A2:0053",
+   "addr": "0x119D",
+   "ins": 557,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

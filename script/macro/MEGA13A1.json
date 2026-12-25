@@ -1,0 +1,785 @@
+{
+ "file": "DATA/MACRO/3/MEGA13A1.MSB",
+ "entries": [
+  {
+   "id": "MEGA13A1:0000",
+   "addr": "0x0132",
+   "ins": 54,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} アルマが復活したそうよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0001",
+   "addr": "0x015C",
+   "ins": 56,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} なに、奴が！何故{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0002",
+   "addr": "0x017E",
+   "ins": 58,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} たぶんユウキの妹を利用したんでしょう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0003",
+   "addr": "0x01B6",
+   "ins": 60,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}ユウキ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0004",
+   "addr": "0x01D2",
+   "ins": 61,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あのメガシードを受け継いだ少年か{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0005",
+   "addr": "0x021F",
+   "ins": 70,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そう彼にとって{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0006",
+   "addr": "0x023F",
+   "ins": 71,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "もっとも辛い戦いになるわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0007",
+   "addr": "0x025F",
+   "ins": 73,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} 仕方がないことだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0008",
+   "addr": "0x0294",
+   "ins": 79,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}わかってる{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0009",
+   "addr": "0x02D6",
+   "ins": 87,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それが人類、いえ地球の為だという事を！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0010",
+   "addr": "0x0327",
+   "ins": 95,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "でも！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0011",
+   "addr": "0x0335",
+   "ins": 97,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} {indent}いいか、奴が動きだすんだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0012",
+   "addr": "0x035D",
+   "ins": 98,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そうなっては全てが無駄に終わる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0013",
+   "addr": "0x0396",
+   "ins": 104,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} ・・・あなたはそういって私の息子に・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0014",
+   "addr": "0x03D0",
+   "ins": 106,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} 後悔しているのか？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0015",
+   "addr": "0x0407",
+   "ins": 112,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いいえ、むしろ感謝している{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0016",
+   "addr": "0x0434",
+   "ins": 113,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴等に復讐出来るのだから{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0017",
+   "addr": "0x04B6",
+   "ins": 139,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}わたしだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0018",
+   "addr": "0x04D0",
+   "ins": 140,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・・そうか・・・わかった{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0019",
+   "addr": "0x04F1",
+   "ins": 141,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メンバー召集、作戦会議を始める{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0020",
+   "addr": "0x056B",
+   "ins": 162,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}バイドナーの本部の場所がわかったわ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0021",
+   "addr": "0x059F",
+   "ins": 163,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "おそらくアルマもそこに・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0022",
+   "addr": "0x05C3",
+   "ins": 165,
+   "speaker": "リィ",
+   "box": "dialogue",
+   "jp": "{color:0E}リィ{color:0F}{nl} 絶対に奴を止めるんだ、いいな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0023",
+   "addr": "0x08CF",
+   "ins": 312,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}作戦内容を伝える{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0024",
+   "addr": "0x08F2",
+   "ins": 313,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "三軍将がいないとはいえ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0025",
+   "addr": "0x090D",
+   "ins": 314,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴等は全力で我々を潰しに来る{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0026",
+   "addr": "0x092E",
+   "ins": 315,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}特にバイドナーの基地での戦闘は{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0027",
+   "addr": "0x095E",
+   "ins": 316,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こちらからのバックアップが出来ない{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0028",
+   "addr": "0x0986",
+   "ins": 317,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "十分に気をつけてくれ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0029",
+   "addr": "0x099F",
+   "ins": 318,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} 以上だ、何か質問は？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0030",
+   "addr": "0x09C4",
+   "ins": 319,
+   "speaker": "一同",
+   "box": "dialogue",
+   "jp": "{color:0E}一同{color:0F}{nl} {indent}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0031",
+   "addr": "0x0A07",
+   "ins": 327,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そうか・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0032",
+   "addr": "0x0A25",
+   "ins": 328,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "最後にこれだけは言わせてくれ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0033",
+   "addr": "0x0A59",
+   "ins": 333,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} みんな、必ず生きて帰って来るんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0034",
+   "addr": "0x0A8A",
+   "ins": 334,
+   "speaker": "一同",
+   "box": "dialogue",
+   "jp": "{color:0E}一同{color:0F}{nl} はい！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0035",
+   "addr": "0x0AB2",
+   "ins": 339,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} 作戦開始！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0036",
+   "addr": "0x0BE4",
+   "ins": 401,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、先行って待ってるぞ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0037",
+   "addr": "0x0C84",
+   "ins": 426,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ああ、すぐ行く{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0038",
+   "addr": "0x0CD1",
+   "ins": 437,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 俺行かなくちゃ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0039",
+   "addr": "0x0D28",
+   "ins": 449,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}あ、あのね・・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0040",
+   "addr": "0x0D4A",
+   "ins": 450,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あたしねどうしても伝えたいことがあるの{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0041",
+   "addr": "0x0DD9",
+   "ins": 471,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} な、なんだよ急にあらたまって{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0042",
+   "addr": "0x0E3E",
+   "ins": 483,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} {indent}だって、だってマリィさんが言ってた{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0043",
+   "addr": "0x0E70",
+   "ins": 484,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "これが最後の戦いになるかもしれないって{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0044",
+   "addr": "0x0E9C",
+   "ins": 486,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ああ、ルマを助ける最後のチャンスなんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0045",
+   "addr": "0x0F0C",
+   "ins": 499,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} かなわないな、ルマちゃんには・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0046",
+   "addr": "0x0F51",
+   "ins": 505,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} な、なに言ってるんだよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0047",
+   "addr": "0x0FB0",
+   "ins": 517,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} でも、でもね、あたし・・・あたし・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0048",
+   "addr": "0x1059",
+   "ins": 544,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、時間だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0049",
+   "addr": "0x10C4",
+   "ins": 561,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}今、行く{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0050",
+   "addr": "0x1105",
+   "ins": 570,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ごめんミユ、帰ってから聞くからさぁ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0051",
+   "addr": "0x1177",
+   "ins": 586,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} 絶対に生きて帰ってきてね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0052",
+   "addr": "0x119F",
+   "ins": 588,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ああ・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0053",
+   "addr": "0x11E1",
+   "ins": 596,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "じゃ、俺いくから{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0054",
+   "addr": "0x1262",
+   "ins": 620,
+   "speaker": "ミユ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミユ{color:0F}{nl} ユウキ君・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0055",
+   "addr": "0x13BD",
+   "ins": 681,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} 反応アリ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0056",
+   "addr": "0x13EB",
+   "ins": 686,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} いよいよ御対面てわけだな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0057",
+   "addr": "0x146B",
+   "ins": 706,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} よく来たな、ジーンの諸君{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0058",
+   "addr": "0x14A7",
+   "ins": 711,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 妹を返してもらうぜ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0059",
+   "addr": "0x14CD",
+   "ins": 713,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}お前の妹だと・・・遅かったようだな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0060",
+   "addr": "0x1501",
+   "ins": 714,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "すでに存在はしない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0061",
+   "addr": "0x1519",
+   "ins": 716,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0062",
+   "addr": "0x152D",
+   "ins": 718,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}だが安心しろ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0063",
+   "addr": "0x154B",
+   "ins": 719,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わたしの役に立てたんだ本望だったろう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0064",
+   "addr": "0x15AD",
+   "ins": 732,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 貴様ぁぁぁぁ、ぜってぇゆるさねぇ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0065",
+   "addr": "0x15E1",
+   "ins": 734,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}戯れ言を！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0066",
+   "addr": "0x15FD",
+   "ins": 735,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前らも我にその命をささげよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0067",
+   "addr": "0x1854",
+   "ins": 860,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}くっ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0068",
+   "addr": "0x1870",
+   "ins": 861,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "なんて奴だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0069",
+   "addr": "0x1894",
+   "ins": 866,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ！お前また無茶しやがって！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0070",
+   "addr": "0x191E",
+   "ins": 888,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}お前の力はそんなものか{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0071",
+   "addr": "0x1947",
+   "ins": 889,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わたしが相手をする必要もないな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0072",
+   "addr": "0x196A",
+   "ins": 890,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}レオ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0073",
+   "addr": "0x19BA",
+   "ins": 902,
+   "speaker": "レオ",
+   "box": "dialogue",
+   "jp": "{color:0E}レオ{color:0F}{nl} {indent}はっ！アルマ様{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0074",
+   "addr": "0x19D9",
+   "ins": 904,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}こいつらを処分しな！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0075",
+   "addr": "0x19FF",
+   "ins": 905,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "働き次第では{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0076",
+   "addr": "0x1A10",
+   "ins": 906,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "次期三軍将に取り立ててやるよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA13A1:0077",
+   "addr": "0x1A32",
+   "ins": 908,
+   "speaker": "レオ",
+   "box": "dialogue",
+   "jp": "{color:0E}レオ{color:0F}{nl} {indent}お任せください{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

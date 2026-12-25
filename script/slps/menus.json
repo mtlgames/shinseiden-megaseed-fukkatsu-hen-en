@@ -1,0 +1,315 @@
+{
+ "file": "SLPS_009.25",
+ "entries": [
+  {
+   "id": "SLPS:0x008C44",
+   "offset": "0x008C44",
+   "ram": "0x80018444",
+   "len": 13,
+   "ptrs": [
+    "0x07634C"
+   ],
+   "code_refs": [],
+   "box": "title_menu",
+   "jp": "ニューゲーム{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x008C54",
+   "offset": "0x008C54",
+   "ram": "0x80018454",
+   "len": 13,
+   "ptrs": [
+    "0x076348"
+   ],
+   "code_refs": [],
+   "box": "title_menu",
+   "jp": "データロード{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x008C64",
+   "offset": "0x008C64",
+   "ram": "0x80018464",
+   "len": 15,
+   "ptrs": [
+    "0x076344"
+   ],
+   "code_refs": [],
+   "box": "title_menu",
+   "jp": "コンティニュー{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x008CB8",
+   "offset": "0x008CB8",
+   "ram": "0x800184B8",
+   "len": 10,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8004473C",
+     "kind": "pair"
+    }
+   ],
+   "box": "save_menu",
+   "jp": "第%2d話  {end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x008CC4",
+   "offset": "0x008CC4",
+   "ram": "0x800184C4",
+   "len": 13,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80044798",
+     "kind": "pair"
+    }
+   ],
+   "box": "save_menu",
+   "jp": "最初から    {end}",
+   "en": "",
+   "status": "todo",
+   "notes": "inline lwl/lwr copy at 800447A0"
+  },
+  {
+   "id": "SLPS:0x008CD4",
+   "offset": "0x008CD4",
+   "ram": "0x800184D4",
+   "len": 11,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8004495C",
+     "kind": "pair"
+    }
+   ],
+   "box": "save_menu",
+   "jp": "データ選択{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x008CE0",
+   "offset": "0x008CE0",
+   "ram": "0x800184E0",
+   "len": 13,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x800449D0",
+     "kind": "pair"
+    }
+   ],
+   "box": "save_menu",
+   "jp": "セーブしない{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x008CF0",
+   "offset": "0x008CF0",
+   "ram": "0x800184F0",
+   "len": 13,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x800449E0",
+     "kind": "pair"
+    }
+   ],
+   "box": "save_menu",
+   "jp": "ロードしない{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0902AC",
+   "offset": "0x0902AC",
+   "ram": "0x8009FAAC",
+   "len": 7,
+   "ptrs": [
+    "0x073D38"
+   ],
+   "code_refs": [],
+   "box": "yesno",
+   "jp": "いいえ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0902B4",
+   "offset": "0x0902B4",
+   "ram": "0x8009FAB4",
+   "len": 5,
+   "ptrs": [
+    "0x073D34"
+   ],
+   "code_refs": [],
+   "box": "yesno",
+   "jp": "はい{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0903E4",
+   "offset": "0x0903E4",
+   "ram": "0x8009FBE4",
+   "len": 7,
+   "ptrs": [
+    "0x0763DC"
+   ],
+   "code_refs": [],
+   "box": "yesno",
+   "jp": "いいえ{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0903EC",
+   "offset": "0x0903EC",
+   "ram": "0x8009FBEC",
+   "len": 5,
+   "ptrs": [
+    "0x0763D8"
+   ],
+   "code_refs": [],
+   "box": "yesno",
+   "jp": "はい{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x0903F8",
+   "offset": "0x0903F8",
+   "ram": "0x8009FBF8",
+   "len": 5,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80044768",
+     "kind": "pair"
+    }
+   ],
+   "box": "save_label",
+   "jp": "後半{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090400",
+   "offset": "0x090400",
+   "ram": "0x8009FC00",
+   "len": 5,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80044780",
+     "kind": "pair"
+    }
+   ],
+   "box": "save_label",
+   "jp": "前半{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090410",
+   "offset": "0x090410",
+   "ram": "0x8009FC10",
+   "len": 7,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80044920",
+     "kind": "lw"
+    }
+   ],
+   "box": "save_label",
+   "jp": "セーブ{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "inline lw/lh/lb copy at 80044920"
+  },
+  {
+   "id": "SLPS:0x090418",
+   "offset": "0x090418",
+   "ram": "0x8009FC18",
+   "len": 7,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80044940",
+     "kind": "lw"
+    }
+   ],
+   "box": "save_label",
+   "jp": "ロード{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "inline lw/lh/lb copy at 80044940"
+  },
+  {
+   "id": "SLPS:0x090420",
+   "offset": "0x090420",
+   "ram": "0x8009FC20",
+   "len": 7,
+   "ptrs": [
+    "0x076590"
+   ],
+   "code_refs": [],
+   "box": "save_label",
+   "jp": "未使用{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090428",
+   "offset": "0x090428",
+   "ram": "0x8009FC28",
+   "len": 7,
+   "ptrs": [
+    "0x0765D4"
+   ],
+   "code_refs": [],
+   "box": "save_label",
+   "jp": "ホール{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090430",
+   "offset": "0x090430",
+   "ram": "0x8009FC30",
+   "len": 7,
+   "ptrs": [
+    "0x0765C4"
+   ],
+   "code_refs": [],
+   "box": "save_label",
+   "jp": "ルーム{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "SLPS:0x090438",
+   "offset": "0x090438",
+   "ram": "0x8009FC38",
+   "len": 5,
+   "ptrs": [
+    "0x0765C0"
+   ],
+   "code_refs": [],
+   "box": "save_label",
+   "jp": "なし{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "file": "DATA/MACRO/MEGA03_2.MSB",
+ "entries": [
+  {
+   "id": "MEGA03_2:0000",
+   "addr": "0x013E",
+   "ins": 49,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あんた、すごいじゃない！{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0001",
+   "addr": "0x0167",
+   "ins": 50,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "見直したわ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0002",
+   "addr": "0x0189",
+   "ins": 55,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} まぁな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0003",
+   "addr": "0x01B3",
+   "ins": 60,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} でも、セイにはおよばないけどね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0004",
+   "addr": "0x01F3",
+   "ins": 65,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ユイにとっては、だろ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0005",
+   "addr": "0x0218",
+   "ins": 66,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぷはははははははははは{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0006",
+   "addr": "0x026C",
+   "ins": 79,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} もうゼグ、案内してやんなくていいの！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0007",
+   "addr": "0x02A0",
+   "ins": 81,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}おっと、そうだった{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0008",
+   "addr": "0x02C2",
+   "ins": 82,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ユウキ、一通り案内しよう{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0009",
+   "addr": "0x031E",
+   "ins": 99,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}なかなか、やるじゃない{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0010",
+   "addr": "0x0345",
+   "ins": 100,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "セイほどじゃないけどね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0011",
+   "addr": "0x0373",
+   "ins": 105,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} セイってそんなにすごいのか？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0012",
+   "addr": "0x03B3",
+   "ins": 110,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 当然よ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0013",
+   "addr": "0x03DD",
+   "ins": 115,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ユイにとっては、だろ{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0014",
+   "addr": "0x0402",
+   "ins": 116,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ぷはははははははははは{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0015",
+   "addr": "0x0456",
+   "ins": 129,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} もうゼグ、案内してやんなくていいの！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0016",
+   "addr": "0x048A",
+   "ins": 131,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}おっと、そうだった{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA03_2:0017",
+   "addr": "0x04AC",
+   "ins": 132,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ユウキ、一通り案内しよう{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

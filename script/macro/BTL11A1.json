@@ -1,0 +1,245 @@
+{
+ "file": "DATA/MACRO/5/BTL11A1.MSB",
+ "entries": [
+  {
+   "id": "BTL11A1:0000",
+   "addr": "0x02CF",
+   "ins": 125,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0001",
+   "addr": "0x043B",
+   "ins": 188,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0002",
+   "addr": "0x0441",
+   "ins": 189,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 ハンターンを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0003",
+   "addr": "0x0464",
+   "ins": 190,
+   "speaker": "敗北条件 ユウキかセイが倒された場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキかセイが倒された場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0004",
+   "addr": "0x04AB",
+   "ins": 198,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}おっと危ない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0005",
+   "addr": "0x04C9",
+   "ins": 199,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今日は満月、つまらない油断でせっかくの{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0006",
+   "addr": "0x04F4",
+   "ins": 200,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "楽しみを台無しにはできないからね{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0007",
+   "addr": "0x051A",
+   "ins": 201,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "また後で会おうか、メガシード！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0008",
+   "addr": "0x0599",
+   "ins": 224,
+   "speaker": "ヴァリオラ",
+   "box": "dialogue",
+   "jp": "{color:0E}ヴァリオラ{color:0F}{nl} そ、そんな・・・馬鹿なぁぁぁぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0009",
+   "addr": "0x0610",
+   "ins": 241,
+   "speaker": "クロイツフェルト",
+   "box": "dialogue",
+   "jp": "{color:0E}クロイツフェルト{color:0F}{nl} そんな・・・ばかな・・・この俺が・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0010",
+   "addr": "0x0693",
+   "ins": 258,
+   "speaker": "ミクソーマ",
+   "box": "dialogue",
+   "jp": "{color:0E}ミクソーマ{color:0F}{nl} な、なんで俺がぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0011",
+   "addr": "0x06FC",
+   "ins": 275,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} 申し訳ござらん・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0012",
+   "addr": "0x0765",
+   "ins": 292,
+   "speaker": "アルボ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルボ{color:0F}{nl} そ、そんな・・・ひどいぃぃぃぃ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0013",
+   "addr": "0x07D8",
+   "ins": 309,
+   "speaker": "ハンターン",
+   "box": "dialogue",
+   "jp": "{color:0E}ハンターン{color:0F}{nl} {indent}くっ・・・さすがだ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0014",
+   "addr": "0x0806",
+   "ins": 310,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・リグナ様・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0015",
+   "addr": "0x081D",
+   "ins": 311,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "申し訳・・・ございま・・せん{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0016",
+   "addr": "0x0880",
+   "ins": 328,
+   "speaker": "サイトメガロ",
+   "box": "dialogue",
+   "jp": "{color:0E}サイトメガロ{color:0F}{nl} い、いやだぁぁぁぁぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0017",
+   "addr": "0x0912",
+   "ins": 352,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} くっ、くそぉぉぉぉぉっ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0018",
+   "addr": "0x097D",
+   "ins": 369,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0019",
+   "addr": "0x0A09",
+   "ins": 393,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}冷静な・・・判断を失っては{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0020",
+   "addr": "0x0A33",
+   "ins": 394,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・・奴等に勝てない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0021",
+   "addr": "0x0A8E",
+   "ins": 411,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0022",
+   "addr": "0x0AF3",
+   "ins": 428,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL11A1:0023",
+   "addr": "0x0B11",
+   "ins": 429,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

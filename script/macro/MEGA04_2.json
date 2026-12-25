@@ -1,0 +1,245 @@
+{
+ "file": "DATA/MACRO/MEGA04_2.MSB",
+ "entries": [
+  {
+   "id": "MEGA04_2:0000",
+   "addr": "0x01E3",
+   "ins": 88,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}・・・落下ノ衝撃ニヨル損傷アリ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0001",
+   "addr": "0x021D",
+   "ins": 89,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "機能一部故障・・・目的遂行ニ問題ナシ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0002",
+   "addr": "0x0377",
+   "ins": 155,
+   "speaker": "ランドベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}ランドベクター{color:0F}{nl} {indent}ブレスオー様、お迎えにまいりました{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0003",
+   "addr": "0x03C6",
+   "ins": 160,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} ・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0004",
+   "addr": "0x03E6",
+   "ins": 162,
+   "speaker": "ランドベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}ランドベクター{color:0F}{nl} 我らバイドナーの三軍将がお待ちです{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0005",
+   "addr": "0x043C",
+   "ins": 170,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} バイドナー検索・・・メモリーサーチ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0006",
+   "addr": "0x047A",
+   "ins": 173,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}該当スル名称ノ存在・・ナシ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0007",
+   "addr": "0x04BD",
+   "ins": 178,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "排除スル！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0008",
+   "addr": "0x04CD",
+   "ins": 180,
+   "speaker": "ランドベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}ランドベクター{color:0F}{nl} ！{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0009",
+   "addr": "0x0507",
+   "ins": 188,
+   "speaker": "ランドベクター",
+   "box": "dialogue",
+   "jp": "{clear}{color:0E}ランドベクター{color:0F}{nl} そ、そんな・・・馬鹿な！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0010",
+   "addr": "0x0639",
+   "ins": 245,
+   "speaker": "ミューソルジャー",
+   "box": "dialogue",
+   "jp": "{color:0E}ミューソルジャー{color:0F}{nl} 貴様、なにをする！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0011",
+   "addr": "0x068C",
+   "ins": 254,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} 障害物排除！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0012",
+   "addr": "0x06AE",
+   "ins": 256,
+   "speaker": "ミューソルジャー",
+   "box": "dialogue",
+   "jp": "{color:0E}ミューソルジャー{color:0F}{nl} 我々が障害とでも言うのか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0013",
+   "addr": "0x06E4",
+   "ins": 258,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}最優先事項・・・バイオファイター消去{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0014",
+   "addr": "0x071E",
+   "ins": 259,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "障害物、排除{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0015",
+   "addr": "0x0756",
+   "ins": 269,
+   "speaker": "ミューソルジャー",
+   "box": "dialogue",
+   "jp": "{color:0E}ミューソルジャー{color:0F}{nl} くっ・・・勝手にしろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0016",
+   "addr": "0x07C0",
+   "ins": 282,
+   "speaker": "ランドベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}ランドベクター{color:0F}{nl} いいのですかラクロス様{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0017",
+   "addr": "0x07F0",
+   "ins": 284,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}三軍将にはワシの方から言っておく{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0018",
+   "addr": "0x0825",
+   "ins": 285,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前達は、バイオファイター抹殺だけに{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0019",
+   "addr": "0x084E",
+   "ins": 286,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "集中しろ、よいな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0020",
+   "addr": "0x0866",
+   "ins": 288,
+   "speaker": "ランドベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}ランドベクター{color:0F}{nl} 了解しました{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0021",
+   "addr": "0x08F0",
+   "ins": 310,
+   "speaker": "ラクロス",
+   "box": "dialogue",
+   "jp": "{color:0E}ラクロス{color:0F}{nl} {indent}見せてもらおうか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0022",
+   "addr": "0x0914",
+   "ins": 311,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マシンの実力ってやつをな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_2:0023",
+   "addr": "0x0981",
+   "ins": 330,
+   "speaker": "ブレスオー",
+   "box": "dialogue",
+   "jp": "{color:0E}ブレスオー{color:0F}{nl} {indent}ターゲット・インサイト{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

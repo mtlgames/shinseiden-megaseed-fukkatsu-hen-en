@@ -1,0 +1,265 @@
+{
+ "file": "DATA/MACRO/2/MEGA10A4.MSB",
+ "entries": [
+  {
+   "id": "MEGA10A4:0000",
+   "addr": "0x019A",
+   "ins": 69,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} セイ、あの野郎が言っていたこと本当かよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0001",
+   "addr": "0x028C",
+   "ins": 107,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ユウキ、あんたまだセイに文句あるの！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0002",
+   "addr": "0x02E5",
+   "ins": 116,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユイ、いいんだ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0003",
+   "addr": "0x0303",
+   "ins": 117,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ユウキ・・・奴が言ったことは本当だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0004",
+   "addr": "0x0377",
+   "ins": 135,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ほんとに・・ミューソルジャーなのかよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0005",
+   "addr": "0x03AD",
+   "ins": 137,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}今は・・ちがう・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0006",
+   "addr": "0x03CF",
+   "ins": 138,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ジーンで開発出来たメガシードを・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0007",
+   "addr": "0x04FA",
+   "ins": 197,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} セイ、大丈夫！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0008",
+   "addr": "0x053D",
+   "ins": 206,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}ああ、まだ身体が完全じゃない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0009",
+   "addr": "0x0569",
+   "ins": 207,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ミューソルジャーの後遺症かもしれない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0010",
+   "addr": "0x05CA",
+   "ins": 219,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}物好きだよな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0011",
+   "addr": "0x05E8",
+   "ins": 220,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こんな体になりたいなんて{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0012",
+   "addr": "0x063E",
+   "ins": 233,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ユウキあんたねぇ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0013",
+   "addr": "0x06AA",
+   "ins": 249,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ま、メガシードは俺がいるんだし{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0014",
+   "addr": "0x06DA",
+   "ins": 250,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "先輩の俺に任せて寝てりゃいいんだよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0015",
+   "addr": "0x07A0",
+   "ins": 285,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユイ、奴はあれで心配してるのさ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0016",
+   "addr": "0x0806",
+   "ins": 298,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} それにしたって{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0017",
+   "addr": "0x0863",
+   "ins": 313,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}いいよ、十分わかってる{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0018",
+   "addr": "0x0889",
+   "ins": 314,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それよりゼグ、ミンが最期に言った言葉{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0019",
+   "addr": "0x08C5",
+   "ins": 319,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}確か・・・アルマが復活って言ってたな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0020",
+   "addr": "0x08F9",
+   "ins": 320,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "アルマってなんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0021",
+   "addr": "0x0922",
+   "ins": 326,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}あいつ俺よりもそのことが気になるくせに{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0022",
+   "addr": "0x0958",
+   "ins": 327,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "無理しやがって{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0023",
+   "addr": "0x097F",
+   "ins": 333,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ああ、ユウキも変わってきた{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0024",
+   "addr": "0x09CE",
+   "ins": 342,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 口の悪い所は変わらないけどね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA10A4:0025",
+   "addr": "0x0A7F",
+   "ins": 372,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} アルマ・・・アルマって一体・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

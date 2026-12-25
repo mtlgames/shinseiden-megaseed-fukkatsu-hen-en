@@ -1,0 +1,735 @@
+{
+ "file": "DATA/MACRO/5/BTL13A1.MSB",
+ "entries": [
+  {
+   "id": "BTL13A1:0000",
+   "addr": "0x029B",
+   "ins": 113,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0001",
+   "addr": "0x0357",
+   "ins": 144,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": " {nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0002",
+   "addr": "0x035D",
+   "ins": 145,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "    {indent}勝利条件 レオを倒す{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0003",
+   "addr": "0x037A",
+   "ins": 146,
+   "speaker": "敗北条件 ユウキが倒れた場合",
+   "box": "objective",
+   "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0004",
+   "addr": "0x03D9",
+   "ins": 160,
+   "speaker": "レオ",
+   "box": "dialogue",
+   "jp": "{color:0E}レオ{color:0F}{nl} ・・・申し訳ありませんアルマ様！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0005",
+   "addr": "0x045E",
+   "ins": 182,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}くっ、さすがはメガシード{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0006",
+   "addr": "0x0488",
+   "ins": 183,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "だが、これを見てもまだ攻撃できるか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0007",
+   "addr": "0x04F0",
+   "ins": 198,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 見ろ！光が消えていく{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0008",
+   "addr": "0x0526",
+   "ins": 203,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0009",
+   "addr": "0x053A",
+   "ins": 204,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あ・・・あれは・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0010",
+   "addr": "0x0553",
+   "ins": 205,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あれは・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0011",
+   "addr": "0x0571",
+   "ins": 206,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ルマ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0012",
+   "addr": "0x058A",
+   "ins": 210,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}なに！アルマが利用するって{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0013",
+   "addr": "0x05B4",
+   "ins": 211,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こういうことなのか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0014",
+   "addr": "0x05E0",
+   "ins": 216,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}この体はバイオファイターと同じ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0015",
+   "addr": "0x0610",
+   "ins": 217,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ＤＮＡを持つ、ならばわたしと融合可能だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0016",
+   "addr": "0x063C",
+   "ins": 219,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} じゃ、ルマは！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0017",
+   "addr": "0x065C",
+   "ins": 221,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}ルマだと・・・そんな奴はもう存在しない{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0018",
+   "addr": "0x0694",
+   "ins": 222,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わたしの復活の為に消えてもらった{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0019",
+   "addr": "0x06BA",
+   "ins": 224,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}貴様・・ルマを、ルマを！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0020",
+   "addr": "0x06E4",
+   "ins": 225,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ゆるさねぇ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0021",
+   "addr": "0x06F5",
+   "ins": 226,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} うぉぉぉぉぉ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0022",
+   "addr": "0x0715",
+   "ins": 228,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}おっと、勘違いするな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0023",
+   "addr": "0x073B",
+   "ins": 229,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "消えたといっても、この体の中に存在する{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0024",
+   "addr": "0x0767",
+   "ins": 231,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} くっ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0025",
+   "addr": "0x079C",
+   "ins": 238,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}どうする、ユウキ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0026",
+   "addr": "0x07BE",
+   "ins": 239,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "妹さんじゃ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0027",
+   "addr": "0x07CE",
+   "ins": 241,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・駄目だ・・・俺には出来ない！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0028",
+   "addr": "0x0817",
+   "ins": 247,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・駄目だ・・・俺には出来ない！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0029",
+   "addr": "0x084B",
+   "ins": 249,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}ふはははは無駄なことよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0030",
+   "addr": "0x0873",
+   "ins": 250,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "例え攻撃できたところで{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0031",
+   "addr": "0x088E",
+   "ins": 251,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お前たちに勝ち目などない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0032",
+   "addr": "0x08DF",
+   "ins": 264,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} やめろ！やめるんだルマ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0033",
+   "addr": "0x091B",
+   "ins": 269,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}なにを言っている{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0034",
+   "addr": "0x093D",
+   "ins": 270,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わたしはアルマだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0035",
+   "addr": "0x0955",
+   "ins": 272,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} やめてくれルマ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0036",
+   "addr": "0x0977",
+   "ins": 274,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}えーい、うるさい奴だ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0037",
+   "addr": "0x099D",
+   "ins": 275,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それ以上、愚ろうすることはゆるさない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0038",
+   "addr": "0x09C7",
+   "ins": 277,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} うわぁぁぁぁぁぁぁぁ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0039",
+   "addr": "0x09EF",
+   "ins": 279,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} お前も妹と同様消えるのよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0040",
+   "addr": "0x0A19",
+   "ins": 281,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}うわぁぁぁぁぁ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0041",
+   "addr": "0x0A3F",
+   "ins": 282,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ル・・・ルマー！！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0042",
+   "addr": "0x0A59",
+   "ins": 284,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} ふははは、消えろメガシード{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0043",
+   "addr": "0x0A85",
+   "ins": 286,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}グァァァァ・・・ルマ・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0044",
+   "addr": "0x0AAF",
+   "ins": 287,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ルマ・・・グッ・・・ルマァァァァァ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0045",
+   "addr": "0x0BE8",
+   "ins": 350,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}・・・やめろ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0046",
+   "addr": "0x0C0C",
+   "ins": 351,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・これはもう私のモノだ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0047",
+   "addr": "0x0C2F",
+   "ins": 352,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "やめろ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0048",
+   "addr": "0x0C5C",
+   "ins": 359,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ・・・・う・・・・ど・・どうしたんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0049",
+   "addr": "0x0CAF",
+   "ins": 366,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ・・はぁ・・・はぁ・・なんか苦しんでる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0050",
+   "addr": "0x0CE5",
+   "ins": 368,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}やめろ、わたしのモノだ・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0051",
+   "addr": "0x0D11",
+   "ins": 369,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・や・・・め・・・ろ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0052",
+   "addr": "0x0D45",
+   "ins": 374,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・な・・・なんだ・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0053",
+   "addr": "0x0D71",
+   "ins": 376,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} ・・・お・・・お兄・・ちゃん・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0054",
+   "addr": "0x0F20",
+   "ins": 467,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0055",
+   "addr": "0x0F34",
+   "ins": 468,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ルマ！ルマなのか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0056",
+   "addr": "0x0F78",
+   "ins": 479,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}・・・や・・・やめろ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0057",
+   "addr": "0x0FA4",
+   "ins": 480,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わたしは・・・わたしは・・・アルマだ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0058",
+   "addr": "0x0FE2",
+   "ins": 485,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ルマ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0059",
+   "addr": "0x1019",
+   "ins": 492,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}ユウキ、今だ！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0060",
+   "addr": "0x1037",
+   "ins": 493,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴を消し去れるのは俺達の力だけだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0061",
+   "addr": "0x105D",
+   "ins": 495,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ちから・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0062",
+   "addr": "0x107B",
+   "ins": 497,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} そうだ、メガシードとしての力だけだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0063",
+   "addr": "0x10AD",
+   "ins": 499,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}皮肉なもんだぜ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0064",
+   "addr": "0x10CD",
+   "ins": 500,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こんな力いらないと思ってたのによ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0065",
+   "addr": "0x1109",
+   "ins": 507,
+   "speaker": "アルマ",
+   "box": "dialogue",
+   "jp": "{color:0E}アルマ{color:0F}{nl} {indent}お前達メガシードを消去し{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0066",
+   "addr": "0x1133",
+   "ins": 508,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わたしは完全復活を遂げる！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0067",
+   "addr": "0x11BE",
+   "ins": 534,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} も、もう少しで・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0068",
+   "addr": "0x1225",
+   "ins": 551,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} スマナイ・・・後退スル{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0069",
+   "addr": "0x12B1",
+   "ins": 575,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} く、力が・・・俺では力になれないのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0070",
+   "addr": "0x1326",
+   "ins": 592,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} すまん・・・後は頼む{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0071",
+   "addr": "0x138B",
+   "ins": 609,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あたしが・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "BTL13A1:0072",
+   "addr": "0x13A9",
+   "ins": 610,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "しっかりしなくちゃいけないのに・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

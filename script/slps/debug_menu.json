@@ -1,0 +1,587 @@
+{
+ "file": "SLPS_009.25",
+ "entries": [
+  {
+   "id": "SLPS:0x008D00",
+   "offset": "0x008D00",
+   "ram": "0x80018500",
+   "len": 17,
+   "ptrs": [
+    "0x076594"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "シナリオ開始位置{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008D14",
+   "offset": "0x008D14",
+   "ram": "0x80018514",
+   "len": 15,
+   "ptrs": [
+    "0x07658C"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "攻撃シーケンス{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008D24",
+   "offset": "0x008D24",
+   "ram": "0x80018524",
+   "len": 15,
+   "ptrs": [
+    "0x076588"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "ユウキ死なない{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008D34",
+   "offset": "0x008D34",
+   "ram": "0x80018534",
+   "len": 25,
+   "ptrs": [
+    "0x076584"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "プレイヤー側ＢＰ減らない{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008D50",
+   "offset": "0x008D50",
+   "ram": "0x80018550",
+   "len": 25,
+   "ptrs": [
+    "0x076580"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "プレイヤー何回でも動ける{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008D6C",
+   "offset": "0x008D6C",
+   "ram": "0x8001856C",
+   "len": 29,
+   "ptrs": [
+    "0x07657C"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "四角ボタンでマップの情報表示{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008D8C",
+   "offset": "0x008D8C",
+   "ram": "0x8001858C",
+   "len": 11,
+   "ptrs": [
+    "0x0765BC"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "ＸＡテスト{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008D98",
+   "offset": "0x008D98",
+   "ram": "0x80018598",
+   "len": 11,
+   "ptrs": [
+    "0x0765B8"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "ＳＥテスト{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008DA4",
+   "offset": "0x008DA4",
+   "ram": "0x800185A4",
+   "len": 13,
+   "ptrs": [
+    "0x0765B4"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "ＢＧＭテスト{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008DB4",
+   "offset": "0x008DB4",
+   "ram": "0x800185B4",
+   "len": 15,
+   "ptrs": [
+    "0x0765B0"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "リバーブデプス{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008DC4",
+   "offset": "0x008DC4",
+   "ram": "0x800185C4",
+   "len": 15,
+   "ptrs": [
+    "0x0765AC"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "リバーブモード{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008DD4",
+   "offset": "0x008DD4",
+   "ram": "0x800185D4",
+   "len": 13,
+   "ptrs": [
+    "0x0765A8"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "リバーブ音量{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008DE4",
+   "offset": "0x008DE4",
+   "ram": "0x800185E4",
+   "len": 9,
+   "ptrs": [
+    "0x0765A4"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "ＸＡ音量{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008DF0",
+   "offset": "0x008DF0",
+   "ram": "0x800185F0",
+   "len": 9,
+   "ptrs": [
+    "0x0765A0"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "ＳＥ音量{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008DFC",
+   "offset": "0x008DFC",
+   "ram": "0x800185FC",
+   "len": 11,
+   "ptrs": [
+    "0x07659C"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "ＢＧＭ音量{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008E08",
+   "offset": "0x008E08",
+   "ram": "0x80018608",
+   "len": 11,
+   "ptrs": [
+    "0x076598"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "メイン音量{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008E14",
+   "offset": "0x008E14",
+   "ram": "0x80018614",
+   "len": 15,
+   "ptrs": [
+    "0x0765D0"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "スタジオ（大）{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008E24",
+   "offset": "0x008E24",
+   "ram": "0x80018624",
+   "len": 15,
+   "ptrs": [
+    "0x0765CC"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "スタジオ（中）{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008E34",
+   "offset": "0x008E34",
+   "ram": "0x80018634",
+   "len": 15,
+   "ptrs": [
+    "0x0765C8"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "スタジオ（小）{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008E44",
+   "offset": "0x008E44",
+   "ram": "0x80018644",
+   "len": 13,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8004584C",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "タイトル画面{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008E54",
+   "offset": "0x008E54",
+   "ram": "0x80018654",
+   "len": 9,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8004586C",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "イベント{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008E60",
+   "offset": "0x008E60",
+   "ram": "0x80018660",
+   "len": 13,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80045894",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "アイキャッチ{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008E70",
+   "offset": "0x008E70",
+   "ram": "0x80018670",
+   "len": 13,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x800458A4",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "レベルアップ{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008E80",
+   "offset": "0x008E80",
+   "ram": "0x80018680",
+   "len": 13,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x800458B4",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "データセーブ{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008E90",
+   "offset": "0x008E90",
+   "ram": "0x80018690",
+   "len": 13,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x800458C4",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "サブタイトル{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008EA0",
+   "offset": "0x008EA0",
+   "ram": "0x800186A0",
+   "len": 9,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x800458F4",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "始めから{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008EAC",
+   "offset": "0x008EAC",
+   "ram": "0x800186AC",
+   "len": 15,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80045904",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "スタッフロール{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x008EBC",
+   "offset": "0x008EBC",
+   "ram": "0x800186BC",
+   "len": 11,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80045950",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "エラーです{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090450",
+   "offset": "0x090450",
+   "ram": "0x8009FC50",
+   "len": 5,
+   "ptrs": [
+    "0x0765EC"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "形態{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090458",
+   "offset": "0x090458",
+   "ram": "0x8009FC58",
+   "len": 7,
+   "ptrs": [
+    "0x0765E8"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "敵番号{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090460",
+   "offset": "0x090460",
+   "ram": "0x8009FC60",
+   "len": 7,
+   "ptrs": [
+    "0x0765E4"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "技番号{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090468",
+   "offset": "0x090468",
+   "ram": "0x8009FC68",
+   "len": 7,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80045760",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "ＯＮ  {end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090470",
+   "offset": "0x090470",
+   "ram": "0x8009FC70",
+   "len": 7,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x80045750",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "ＯＦＦ{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x09048C",
+   "offset": "0x09048C",
+   "ram": "0x8009FC8C",
+   "len": 7,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x8004585C",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "戦闘１{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090494",
+   "offset": "0x090494",
+   "ram": "0x8009FC94",
+   "len": 7,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x800458D4",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "戦闘２{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x09049C",
+   "offset": "0x09049C",
+   "ram": "0x8009FC9C",
+   "len": 5,
+   "ptrs": [],
+   "code_refs": [
+    {
+     "pc": "0x800458E4",
+     "kind": "pair"
+    }
+   ],
+   "box": "debug_menu",
+   "jp": "予告{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  }
+ ]
+}

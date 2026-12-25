@@ -1,0 +1,1035 @@
+{
+ "file": "DATA/MACRO/2/MEGA07_2.MSB",
+ "entries": [
+  {
+   "id": "MEGA07_2:0000",
+   "addr": "0x010D",
+   "ins": 42,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ！ユイは助けたぞ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0001",
+   "addr": "0x01CE",
+   "ins": 77,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ったく、大丈夫かよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0002",
+   "addr": "0x022A",
+   "ins": 90,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}・・・あ、ああ・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0003",
+   "addr": "0x024E",
+   "ins": 91,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "どうやら・・・またか・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0004",
+   "addr": "0x026E",
+   "ins": 93,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0005",
+   "addr": "0x029E",
+   "ins": 98,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} とにかくいったん本部に戻って報告だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0006",
+   "addr": "0x0382",
+   "ins": 139,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ねぇ、セイ、セイは！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0007",
+   "addr": "0x03B8",
+   "ins": 144,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0008",
+   "addr": "0x045E",
+   "ins": 177,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}ええい、所詮ミューソルジャーでは{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0009",
+   "addr": "0x0490",
+   "ins": 178,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "超獣戦士の相手にはならないと言うのか！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0010",
+   "addr": "0x04BB",
+   "ins": 179,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} まあいい、この男は預からせてもらうよ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0011",
+   "addr": "0x0518",
+   "ins": 188,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}セイをどうするつもり{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0012",
+   "addr": "0x053C",
+   "ins": 189,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "返して！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0013",
+   "addr": "0x054C",
+   "ins": 191,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} {indent}・・・この男はもしや・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0014",
+   "addr": "0x0578",
+   "ins": 192,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まだ利用価値がありそうだね{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0015",
+   "addr": "0x0597",
+   "ins": 193,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} 今回は引き分けにしてあげる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0016",
+   "addr": "0x05C3",
+   "ins": 195,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} お願い、セイを返してよ！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0017",
+   "addr": "0x0600",
+   "ins": 201,
+   "speaker": "リグナ",
+   "box": "dialogue",
+   "jp": "{color:0E}リグナ{color:0F}{nl} またねバイオファイター{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0018",
+   "addr": "0x06B6",
+   "ins": 234,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ、奴は？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0019",
+   "addr": "0x06F9",
+   "ins": 243,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・連れて逃げた{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0020",
+   "addr": "0x071F",
+   "ins": 245,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 連れてかれたって・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0021",
+   "addr": "0x076A",
+   "ins": 254,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}あのリグナとかいう奴が{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0022",
+   "addr": "0x0790",
+   "ins": 255,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "セイを連れて逃げたのよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0023",
+   "addr": "0x07AC",
+   "ins": 257,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 何だって、セイが？！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0024",
+   "addr": "0x085E",
+   "ins": 291,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} ・・・ごめんなさい・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0025",
+   "addr": "0x0886",
+   "ins": 293,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} わかった・・とにかく、本部へ戻ろう・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0026",
+   "addr": "0x0ABF",
+   "ins": 398,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} セイはどうだ？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0027",
+   "addr": "0x0AF1",
+   "ins": 403,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} メディカル・ルームで休んでます{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0028",
+   "addr": "0x0B34",
+   "ins": 409,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}すみません・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0029",
+   "addr": "0x0B54",
+   "ins": 410,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "セイは暴走して奴等に・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0030",
+   "addr": "0x0B86",
+   "ins": 415,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そうか・・・{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0031",
+   "addr": "0x0BA4",
+   "ins": 416,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "また、暴走したのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0032",
+   "addr": "0x0BF3",
+   "ins": 428,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} {indent}ごめんなさいマリィ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0033",
+   "addr": "0x0C3A",
+   "ins": 436,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あたし・・・あたし・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0034",
+   "addr": "0x0D05",
+   "ins": 476,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} いったい？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0035",
+   "addr": "0x0D46",
+   "ins": 485,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}そうか・・・ユウキは知らなかったな{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0036",
+   "addr": "0x0D78",
+   "ins": 486,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "・・ユイは・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0037",
+   "addr": "0x0DDD",
+   "ins": 504,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} いい、私から説明する{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0038",
+   "addr": "0x0E03",
+   "ins": 506,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0039",
+   "addr": "0x0E1D",
+   "ins": 508,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} ユイはセイが暴走した場合の保険だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0040",
+   "addr": "0x0E4F",
+   "ins": 510,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 保険？{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0041",
+   "addr": "0x0E8C",
+   "ins": 519,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そう、セイに何か起こった場合{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0042",
+   "addr": "0x0EBA",
+   "ins": 520,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "彼を消去する為の保険だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0043",
+   "addr": "0x0EFB",
+   "ins": 529,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 消去って・・・セイを殺すってこと{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0044",
+   "addr": "0x0F40",
+   "ins": 535,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そうだ、今回の事件のように{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0045",
+   "addr": "0x0F6C",
+   "ins": 536,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "敵に利用された場合{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0046",
+   "addr": "0x0F83",
+   "ins": 537,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "彼を抹殺するのが彼女の役目{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0047",
+   "addr": "0x0FB6",
+   "ins": 543,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} なんでだよ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0048",
+   "addr": "0x0FD2",
+   "ins": 545,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}マシンナリー・マーク、別名魔神の刻印を{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0049",
+   "addr": "0x100A",
+   "ins": 546,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "打ち込まれた者は{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0050",
+   "addr": "0x101F",
+   "ins": 547,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイドナーの精神汚染を受ける{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0051",
+   "addr": "0x1054",
+   "ins": 553,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・精神汚染{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0052",
+   "addr": "0x1089",
+   "ins": 559,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}つまり・・・我々の敵となる{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0053",
+   "addr": "0x10C8",
+   "ins": 564,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だからジーンには「魔神の刻印に{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0054",
+   "addr": "0x10F8",
+   "ins": 565,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "操られし者は何人であっても抹殺すべし」{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0055",
+   "addr": "0x1123",
+   "ins": 566,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "という鉄則がある{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0056",
+   "addr": "0x115E",
+   "ins": 575,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} だからって・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0057",
+   "addr": "0x11A5",
+   "ins": 584,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} セイのメガシードは完全ではない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0058",
+   "addr": "0x11D5",
+   "ins": 586,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0059",
+   "addr": "0x11EF",
+   "ins": 588,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}不完全であるが為に{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0060",
+   "addr": "0x1213",
+   "ins": 589,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "セイになにが起こるかわからなかった{br}{pause}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0061",
+   "addr": "0x1260",
+   "ins": 597,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それでも我々は{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0062",
+   "addr": "0x1273",
+   "ins": 598,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴等に対抗する力が必要だった{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0063",
+   "addr": "0x12B9",
+   "ins": 606,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}バイドナーと戦う我々には{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0064",
+   "addr": "0x12E3",
+   "ins": 607,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイオファイターの存在が不可欠だ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0065",
+   "addr": "0x132D",
+   "ins": 615,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だが、肝心のメガシードは{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0066",
+   "addr": "0x1357",
+   "ins": 616,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "エディが現れるまで存在していなかった{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0067",
+   "addr": "0x1380",
+   "ins": 617,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そこで我々は独自でバイオファイターを{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0068",
+   "addr": "0x13B6",
+   "ins": 618,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "生み出そうとした{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0069",
+   "addr": "0x13CC",
+   "ins": 620,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0070",
+   "addr": "0x140B",
+   "ins": 629,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}気づいているかも知れないが{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0071",
+   "addr": "0x1437",
+   "ins": 630,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "メガシードと魔神の刻印は性質が似ている{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0072",
+   "addr": "0x1488",
+   "ins": 639,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} まさか、マシンナリー・マークを・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0073",
+   "addr": "0x14BE",
+   "ins": 641,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}そう{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0074",
+   "addr": "0x14D4",
+   "ins": 642,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "我々はマシンナリー・マークを改良し{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0075",
+   "addr": "0x14FB",
+   "ins": 643,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "疑似メガシードを創り出したのだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0076",
+   "addr": "0x151E",
+   "ins": 644,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} セイに投与されているのは、それだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0077",
+   "addr": "0x1588",
+   "ins": 657,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}！！！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0078",
+   "addr": "0x15A0",
+   "ins": 658,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "セイは、セイはそれを知っているのか？！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0079",
+   "addr": "0x15F1",
+   "ins": 667,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}いや・・・セイは昔の記憶を失っている{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0080",
+   "addr": "0x1627",
+   "ins": 668,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイオファイターになってからの{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0081",
+   "addr": "0x164A",
+   "ins": 669,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "記憶しかないのだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0082",
+   "addr": "0x169F",
+   "ins": 684,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} 何だって・・・じゃ、じゃあユイは・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0083",
+   "addr": "0x170E",
+   "ins": 696,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}ユイは自分で{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0084",
+   "addr": "0x172A",
+   "ins": 697,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "セイの監視役として志願したんだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0085",
+   "addr": "0x174D",
+   "ins": 698,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}もしセイになにかあった場合は{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0086",
+   "addr": "0x1779",
+   "ins": 699,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "自分の手でケリをつけるってな・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0087",
+   "addr": "0x17B4",
+   "ins": 705,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} そんな・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0088",
+   "addr": "0x17E2",
+   "ins": 710,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}我々としては不完全であれ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0089",
+   "addr": "0x180C",
+   "ins": 711,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "奴等に対抗できる唯一の力が必要だった{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0090",
+   "addr": "0x1835",
+   "ins": 712,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}だが、その力を奴等に利用されるのだけは{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0091",
+   "addr": "0x186D",
+   "ins": 713,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "絶対に避けなくてはいけない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0092",
+   "addr": "0x188C",
+   "ins": 714,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} {indent}我々は忌むべき存在である{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0093",
+   "addr": "0x18B6",
+   "ins": 715,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "マシンナリー・マークを使ってでも{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0094",
+   "addr": "0x18DB",
+   "ins": 716,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイドナーを抹消しなければならない{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0095",
+   "addr": "0x1902",
+   "ins": 717,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} そのための犠牲は皆、承知のことだ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0096",
+   "addr": "0x1947",
+   "ins": 723,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}敵になるぐらいなら死を選べって言うのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0097",
+   "addr": "0x19A4",
+   "ins": 731,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}本物のバイオファイターになった俺は{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0098",
+   "addr": "0x19D8",
+   "ins": 732,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まだマシだって言うのか{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0099",
+   "addr": "0x1A18",
+   "ins": 740,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}あんたたちだって、やってることは{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0100",
+   "addr": "0x1A4A",
+   "ins": 741,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "バイドナーと同じじゃないか！！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0101",
+   "addr": "0x1B19",
+   "ins": 779,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} ユウキ！待てよ、ユウキ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA07_2:0102",
+   "addr": "0x1B78",
+   "ins": 791,
+   "speaker": "マリィ",
+   "box": "dialogue",
+   "jp": "{color:0E}マリィ{color:0F}{nl} いい、今はそっとしておこう・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

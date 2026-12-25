@@ -1,0 +1,185 @@
+{
+ "file": "DATA/MACRO/MEGA01_8.MSB",
+ "entries": [
+  {
+   "id": "MEGA01_8:0000",
+   "addr": "0x007E",
+   "ins": 12,
+   "speaker": "ランドベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}ランドベクター{color:0F}{nl} 駄目だ、て、撤退だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0001",
+   "addr": "0x00FA",
+   "ins": 30,
+   "speaker": "シーベクター",
+   "box": "dialogue",
+   "jp": "{color:0E}シーベクター{color:0F}{nl} 上に報告だ！{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0002",
+   "addr": "0x0289",
+   "ins": 111,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}グ、ぐ、ぐぁぁぁ・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0003",
+   "addr": "0x02ED",
+   "ins": 125,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} はぁ・・・はぁ・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0004",
+   "addr": "0x0378",
+   "ins": 145,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} おい、お前エディとかいったよな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0005",
+   "addr": "0x03BA",
+   "ins": 150,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0006",
+   "addr": "0x03DB",
+   "ins": 151,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0007",
+   "addr": "0x03F4",
+   "ins": 153,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}また、だんまりか{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0008",
+   "addr": "0x0416",
+   "ins": 154,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "一体何がどうなったか説明しろ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0009",
+   "addr": "0x0438",
+   "ins": 156,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・・{pause}{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0010",
+   "addr": "0x0459",
+   "ins": 157,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "　・{br}　・{br}　・{br}　・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0011",
+   "addr": "0x0472",
+   "ins": 159,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}いいかげんにしろよな！{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0012",
+   "addr": "0x049A",
+   "ins": 160,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "人を勝手に化け物にしやがって{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0013",
+   "addr": "0x04BC",
+   "ins": 162,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}バケモノ、チガウ{br}オマエ、バイオファイター ダ{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0014",
+   "addr": "0x04FB",
+   "ins": 164,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}どっちでもいいんだよ！{br}俺は、二度と化け物になるのは嫌だからな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0015",
+   "addr": "0x054B",
+   "ins": 166,
+   "speaker": "エディ",
+   "box": "dialogue",
+   "jp": "{color:0E}エディ{color:0F}{nl} {indent}・・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0016",
+   "addr": "0x057F",
+   "ins": 172,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} {indent}ルマ待っていろよ{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA01_8:0017",
+   "addr": "0x05A1",
+   "ins": 173,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "必ずお前を助けるからな！{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "file": "DATA/MACRO/MEGA04_5.MSB",
+ "entries": [
+  {
+   "id": "MEGA04_5:0000",
+   "addr": "0x0167",
+   "ins": 58,
+   "speaker": "ゼグ",
+   "box": "dialogue",
+   "jp": "{color:0E}ゼグ{color:0F}{nl} 今回は、なんとかもったな{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_5:0001",
+   "addr": "0x01A1",
+   "ins": 63,
+   "speaker": "セイ",
+   "box": "dialogue",
+   "jp": "{color:0E}セイ{color:0F}{nl} {indent}ああ、だがあのミューソルジャー{br}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_5:0002",
+   "addr": "0x01CF",
+   "ins": 64,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "何とかしないとな・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_5:0003",
+   "addr": "0x01FD",
+   "ins": 69,
+   "speaker": "ユイ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユイ{color:0F}{nl} 何とかって・・・どうするつもり{page}{end}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "MEGA04_5:0004",
+   "addr": "0x023D",
+   "ins": 74,
+   "speaker": "ユウキ",
+   "box": "dialogue",
+   "jp": "{color:0E}ユウキ{color:0F}{nl} ・・・・・・{page}{end}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}
