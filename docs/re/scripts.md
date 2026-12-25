@@ -28,7 +28,8 @@ Meanings are from the disassembly; `02` is verified (emu).
 - The heap hands out blocks by size, so there is no fixed script buffer (disassembly: 80054F30 set-up, table of 12-byte
   entries at 800C44B8). Limits for grown scripts: jumps of at most 32 KB, the u16 size (64 KB), and heap room.
   The largest script today is MEGAEND3 at 23,209 bytes.
-- **Guess**: heap room is enough. Free memory at the tightest scene has not been measured; do it with the marker build.
+- Heap room is enough: every step loads on the marker build, whose scripts are longer than the Japanese. **Verified
+  (emu)**, numbers in [engine.md](engine.md) §Memory.
 
 ## Speaker labels
 58 different labels. Most lines: ユウキ 905, ユイ 454, マリィ 442, セイ 431, ゼグ 421. 敗北条件 ("defeat condition") is written in

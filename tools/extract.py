@@ -1,7 +1,7 @@
 """Extract all game text (122 .MSB event scripts + SLPS_009.25) to script/ with byte-exact roundtrip.
 
     python -X utf8 tools/extract.py                 # generate missing tbl/ and script/ files (never clobbers)
-    python -X utf8 tools/extract.py --force         # regenerate script/ (and --tables for tbl/jp.tbl, tbl/en.tbl)
+    python -X utf8 tools/extract.py --force         # regenerate script/ (and --tables for tbl/jp.tbl)
     python -X utf8 tools/extract.py --check         # verify byte-exact roundtrip + full coverage of disc text
 
 Target language is a parameter (--lang, default 'en'). Text format: JSON, indent=1, ensure_ascii=False, LF endings.
@@ -16,6 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import flow
 import msb
 from tbl import Table
 
@@ -25,7 +26,6 @@ SLPS_BASE = 0x80010000
 SLPS_GP = 0x8009F1D8
 SCRIPT = ROOT / "script"
 TBL_JP = ROOT / "tbl/jp.tbl"
-TBL_EN = ROOT / "tbl/en.tbl"
 
 # Control codes confirmed in docs/re/text.md and audited across all 6,149 MSB strings + SLPS_009.25.
 CTRL_DEFS = [
@@ -46,12 +46,18 @@ CTRL_DEFS = [
 SLPS_REGIONS = [
     # Debug loader message
     (0x02800, 0x02833, "debug_misc", "debug_log", "debug loader message"),
-    # Weapon stat line & machine suit label
-    (0x02DF4, 0x02E19, "battle_ui", "weapon_stat", ""),
+    # Weapon stat line, and the machine suit's label in the transform menu
+    (0x02DF4, 0x02E0C, "battle_ui", "weapon_stat", ""),
+    (0x02E0C, 0x02E19, "battle_ui", "unit_form", ""),
     # Options labels
     (0x069F0, 0x06A35, "options", "options", ""),
     # Battle / macro / error messages
-    (0x06A94, 0x06D2A, "battle_ui", "battle_msg", ""),
+    (0x06A94, 0x06BEC, "battle_ui", "popup", ""),
+    (0x06BEC, 0x06C28, "battle_ui", "turn_popup", ""),
+    (0x06C28, 0x06C54, "battle_ui", "hud", ""),
+    (0x06C54, 0x06C94, "battle_ui", "status_panel", ""),
+    (0x06C94, 0x06D1C, "battle_ui", "debug_map", "map info behind a leftover debug switch"),
+    (0x06D1C, 0x06D2A, "battle_ui", "terrain", ""),
     # Attack names (0x07808 is '--------' placeholder)
     (0x07808, 0x07811, "attacks", "attack_name", "placeholder"),
     (0x07814, 0x07F55, "attacks", "attack_name", ""),
@@ -69,14 +75,14 @@ SLPS_REGIONS = [
     (0x0E6A4, 0x0E8EF, "debug_maps", "debug_list", "leftover debug menu"),
     (0x0ED54, 0x0EE29, "debug_chapters", "debug_list", "leftover debug menu"),
     # Weapon stat template
-    (0x739E0, 0x739F7, "battle_ui", "weapon_stat_tpl", ""),
+    (0x739E0, 0x739F7, "battle_ui", "weapon_stat", "overwritten by the line at 0x2DF4: same length in letters"),
     # Battle confirm prompts
     (0x73CB4, 0x73CC1, "battle_ui", "confirm_prompt", ""),
     (0x73D24, 0x73D33, "battle_ui", "confirm_prompt", ""),
     # Save prompts & memory card messages
     (0x76384, 0x763D5, "memcard", "save_prompt", ""),
     (0x76420, 0x7655F, "memcard", "memcard_msg", ""),
-    (0x765FC, 0x76610, "battle_ui", "status_header", "column header"),
+    (0x765FC, 0x76610, "battle_ui", "debug_menu", "column header of the leftover battle test"),
     # PS1 memory card directory title (after 4-byte 'SC\x11\x01' magic at 0x77068)
     (0x7706C, 0x7707D, "memcard", "memcard_title", "PS1 memory card Shift-JIS title; keep SC\\x11\\x01 at 0x77068"),
     (0x77268, 0x7736B, "memcard", "memcard_msg", ""),
@@ -86,14 +92,15 @@ SLPS_REGIONS = [
     # Options values & yes/no & attack/unit types & character names (.sdata)
     (0x90258, 0x9029D, "options", "options_val", ""),
     (0x902AC, 0x902B9, "menus", "yesno", ""),
-    (0x902D0, 0x90303, "battle_ui", "effect_type", ""),
+    (0x902D0, 0x90303, "battle_ui", "attack_name", "short attack names, same table and list as attacks.json"),
     (0x90304, 0x9038B, "names", "char_name", ""),
     (0x9038C, 0x903A0, "battle_ui", "move_type", ""),
     # Yes/no & half labels (.sdata)
     (0x903E4, 0x903F1, "menus", "yesno", ""),
     (0x903F8, 0x90405, "menus", "save_label", ""),
     # Save/load/room/debug short labels (.sdata)
-    (0x90410, 0x9043D, "menus", "save_label", ""),
+    (0x90410, 0x9041F, "menus", "save_label", ""),
+    (0x90420, 0x9043D, "debug_menu", "debug_menu", "leftover debug menu"),
     (0x90450, 0x90477, "debug_menu", "debug_menu", "leftover debug menu"),
     (0x9048C, 0x904A1, "debug_menu", "debug_menu", "leftover debug menu"),
     # Debug effect names & chapter short labels (.sdata)
@@ -183,7 +190,7 @@ def scan_tokens(b):
 
 
 def build_tables(slps_bytes, force=False):
-    if not force and TBL_JP.exists() and TBL_EN.exists():
+    if not force and TBL_JP.exists():
         return
     TBL_JP.parent.mkdir(parents=True, exist_ok=True)
     # Collect all byte tokens used in MSB + SLPS
@@ -232,24 +239,8 @@ def build_tables(slps_bytes, force=False):
         if len(tok) == 2:
             jp_lines.append(f"{tok.hex().upper()}={ch}")
 
-    en_lines = [
-        "# Shinseiden Megaseed: Fukkatsu-hen (PS1) - English ASCII + control codes",
-        "# Format: HEX=char (\\s = ASCII space), or HEX={name} / HEX={name:argc}.",
-        "",
-        "# Control codes",
-    ]
-    for code, val in CTRL_DEFS:
-        en_lines.append(f"{code}={val}")
-    en_lines.append("")
-    en_lines.append("# Printable ASCII 0x20-0x7E (half-width, 6 px)")
-    for c in range(0x20, 0x7F):
-        val = r"\s" if c == 0x20 else chr(c)
-        en_lines.append(f"{c:02X}={val}")
-
     TBL_JP.write_text("\n".join(jp_lines) + "\n", encoding="utf-8", newline="\n")
-    TBL_EN.write_text("\n".join(en_lines) + "\n", encoding="utf-8", newline="\n")
     print(f"wrote {TBL_JP.relative_to(ROOT).as_posix()} ({len(decoded)} glyphs, {len(CTRL_DEFS)} ctrls)")
-    print(f"wrote {TBL_EN.relative_to(ROOT).as_posix()} (95 ASCII glyphs, {len(CTRL_DEFS)} ctrls)")
 
 
 def analyze_slps_refs(slps_bytes):
@@ -305,17 +296,13 @@ def parse_speaker(decoded_jp):
     m = re.match(r"^(?:\{clear\})?\{color:0E\}([^\{]+)\{color:0F\}", decoded_jp)
     if m:
         name = m.group(1).strip()
-        if name != "敗北条件":
+        if not name.startswith("敗北条件"):
             return name
     return ""
 
 
-def classify_msb_box(raw_body, speaker):
-    if raw_body.startswith(b"\x01\x0e\x94\x73\x96\x6b\x8f\xf0\x8c\x8f"):  # 敗北条件
-        return "objective"
-    if speaker:
-        return "dialogue"
-    return "dialogue"
+# The window a script string is drawn in (tools/flow.py) -> its box
+MSB_BOXES = {0: "dialogue", 1: "conditions", 20: "turn_banner"}
 
 
 def write_json(path, doc, force):
@@ -333,6 +320,7 @@ def extract_msb(tbl, lang="en", force=False):
         rel = path.relative_to(ROOT / "work/disc/tree").as_posix()
         entries = []
         tidx = 0
+        places = flow.walk(data)
         for i_idx, ins in enumerate(msb.parse(data)):
             if ins.op != msb.TEXT:
                 continue
@@ -344,7 +332,7 @@ def extract_msb(tbl, lang="en", force=False):
                 "addr": f"0x{ins.at:04X}",
                 "ins": i_idx,
                 "speaker": speaker,
-                "box": classify_msb_box(ins.body, speaker),
+                "box": MSB_BOXES[places[tidx][0]],
                 "jp": jp,
                 lang: "",
                 "status": "todo",
@@ -518,7 +506,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--lang", default="en")
     ap.add_argument("--force", action="store_true", help="overwrite existing script/ JSON files")
-    ap.add_argument("--tables", action="store_true", help="regenerate tbl/jp.tbl and tbl/en.tbl")
+    ap.add_argument("--tables", action="store_true", help="regenerate tbl/jp.tbl")
     ap.add_argument("--check", action="store_true", help="verify byte-exact roundtrip and coverage")
     a = ap.parse_args()
     if a.check:

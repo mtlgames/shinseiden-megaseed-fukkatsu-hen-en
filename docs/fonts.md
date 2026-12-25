@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `DATA/SYS/FONTS.BIN` (on the disc) | the game's own 6x11 letters | the game's | the patch carries only the bytes changed below | all text drawn by the game | `tools/font.py`: "." is two pixels wide, 5C (a yen sign) is an em dash; the tilde is used from 7F; a width per letter is computed from the ink |

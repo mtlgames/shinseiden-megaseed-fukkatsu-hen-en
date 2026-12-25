@@ -1,0 +1,28 @@
+# The text boxes, measured on the marker disc. Checked by tools/width_gate.py; reshoot: tools/debug/box_shots.py.
+# line_max is in pixels ("px": proportional letters). Windows and their sizes: docs/re/engine.md.
+# group	wrap	line_max	shot	note
+dialogue	px	232	work/qa/shots/boxes/dialogue.png	window 0, 240x64: the name line and 3 rows; the page arrow covers the last 8 px of the bottom row; the build breaks the lines
+conditions	px	232	work/qa/shots/boxes/conditions.png	window 1, 240x64: win and lose conditions at a battle's start, 3 rows above the turn number; the build breaks the lines
+turn_banner	px	216	work/qa/shots/boxes/conditions.png	window 20, laid over the conditions: "Turn" on the bottom row, then the game prints the number (up to 2 digits)
+gameover	px	232	work/qa/shots/boxes/gameover.png	window 0 again; the build breaks the lines
+memcard_msg	px	240	work/qa/shots/boxes/memcard.png	window 18, 240x32: 2 rows, no arrow; window 19 (memcard2.png) is as wide with 4 rows; the build breaks the lines
+popup	px	240	work/qa/shots/boxes/popup.png	window 14, sizes itself to the text: 40 columns and 3 rows at most
+turn_popup	px	240	work/qa/shots/boxes/turn.png	window 17, sizes itself to the text: 40 columns and 3 rows at most
+hud	px	66	work/qa/shots/boxes/command.png	window 5/6, 128x48: the HP and BP numbers, the bars start right after them; keep the fixed letters
+char_name	px	96	work/qa/shots/boxes/command.png	window 5/6, first row: "name (terrain)", 128 px together, which tools/width_gate.py checks too
+unit_name	px	96	work/qa/shots/boxes/command.png	as char_name
+move_type	px	44	work/qa/shots/boxes/command.png	window 5/6, first row, in brackets after the name
+status_panel	px	64	work/qa/shots/boxes/status.png	window 7, 64x96; 16 bytes with the number, codes and the end included
+terrain	px	80	work/qa/shots/boxes/terrain.png	window 4, 80x16
+attack_name	px	144	work/qa/shots/boxes/attack.png	window 12, as wide as its longest line; 144 is the original's widest name
+weapon_stat	px	144	work/qa/shots/boxes/attack.png	window 12, bottom row; 24 bytes with the numbers, codes and the end included
+battle_cmd	px	64	work/qa/shots/boxes/command.png	window 11, as wide as its longest line; over 64 its picture runs into the submenu's
+options	px	64	work/qa/shots/boxes/options.png	window 11, as battle_cmd
+options_val	px	64	work/qa/shots/boxes/textspeed.png	window 12, as wide as its longest line; "save" is a row of the options menu itself, so 64
+unit_form	px	144	work/qa/shots/boxes/transform.png	window 12, as attack_name
+confirm_prompt	px	144	work/qa/shots/boxes/endturn.png	window 11, title row of the yes/no menu
+save_prompt	px	144	work/qa/shots/boxes/saveask.png	window 11, title row of the yes/no menu
+yesno	px	64	work/qa/shots/boxes/saveask.png	window 11, rows of the yes/no menu
+title_menu	px	84	work/qa/shots/boxes/title.png	window 11 over the title picture; 84 is the original's widest row
+save_menu	px	72	work/qa/shots/boxes/savelist.png	window 11: chapter, half and play time make one row, 40 bytes together
+save_label	px	48	work/qa/shots/boxes/savelist.png	window 11: the half in a save's row, and "save" / "load" before the list's title

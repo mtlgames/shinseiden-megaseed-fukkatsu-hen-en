@@ -14,6 +14,14 @@ local function addr(x) return tonumber(ffi.cast("uint32_t", x)) end
 
 local chunk, page, waitingAt, window = 0, 0, nil, nil
 
+-- IN_WINDOW: the event script's "open window" (opcode 27) opens this window of the game's table instead
+if IN_WINDOW then
+  L.on_exec(0x80057CFC, function()
+    local r = PCSX.getRegisters().GPR.n
+    if addr(r.ra) == 0x80067098 then r.a0 = IN_WINDOW end
+  end)
+end
+
 L.on_exec(DRAW_STRING, function()
   local r = PCSX.getRegisters().GPR.n
   if addr(r.ra) ~= AFTER_DRAW or chunk >= #CHUNKS then return end

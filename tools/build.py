@@ -2,6 +2,7 @@
 
     python -X utf8 tools/build.py              # the translation
     python -X utf8 tools/build.py --identity   # no edits: exit 1 unless the image equals the dump byte for byte
+    python -X utf8 tools/build.py --marker     # build/megaseed_marker.cue: every string shows its id (tools/marker.py)
 
 Checks the dump against rom.sha1, unpacks it to work/disc/ if that is missing, then packs it again with mkpsxiso.
 edits() returns the changed files. They reach the image through `source` attributes in a generated layout, so
@@ -88,14 +89,17 @@ def differences(image):
     return bad
 
 
-def edits():
-    """{disc path: new bytes} for the translation. Empty until text is inserted (phase 5 on)."""
-    return {}
+def edits(mode="en"):
+    """{disc path: new bytes} for the translation, or for the marker build."""
+    unpack()
+    import insert  # needs the unpacked disc and capstone: --identity doesn't
+    return insert.files(mode, f"megaseed_{mode}")
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--identity", action="store_true")
+    ap.add_argument("--marker", action="store_true")
     a = ap.parse_args()
     check_rom.check()
     if a.identity:
@@ -104,8 +108,9 @@ def main():
         bad = differences(out)
         print(f"identity: {len(bad)} sectors differ {bad[:20]}" if bad else "identity: byte-identical to the dump")
         return 1 if bad else 0
-    out = ROOT / "build/megaseed_en.bin"
-    pack(edits(), out)
+    mode = "marker" if a.marker else "en"
+    out = ROOT / f"build/megaseed_{mode}.bin"
+    pack(edits(mode), out)
     print(f"built {out.relative_to(ROOT).as_posix()}")
     return 0
 

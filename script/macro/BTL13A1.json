@@ -6,7 +6,7 @@
    "addr": "0x029B",
    "ins": 113,
    "speaker": "",
-   "box": "dialogue",
+   "box": "turn_banner",
    "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
    "en": "",
    "status": "todo"
@@ -16,7 +16,7 @@
    "addr": "0x0357",
    "ins": 144,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": " {nl}{end}",
    "en": "",
    "status": "todo"
@@ -26,7 +26,7 @@
    "addr": "0x035D",
    "ins": 145,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": "    {indent}勝利条件 レオを倒す{br}{end}",
    "en": "",
    "status": "todo"
@@ -35,8 +35,8 @@
    "id": "BTL13A1:0003",
    "addr": "0x037A",
    "ins": 146,
-   "speaker": "敗北条件 ユウキが倒れた場合",
-   "box": "objective",
+   "speaker": "",
+   "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
    "en": "",
    "status": "todo"

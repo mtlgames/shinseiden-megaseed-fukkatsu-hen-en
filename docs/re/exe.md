@@ -43,9 +43,10 @@ Note: `0x0EE95` is the kinsoku line-break table (`。，．ー－）」`), not t
 - **Not free:** 80010000-80012000. It is 8 KB of zeros in the file, but it is the save-data buffer (80043D28, 80044304 and
   the memory-card code write to it). Do not put code or text there.
 - 80086960: 264 zero bytes, unchanged in one RAM dump. Guess: unused.
-- **Plan for more:** make the program longer. Start-up clears 8009FF28-800CD950 only, and the heap starts at 800CD950
-  (constants at 8001E658 and 8001E664, and the `lui`/`addiu` at 8001FA94). New code and text can follow 800CD950 if all
-  three move up by the same amount. Heap: 1,189,520 bytes, ends at 801EFFE0 (verified, RAM dump). Untested: phase 5.
+- **Used:** the program is made longer. Start-up clears 8009FF28-800CD950 only, and the heap started at 800CD950
+  (constants at 8001E658 and 8001E664, and the `lui`/`addiu` at 8001FA94); new code and text follow 800CD950 and the heap
+  moves up. Verified on the marker build; sizes and the stack trade in [engine.md](engine.md) §Memory. Original heap:
+  1,189,520 bytes, ends at 801EFFE0 (verified, RAM dump).
 
 ## Leftover debug menus
 In battle, the main loop 8002E704 asks 80065FBC whether the last logged buttons match a code (table 80086BB4: id, pointer

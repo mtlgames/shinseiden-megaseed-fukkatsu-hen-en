@@ -36,7 +36,7 @@
    "addr": "0x024F",
    "ins": 85,
    "speaker": "",
-   "box": "dialogue",
+   "box": "turn_banner",
    "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
    "en": "",
    "status": "todo"
@@ -46,7 +46,7 @@
    "addr": "0x02E3",
    "ins": 110,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": " {nl}{end}",
    "en": "",
    "status": "todo"
@@ -56,7 +56,7 @@
    "addr": "0x02E9",
    "ins": 111,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": "    {indent}勝利条件 ブレスオーを倒す{br}{end}",
    "en": "",
    "status": "todo"
@@ -65,8 +65,8 @@
    "id": "BTL12A1:0006",
    "addr": "0x030C",
    "ins": 112,
-   "speaker": "敗北条件 ユウキが倒れた場合",
-   "box": "objective",
+   "speaker": "",
+   "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
    "en": "",
    "status": "todo"

@@ -6,7 +6,7 @@
    "addr": "0x0302",
    "ins": 130,
    "speaker": "",
-   "box": "dialogue",
+   "box": "turn_banner",
    "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
    "en": "",
    "status": "todo"
@@ -16,7 +16,7 @@
    "addr": "0x0532",
    "ins": 218,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": " {nl}{end}",
    "en": "",
    "status": "todo"
@@ -26,7 +26,7 @@
    "addr": "0x0538",
    "ins": 219,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": "    {indent}勝利条件 ラクロスを倒す{br}{end}",
    "en": "",
    "status": "todo"
@@ -35,8 +35,8 @@
    "id": "BTL05_2:0003",
    "addr": "0x0559",
    "ins": 220,
-   "speaker": "敗北条件 ユウキかミユが倒れた場合",
-   "box": "objective",
+   "speaker": "",
+   "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキかミユが倒れた場合{color:0F}{nl}{end}",
    "en": "",
    "status": "todo"

@@ -6,7 +6,7 @@
    "addr": "0x0396",
    "ins": 162,
    "speaker": "",
-   "box": "dialogue",
+   "box": "turn_banner",
    "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
    "en": "",
    "status": "todo"
@@ -16,7 +16,7 @@
    "addr": "0x04E7",
    "ins": 215,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": " {nl}{end}",
    "en": "",
    "status": "todo"
@@ -26,7 +26,7 @@
    "addr": "0x04ED",
    "ins": 216,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": "    {indent}勝利条件 ＭＭＡＳ装置を全て破壊する{br}{end}",
    "en": "",
    "status": "todo"
@@ -36,7 +36,7 @@
    "addr": "0x051A",
    "ins": 217,
    "speaker": "",
-   "box": "objective",
+   "box": "conditions",
    "jp": "{color:0E}敗北条件 {indent}ユウキかセイかユイが{br}{end}",
    "en": "",
    "status": "todo"
@@ -46,7 +46,7 @@
    "addr": "0x053F",
    "ins": 218,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": "倒れた場合{color:0F}{end}",
    "en": "",
    "status": "todo"

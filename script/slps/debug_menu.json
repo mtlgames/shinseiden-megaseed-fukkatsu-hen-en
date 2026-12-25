@@ -449,6 +449,66 @@
    "notes": "leftover debug menu"
   },
   {
+   "id": "SLPS:0x090420",
+   "offset": "0x090420",
+   "ram": "0x8009FC20",
+   "len": 7,
+   "ptrs": [
+    "0x076590"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "未使用{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090428",
+   "offset": "0x090428",
+   "ram": "0x8009FC28",
+   "len": 7,
+   "ptrs": [
+    "0x0765D4"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "ホール{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090430",
+   "offset": "0x090430",
+   "ram": "0x8009FC30",
+   "len": 7,
+   "ptrs": [
+    "0x0765C4"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "ルーム{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
+   "id": "SLPS:0x090438",
+   "offset": "0x090438",
+   "ram": "0x8009FC38",
+   "len": 5,
+   "ptrs": [
+    "0x0765C0"
+   ],
+   "code_refs": [],
+   "box": "debug_menu",
+   "jp": "なし{end}",
+   "en": "",
+   "status": "todo",
+   "notes": "leftover debug menu"
+  },
+  {
    "id": "SLPS:0x090450",
    "offset": "0x090450",
    "ram": "0x8009FC50",

@@ -6,7 +6,7 @@
    "addr": "0x02CF",
    "ins": 125,
    "speaker": "",
-   "box": "dialogue",
+   "box": "turn_banner",
    "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
    "en": "",
    "status": "todo"
@@ -16,7 +16,7 @@
    "addr": "0x043B",
    "ins": 188,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": " {nl}{end}",
    "en": "",
    "status": "todo"
@@ -26,7 +26,7 @@
    "addr": "0x0441",
    "ins": 189,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": "    {indent}勝利条件 ハンターンを倒す{br}{end}",
    "en": "",
    "status": "todo"
@@ -35,8 +35,8 @@
    "id": "BTL11A1:0003",
    "addr": "0x0464",
    "ins": 190,
-   "speaker": "敗北条件 ユウキかセイが倒された場合",
-   "box": "objective",
+   "speaker": "",
+   "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキかセイが倒された場合{color:0F}{nl}{end}",
    "en": "",
    "status": "todo"

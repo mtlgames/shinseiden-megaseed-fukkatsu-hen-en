@@ -24,7 +24,12 @@ end
 local MENUS = {
   conditions = { "triangle" }, status = { "square" }, endturn = { "start" }, options = { "select" },
   command = { "circle" }, attack = { "circle", "down", "circle" }, textspeed = { "select", "circle" },
-  voice = { "select", "down", "circle" },
+  voice = { "select", "down", "circle" }, cursor = { "select", "down", "down", "circle" },
+  transform = { "circle", "down", "down", "circle" },
+  terrain = { "circle", "down", "circle", "circle" }, -- aiming an attack shows the terrain box
+  toofar = { "circle", "circle", "right", "right", "right", "right", "right", "right", "right", "circle" }, -- a popup
+  enemyturn = { "start", "circle" },
+  save = { "select", "down", "down", "down", "circle" },
 }
 local battle, from, menu
 if SCENE and SCENE ~= "" then

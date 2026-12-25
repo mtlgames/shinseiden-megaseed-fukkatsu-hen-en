@@ -14,7 +14,8 @@ BASE = 0x8000F800  # RAM address = file offset + BASE
 TABLE, END = 0x80012034, 0x8001247C
 MARK = 0x8000D000  # warp.lua writes the step index here when the game is at it
 BATTLE_FRAMES = 90000  # a cap: warp.lua ends a battle scene 900 frames after the battle starts
-MENUS = ["conditions", "status", "endturn", "options", "command", "attack", "textspeed", "voice"]
+MENUS = ["conditions", "status", "endturn", "options", "command", "attack", "textspeed", "voice", "cursor",
+         "transform", "terrain", "toofar", "enemyturn", "save"]
 # type: (what the step is, frames to run)
 KINDS = {0: ("title", 3900), 2: ("event script", 3900), 3: ("eyecatch", 2420), 4: ("status screen", 3900),
          5: ("save screen", 3900), 6: ("chapter card", 2750), 7: ("battle", 3900), 8: ("next-episode preview", 3900),

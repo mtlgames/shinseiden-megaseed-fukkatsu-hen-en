@@ -1,5 +1,6 @@
-# Shinseiden Megaseed: Fukkatsu-hen (PS1) - English ASCII + control codes
+# Shinseiden Megaseed: Fukkatsu-hen (PS1) - English letters + control codes. Edited by hand; not generated.
 # Format: HEX=char (\s = ASCII space), or HEX={name} / HEX={name:argc}.
+# 5C (a yen sign) is redrawn as an em dash and the tilde stands at 7F: tools/font.py.
 
 # Control codes
 00={end}
@@ -12,8 +13,11 @@
 09={indent}
 0A={nl}
 0D={br}
+# Added by asm/engine.asm: letters of their own width / back to 6 px letters. tools/entext.py puts {prop} in front.
+0B={prop}
+0C={fixed}
 
-# Printable ASCII 0x20-0x7E (half-width, 6 px)
+# Letters
 20=\s
 21=!
 22="
@@ -74,7 +78,7 @@
 59=Y
 5A=Z
 5B=[
-5C=\
+5C=—
 5D=]
 5E=^
 5F=_
@@ -108,4 +112,4 @@
 7B={
 7C=|
 7D=}
-7E=~
+7F=~

@@ -28,7 +28,7 @@
     "0x073A44"
    ],
    "code_refs": [],
-   "box": "weapon_stat",
+   "box": "unit_form",
    "jp": "マシンスーツ{end}",
    "en": "",
    "status": "todo"
@@ -42,7 +42,7 @@
     "0x073D08"
    ],
    "code_refs": [],
-   "box": "battle_msg",
+   "box": "popup",
    "jp": "ファイルが見つかりません！{end}",
    "en": "",
    "status": "todo"
@@ -56,7 +56,7 @@
     "0x073D04"
    ],
    "code_refs": [],
-   "box": "battle_msg",
+   "box": "popup",
    "jp": "マクロ・エラー{nl}マクロコード上でエラーが発生しました！{end}",
    "en": "",
    "status": "todo",
@@ -71,7 +71,7 @@
     "0x073D00"
    ],
    "code_refs": [],
-   "box": "battle_msg",
+   "box": "popup",
    "jp": "マクロ・エラー{nl}会話ウインドウが閉じていません！{end}",
    "en": "",
    "status": "todo",
@@ -86,7 +86,7 @@
     "0x073CFC"
    ],
    "code_refs": [],
-   "box": "battle_msg",
+   "box": "popup",
    "jp": "マクロ・エラー{nl}右の顔絵が閉じていません！{end}",
    "en": "",
    "status": "todo",
@@ -101,7 +101,7 @@
     "0x073CF8"
    ],
    "code_refs": [],
-   "box": "battle_msg",
+   "box": "popup",
    "jp": "マクロ・エラー{nl}左の顔絵が閉じていません！{end}",
    "en": "",
    "status": "todo",
@@ -116,7 +116,7 @@
     "0x073CF4"
    ],
    "code_refs": [],
-   "box": "battle_msg",
+   "box": "popup",
    "jp": "使用できる技がありません{end}",
    "en": "",
    "status": "todo"
@@ -130,7 +130,7 @@
     "0x073CF0"
    ],
    "code_refs": [],
-   "box": "battle_msg",
+   "box": "popup",
    "jp": "目標が遠すぎます{end}",
    "en": "",
    "status": "todo"
@@ -144,7 +144,7 @@
     "0x073CEC"
    ],
    "code_refs": [],
-   "box": "battle_msg",
+   "box": "popup",
    "jp": "移動力が足りません{end}",
    "en": "",
    "status": "todo"
@@ -158,7 +158,7 @@
     "0x073CE8"
    ],
    "code_refs": [],
-   "box": "battle_msg",
+   "box": "popup",
    "jp": "ＢＰが足りません{end}",
    "en": "",
    "status": "todo"
@@ -172,7 +172,7 @@
     "0x073CE4"
    ],
    "code_refs": [],
-   "box": "battle_msg",
+   "box": "popup",
    "jp": "目標がありません{nl}対象を選んで下さい{end}",
    "en": "",
    "status": "todo"
@@ -189,7 +189,7 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "turn_popup",
    "jp": "プレイヤーターン{nl}  Turn %d{end}",
    "en": "",
    "status": "todo"
@@ -206,7 +206,7 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "turn_popup",
    "jp": "エネミーターン{nl}  Turn %d{end}",
    "en": "",
    "status": "todo"
@@ -227,7 +227,7 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "hud",
    "jp": "HP %3d/%3d{nl}{end}",
    "en": "",
    "status": "todo",
@@ -245,7 +245,7 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "hud",
    "jp": "BP %3d/%3d{end}",
    "en": "",
    "status": "todo",
@@ -263,7 +263,7 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "status_panel",
    "jp": "BP %3d/%3d{nl}{end}",
    "en": "",
    "status": "todo",
@@ -281,7 +281,7 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "status_panel",
    "jp": "ATK %3d{nl}{end}",
    "en": "",
    "status": "todo",
@@ -299,7 +299,7 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "status_panel",
    "jp": "DEF %3d{nl}{end}",
    "en": "",
    "status": "todo",
@@ -317,7 +317,7 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "status_panel",
    "jp": "DEX %3d{nl}{end}",
    "en": "",
    "status": "todo",
@@ -335,7 +335,7 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "status_panel",
    "jp": "地形効果%2d{nl}{end}",
    "en": "",
    "status": "todo"
@@ -352,11 +352,11 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "debug_map",
    "jp": "X = %2d{nl}{end}",
    "en": "",
    "status": "todo",
-   "notes": "ASCII/format string"
+   "notes": "map info behind a leftover debug switch; ASCII/format string"
   },
   {
    "id": "SLPS:0x006CA0",
@@ -370,11 +370,11 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "debug_map",
    "jp": "Y = %2d{nl}{end}",
    "en": "",
    "status": "todo",
-   "notes": "ASCII/format string"
+   "notes": "map info behind a leftover debug switch; ASCII/format string"
   },
   {
    "id": "SLPS:0x006CAC",
@@ -388,10 +388,11 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "debug_map",
    "jp": "地形   %3d{nl}{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "map info behind a leftover debug switch"
   },
   {
    "id": "SLPS:0x006CB8",
@@ -405,10 +406,11 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "debug_map",
    "jp": "進入不可{nl}{nl}{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "map info behind a leftover debug switch"
   },
   {
    "id": "SLPS:0x006CC4",
@@ -422,10 +424,11 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "debug_map",
    "jp": "コスト  %2d{nl}{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "map info behind a leftover debug switch"
   },
   {
    "id": "SLPS:0x006CD4",
@@ -439,10 +442,11 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "debug_map",
    "jp": "種別     %1d{nl}{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "map info behind a leftover debug switch"
   },
   {
    "id": "SLPS:0x006CE4",
@@ -456,10 +460,11 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "debug_map",
    "jp": "構造物 %3d{nl}{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "map info behind a leftover debug switch"
   },
   {
    "id": "SLPS:0x006CF0",
@@ -473,10 +478,11 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "debug_map",
    "jp": "イベント %1X{nl}{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "map info behind a leftover debug switch"
   },
   {
    "id": "SLPS:0x006D00",
@@ -490,11 +496,11 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "debug_map",
    "jp": "GRP %1d,TT %1d{nl}{end}",
    "en": "",
    "status": "todo",
-   "notes": "ASCII/format string"
+   "notes": "map info behind a leftover debug switch; ASCII/format string"
   },
   {
    "id": "SLPS:0x006D10",
@@ -508,11 +514,11 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "debug_map",
    "jp": "MapObject{nl}{end}",
    "en": "",
    "status": "todo",
-   "notes": "ASCII/format string"
+   "notes": "map info behind a leftover debug switch; ASCII/format string"
   },
   {
    "id": "SLPS:0x006D1C",
@@ -526,7 +532,7 @@
      "kind": "pair"
     }
    ],
-   "box": "battle_msg",
+   "box": "terrain",
    "jp": "地形効果 +%2d{nl}{end}",
    "en": "",
    "status": "todo"
@@ -545,10 +551,11 @@
      "kind": "pair"
     }
    ],
-   "box": "weapon_stat_tpl",
+   "box": "weapon_stat",
    "jp": " 攻撃力 000  消費BP 00{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "overwritten by the line at 0x2DF4: same length in letters"
   },
   {
    "id": "SLPS:0x073CB4",
@@ -587,11 +594,11 @@
     "0x076610"
    ],
    "code_refs": [],
-   "box": "status_header",
+   "box": "debug_menu",
    "jp": "         HP      BP{end}",
    "en": "",
    "status": "todo",
-   "notes": "column header"
+   "notes": "column header of the leftover battle test"
   },
   {
    "id": "SLPS:0x08F9FC",
@@ -817,10 +824,11 @@
     "0x007368"
    ],
    "code_refs": [],
-   "box": "effect_type",
+   "box": "attack_name",
    "jp": "ランス{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "short attack names, same table and list as attacks.json"
   },
   {
    "id": "SLPS:0x0902D8",
@@ -838,10 +846,11 @@
     "0x007588"
    ],
    "code_refs": [],
-   "box": "effect_type",
+   "box": "attack_name",
    "jp": "???{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "short attack names, same table and list as attacks.json"
   },
   {
    "id": "SLPS:0x0902DC",
@@ -852,10 +861,11 @@
     "0x007348"
    ],
    "code_refs": [],
-   "box": "effect_type",
+   "box": "attack_name",
    "jp": "落雷{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "short attack names, same table and list as attacks.json"
   },
   {
    "id": "SLPS:0x0902E4",
@@ -866,10 +876,11 @@
     "0x007338"
    ],
    "code_refs": [],
-   "box": "effect_type",
+   "box": "attack_name",
    "jp": "光の矢{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "short attack names, same table and list as attacks.json"
   },
   {
    "id": "SLPS:0x0902EC",
@@ -880,10 +891,11 @@
     "0x007328"
    ],
    "code_refs": [],
-   "box": "effect_type",
+   "box": "attack_name",
    "jp": "神の拳{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "short attack names, same table and list as attacks.json"
   },
   {
    "id": "SLPS:0x0902F4",
@@ -894,10 +906,11 @@
     "0x007318"
    ],
    "code_refs": [],
-   "box": "effect_type",
+   "box": "attack_name",
    "jp": "ドーム{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "short attack names, same table and list as attacks.json"
   },
   {
    "id": "SLPS:0x0902FC",
@@ -911,10 +924,11 @@
     "0x007188"
    ],
    "code_refs": [],
-   "box": "effect_type",
+   "box": "attack_name",
    "jp": "パンチ{end}",
    "en": "",
-   "status": "todo"
+   "status": "todo",
+   "notes": "short attack names, same table and list as attacks.json"
   },
   {
    "id": "SLPS:0x09038C",

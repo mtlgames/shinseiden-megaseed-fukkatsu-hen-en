@@ -6,7 +6,7 @@
    "addr": "0x03B6",
    "ins": 162,
    "speaker": "",
-   "box": "dialogue",
+   "box": "turn_banner",
    "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
    "en": "",
    "status": "todo"
@@ -16,7 +16,7 @@
    "addr": "0x054D",
    "ins": 225,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": " {nl}{end}",
    "en": "",
    "status": "todo"
@@ -26,7 +26,7 @@
    "addr": "0x0553",
    "ins": 226,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": "    {indent}勝利条件 キャサヌールを倒す{br}{end}",
    "en": "",
    "status": "todo"
@@ -35,8 +35,8 @@
    "id": "BTL08A2:0003",
    "addr": "0x0578",
    "ins": 227,
-   "speaker": "敗北条件 ユウキが倒れた場合",
-   "box": "objective",
+   "speaker": "",
+   "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
    "en": "",
    "status": "todo"

@@ -6,7 +6,7 @@
    "addr": "0x0246",
    "ins": 105,
    "speaker": "",
-   "box": "dialogue",
+   "box": "turn_banner",
    "jp": "{nl}　　　　　　　　　　　　Ｔｕｒｎ　{end}",
    "en": "",
    "status": "todo"
@@ -16,7 +16,7 @@
    "addr": "0x049F",
    "ins": 185,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": " {nl}{end}",
    "en": "",
    "status": "todo"
@@ -26,7 +26,7 @@
    "addr": "0x04A5",
    "ins": 186,
    "speaker": "",
-   "box": "dialogue",
+   "box": "conditions",
    "jp": "    {indent}勝利条件 ヴァリオラを倒す{br}{end}",
    "en": "",
    "status": "todo"
@@ -35,8 +35,8 @@
    "id": "BTL01_2:0003",
    "addr": "0x04C8",
    "ins": 187,
-   "speaker": "敗北条件 ユウキが倒れた場合",
-   "box": "objective",
+   "speaker": "",
+   "box": "conditions",
    "jp": "{color:0E}敗北条件 ユウキが倒れた場合{color:0F}{nl}{end}",
    "en": "",
    "status": "todo"
