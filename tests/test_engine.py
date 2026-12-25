@@ -114,12 +114,13 @@ def test_lines_break_at_words_inside_the_box(text):
 
 def test_strings_that_share_a_line_break_at_words_too():
     start = "word " * 9
-    page = entext.Page()
-    assert page.add(start) == start
-    assert page.add("sesquipedalian end") == "{br}sesquipedalian end"      # the space is in the string before
-    page = entext.Page()
-    page.add(start.strip())
-    assert page.add(" sesquipedalian end") == "{br}sesquipedalian end"
+    for end in ("", "{end}"):
+        page = entext.Page()
+        assert page.add(start + end) == start + end
+        assert page.add("sesquipedalian end" + end) == "{br}sesquipedalian end" + end  # the space is in the string before
+        page = entext.Page()
+        page.add(start.strip() + end)
+        assert page.add(" sesquipedalian end" + end) == "{br}sesquipedalian end" + end
 
 
 def test_a_colored_word_is_not_torn():

@@ -16,7 +16,7 @@ from tbl import TOKEN, Table
 DIALOGUE = 232      # px: the box is 240 wide, the page arrow stands on the last 8 of the bottom row
 DIALOGUE_ROWS = 4   # the name line included; a fifth row scrolls the first one away
 PROP = "{prop}"
-INLINE = ("color", "wait", "prop", "fixed", "pause")    # codes that don't move the cursor
+INLINE = ("color", "wait", "prop", "fixed", "pause", "end")    # codes that don't move the cursor
 # Boxes whose lines are broken by the build: (px, rows). The others hold single lines: docs/boxes.tsv has their widths.
 WRAPPED = {"dialogue": (DIALOGUE, DIALOGUE_ROWS), "conditions": (DIALOGUE, DIALOGUE_ROWS), "turn_banner": (DIALOGUE, 4),
            "gameover": (DIALOGUE, 4), "memcard_msg": (240, 2)}

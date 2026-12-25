@@ -112,6 +112,19 @@ def main():
             bad.append(f"{ident}: the Japanese is {jp_px(jp)} px, {group} is measured as {limit}")
         if en and en_px(en) > limit:
             bad.append(f"{ident}: {en_px(en)} px, {group} holds {limit}")
+    for name, _, items in insert.scripts():
+        for numbers, shown, _ in insert.lay_pages(name, {n: e["en"] for n, e in enumerate(items) if e["en"]}):
+            group = items[numbers[0]]["box"]
+            limit = limits.get(group)
+            if limit is None or group in SKIPPED or group not in entext.WRAPPED:
+                continue
+            for part in re.split(r"\{(?:page|clear)\}", "".join(shown)):
+                # Measure drawn ink: trailing spaces at the end of a line or before {br}/{nl} do not push ink past the edge
+                lines = [re.sub(r" +$", "", tbl.TOKEN.sub("", ln)) for ln in re.split(r"\{(?:nl|br)\}", part)]
+                px = max(en_px(ln) for ln in lines)
+                if px > limit:
+                    span = items[numbers[0]]["id"] + (f"..{items[numbers[-1]]['id'].split(':')[1]}" if len(numbers) > 1 else "")
+                    bad.append(f"{span}: {px} px across shared page, {group} holds {limit}")
     said = {int(at, 16): e["en"].replace("{end}", "") for _, e in insert.entries() if e["en"] for at in e["ptrs"]}
     for row in {f"{said[a]}|{said[b]}" for a, b in hud_pairs() if a in said and b in said}:
         px = en_px(row.replace("|", "")) + BRACKETS
