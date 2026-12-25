@@ -12,4 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [text.md](text.md) | encoding, control codes, wrap, windows, font | main path verified in the emulator, rest from the disassembly |
+| [scripts.md](scripts.md) | event scripts (`.MSB`): opcodes, strings, size limits | rebuild verified; heap room is a guess |
+| [exe.md](exe.md) | text ranges, pointers, free space, debug menus | from the disassembly |
+| [graphics.md](graphics.md) | picture formats, list of Japanese drawn as graphics | formats verified; movies still to check |

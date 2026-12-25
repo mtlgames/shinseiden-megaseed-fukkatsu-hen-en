@@ -14,6 +14,17 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| クロイツフェルト | Kreuzfeld | | developer's spelling (preview cards), like the ten below | |
+| ミクソーマ | Miksoma | | | Myxoma |
+| ブレスオー | Breth-O | | | Breath-O |
+| ラクロス | Lakross | | | Lacrosse |
+| アルボ | Arbo | | | |
+| ハンターン | Hantern | | | |
+| キャサヌール | Casanule | | | |
+| キカン | Kikan | | | |
+| ミン | Min | | | |
+| リグナ | Ligna | | | Rigna |
+| メイザース | Meysarth | | | Mathers |
 
 ## Places
 | JP | EN | max | notes | Avoid |

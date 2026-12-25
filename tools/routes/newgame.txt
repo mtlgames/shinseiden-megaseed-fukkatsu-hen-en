@@ -1,0 +1,10 @@
+# Cold boot, New Game (two downs, circle), then wait: the movie, the opening and the first dialogue.
+2000 -
+6 start
+200 -
+6 down
+45 -
+6 down
+45 -
+6 circle
+12000 -
