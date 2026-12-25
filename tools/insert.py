@@ -24,12 +24,14 @@ import font
 import gfx_en
 import marker
 import msb
+import subs
 
 TREE = ROOT / "work/disc/tree"
 EXE_PATH = "SLPS_009.25"
 BASE = 0x8000F800           # RAM address of file offset 0
 EXT_START = 0x800CD950      # end of the program's memory: the heap began here
 POOL_START = 0x800CE000     # engine code before, moved strings after
+SUB_START = 0x800D0C50      # the strings end here: subtitle code and its picture (asm/subs.asm)
 EXT_END = 0x800D1950        # the heap begins here now
 ARMIPS = ROOT / "tools/armips/armips.exe"
 # Strings the code copies word by word instead of pointing at: (offset, bytes it copies, the 00 included)
@@ -212,6 +214,15 @@ class Exe:
             edits.append((pc - BASE, struct.pack("<I", lo & 0xFFFF0000 | addr & 0xFFFF)))
         return edits
 
+    def add(self, raw, why):
+        """Put the bytes into the pool; their address."""
+        addr = self.pool
+        if addr + len(raw) > SUB_START:
+            raise SystemExit(f"{why}: the text pool is full, raise SUB_START and EXT_END in tools/insert.py")
+        self.put(addr - BASE, raw, why)
+        self.pool = (addr + len(raw) + 3) & ~3
+        return addr
+
     def add_string(self, entry, raw, starts):
         off = int(entry["offset"], 16)
         if off in INLINE:
@@ -231,11 +242,7 @@ class Exe:
         if not edits:
             raise SystemExit(f"{entry['id']}: nothing points at it, so it can't be moved")
         if addr is None:
-            if self.pool + len(raw) > EXT_END:
-                raise SystemExit("the text pool is full: raise EXT_END in tools/insert.py")
-            self.put(self.pool - BASE, raw, entry["id"])
-            self.moved[raw] = addr = self.pool
-            self.pool =(self.pool + len(raw) + 3) & ~3
+            self.moved[raw] = addr = self.add(raw, entry["id"])
         self.where[entry["id"]] = addr
         for at, new in edits:
             self.put(at, new, entry["id"] + " ref")
@@ -300,6 +307,7 @@ def build_exe(mode, name):
             exe.add_string(e, raw, starts)
     check_save_rows(sizes)
     exe.put(0x1C, struct.pack("<I", len(exe.data) - 0x800), "program size in the header")
+    sub_table = exe.add(subs.build(exe.pool, mode == "en"), "subtitles")
 
     out = ROOT / "build" / "gen"
     out.mkdir(parents=True, exist_ok=True)
@@ -313,14 +321,15 @@ def build_exe(mode, name):
                         "-strequ", "EXE_OUT", built.relative_to(ROOT).as_posix(),
                         "-strequ", "WIDTHS_BIN", "build/gen/widths.bin",
                         "-equ", "EXT_START", hex(EXT_START), "-equ", "POOL_START", hex(POOL_START),
-                        "-equ", "EXT_END", hex(EXT_END)],
+                        "-equ", "EXT_END", hex(EXT_END), "-equ", "SUB_START", hex(SUB_START),
+                        "-equ", "SUB_TABLE", hex(sub_table), "-equ", "SUB_MOVIE", hex(subs.MOVIE)],
                        cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True, errors="replace")
     if r.returncode:
         raise SystemExit("armips failed:\n" + r.stdout + r.stderr)
     done = built.read_bytes()
     if len(done) != len(exe.data):
         raise SystemExit("armips changed the program's size")
-    log = [f"pool: {exe.pool - POOL_START} of {EXT_END - POOL_START} bytes"]
+    log = [f"pool: {exe.pool - POOL_START} of {SUB_START - POOL_START} bytes"]
     k = 0
     while k < len(done):   # the assembler's own writes, word by word
         if done[k:k + 4] != exe.data[k:k + 4]:

@@ -12,6 +12,9 @@ One line each: the skill's reference file it belongs in, then the fact.
 - `pipeline.md` §Marker: a marker line longer than a `sprintf` buffer overwrites its neighbour without a visible sign. List the buffers behind every `%d` string and check their size in the build.
 - `emulator-qa.md` §Debug tool: hooking the script's "open window" call and changing its window number shows any string in any of the game's boxes, such as memory card errors that are hard to cause.
 - `pipeline.md` §Width gate: `boxes.py` skips widths of `px` groups, so the project's own pixel check must also test the Japanese against each measured width; that caught two boxes measured too narrow.
+- armips `equ` pastes text: `-SIZE` with `SIZE equ A + B` gives `-A + B`. Put brackets around every sum.
+- `platform-ps1.md` §FMV: run-time subtitles need no re-encoded movie: mix the text into each decoded strip in the MDEC callback, just before its LoadImage; elsewhere read the back buffer's rows after DrawSync, mix, write back (`asm/subs.asm`). Time them by the game's own voice-start clock.
+- `emulator-qa.md`: PCSX-Redux `L.shot(name)` writes the name as given: without `.png` the file has no extension, and `sheet.py` only takes `f<number>.png`.
 - armips labels, macros and `equ` names ignore case: a macro `curwin` and a constant `CURWIN` clash with "Parse error".
 - `platform-ps1.md` §FMV: PS1 `.IXA`/`.STR` files unpacked by mkpsxiso hold 2336-byte sectors. ffmpeg reads them after each sector gets its 16-byte header back and the whole a `RIFF`/`CDXA` head (`-f psxstr`, one channel at a time): `tools/voices.py`. Narration with no on-screen text hides in the XA channels, so transcribe every channel in phase 1.
 - `platform-ps1.md` §FMV: faster-whisper on Windows needs `site-packages/nvidia/{cublas,cudnn}/bin` on PATH, else `cublas64_12.dll is not found`; and `cmd | tail` hides that failure behind exit code 0.

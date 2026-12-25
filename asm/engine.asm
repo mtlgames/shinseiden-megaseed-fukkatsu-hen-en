@@ -490,4 +490,6 @@ EngineEnd:
     .error "the engine runs into the text pool"
 .endif
 
+.include "asm/subs.asm"
+
 .close

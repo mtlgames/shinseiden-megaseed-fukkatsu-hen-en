@@ -36,8 +36,8 @@ def engine_writes(name):
 
 def test_engine_only_writes_its_hooks(plain):
     # the .org lines of engine.asm, and nothing over 0x80 bytes after one
-    orgs = [int(m, 16) - insert.BASE for m in
-            re.findall(r"^\.org (0x8[0-9A-Fa-f]+)", (ROOT / "asm/engine.asm").read_text(encoding="utf-8"), re.M)]
+    source = "".join((ROOT / "asm" / f).read_text(encoding="utf-8") for f in ("engine.asm", "subs.asm"))
+    orgs = [int(m, 16) - insert.BASE for m in re.findall(r"^\.org (0x8[0-9A-Fa-f]+)", source, re.M)]
     ext = insert.EXT_START - insert.BASE
     for at in engine_writes("test_en"):
         assert at >= ext or any(o <= at < o + 0x80 for o in orgs), hex(at)
@@ -49,9 +49,12 @@ def test_no_register_is_read_in_its_load_delay_slot(plain):
     sym = (ROOT / "build/gen/test_en.sym").read_text(encoding="utf-8")
     first = int(re.search(r"([0-9A-F]{8}) CodeProportional", sym, re.I)[1], 16)
     last = max(insert.BASE + a for a in engine_writes("test_en") if insert.BASE + a < insert.POOL_START)
-    code = plain[first - insert.BASE:insert.POOL_START - insert.BASE]
+    sub = {n: int(re.search(rf"([0-9A-F]{{8}}) {n}\b", sym, re.I)[1], 16) for n in ("VoiceId", "SubCodeEnd")}
+    code = [*md.disasm(plain[first - insert.BASE:insert.POOL_START - insert.BASE], first),
+            *md.disasm(plain[sub["VoiceId"] - insert.BASE:sub["SubCodeEnd"] - insert.BASE], sub["VoiceId"])]
+    assert code[-1].address == sub["SubCodeEnd"] - 4    # nothing the disassembler stopped at
     previous, seen = None, 0
-    for i in md.disasm(code, first):
+    for i in code:
         if previous and previous.mnemonic in ("lw", "lh", "lhu", "lb", "lbu"):
             loaded = previous.op_str.split(", ")[0]
             ops = i.op_str.split(", ")

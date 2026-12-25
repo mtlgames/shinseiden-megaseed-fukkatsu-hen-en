@@ -17,4 +17,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [scripts.md](scripts.md) | event scripts (`.MSB`): opcodes, strings, size limits | rebuild verified; heap room is a guess |
 | [exe.md](exe.md) | text ranges, pointers, free space, debug menus | from the disassembly |
 | [saves.md](saves.md) | the game's flow table (every step), memory card layout | warp and edited step verified, rest from the disassembly |
-| [graphics.md](graphics.md) | picture formats, list of Japanese drawn as graphics | formats verified; movies still to check |
+| [graphics.md](graphics.md) | picture formats, list of Japanese drawn as graphics | formats verified |
+| [subtitles.md](subtitles.md) | subtitles for the movie, the previews and voiced lines without text; voice numbers | verified in the emulator |

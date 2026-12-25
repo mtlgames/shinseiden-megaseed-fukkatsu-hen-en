@@ -58,8 +58,7 @@ a cold boot: a card, "Next Episode", the title, the staff roll. Not yet: the pre
 Already English: `OVER.TIM`, `CONT.CHR`, BPMARK, SYSPART1/2, WIN_*.CHR.
 
 ### Still to check (add a row if any shows up)
-- **Movies:** all three have been neither unpacked frame by frame nor listened to. If there is a narrator, those lines
-  need subtitles.
+- **Movies:** none has been looked at frame by frame. The only speech is in OPF, which has subtitles ([subtitles.md](subtitles.md)).
 - Which chapter uses each of cards 18-23 (a branch, by the numbering: guess).
 - `FACE/SKYVECTR.CHR`: hand-drawn スカイベクター placeholder; the program never names it (guess: unused).
 - Map tilesets: many hold a hazard-striped marker with a 止-like sign, in a slot that looks unused; MAP06 and MAP07 may
