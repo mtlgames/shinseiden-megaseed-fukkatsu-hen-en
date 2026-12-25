@@ -25,3 +25,7 @@ One line each: the skill's reference file it belongs in, then the fact.
 - `translation.md` §Review: a string that clears the window before its text shares its page with the next string, not the one before; grouped wrongly, glued words between the two went unseen (`tools/flow.py`).
 - `qa_gate.py`: `MANIFEST.ok` keeps the hashes of every chapter that ever had an ok, so a verdict written by hand passes that text for good; `init --new-round` clears it.
 - `emulator-qa.md` §Debug tool: on PS1, writing a string-viewer chunk over ~4 KB at `0x8000D100` runs past `0x8000E000` into live BIOS/kernel memory and hangs silently inside `DrawString`; cap `CHUNK_BYTES <= 0x0C00` (3 KB) in `cover_all.lua`.
+- `graphics.md` §Edit and re-import: a picture repacked by a fresh LZSS pass goes into the patch whole (original art, packed anew) and `patchaudit.py` passes it; repack against the original block, keeping its items (`tools/lzss.py` `like=`).
+- `graphics.md` §Survey: writing painted on battle maps (road markings) shows only when the maps are rendered from their layout; tile sheets alone miss it.
+- `graphics.md` §Edit and re-import: PS1 isometric tiles packed tightly in a page are read a pixel or two past their edge; bright paint redrawn to the edge showed as a dotted line on another cell, seen only in game.
+- `assets/release.py`: its `subprocess.run` calls need `stdin=subprocess.DEVNULL` when a harness starts it with an invalid stdin handle.

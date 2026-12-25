@@ -578,7 +578,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "かまわない、始末しな！{page}{end}",
-   "en": "Never mind him. Get rid of him!{page}{end}",
+   "en": "Don't bother. Finish him off!{page}{end}",
    "status": "done"
   },
   {
@@ -938,7 +938,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{br}・{br}{end}",
-   "en": ".{br}.{br}{end}",
+   "en": "...{br}{end}",
    "status": "done"
   },
   {
@@ -968,7 +968,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "　・{br}　・{br}{end}",
-   "en": " .{br} .{br}{end}",
+   "en": " ...{br}{end}",
    "status": "done"
   },
   {
@@ -1528,7 +1528,7 @@
    "speaker": "ランドベクター",
    "box": "dialogue",
    "jp": "{color:0E}ランドベクター{color:0F}{nl} こ、こいつ！{page}{end}",
-   "en": "{color:0E}Land Vector{color:0F}{nl} W-Why, you!{page}{end}",
+   "en": "{color:0E}Land Vector{color:0F}{nl} T-This guy...!{page}{end}",
    "status": "done"
   },
   {

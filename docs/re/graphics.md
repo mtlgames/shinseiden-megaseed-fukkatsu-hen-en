@@ -9,6 +9,16 @@ pictures that look right. Our packing is about 3% larger than the original's.
   u32 palette offset at 0x18, frame offsets from 0x1C. Each frame: 8-byte header (u32 1 = LZSS follows), then pixels.
 - **`.ANI`:** "MEGASEED ANIME20", named parts holding LZSS blocks with CHAR inside. **`.ENE`:** two LZSS blocks with CHAR.
 - **`.MAP`:** u32 8, u32 offset of block 2; block 1 = layout, block 2 = 24 palettes of 256 colours, then 256-wide 8bpp pages.
+  Block 1 is width, height, ..., then (ending 160 bytes before its end) width x height cells of 4 bytes, byte 0 the tile.
+  Tiles are 48x23 diamonds, 5 and 4 to a 28-line band (`tile_origin`, `diamond` in `tools/gfx_en.py`); cell (r, c) stands
+  at x = (r - c) * 24, y = (c + r) * 12 (c runs down-left on screen, r down-right; swapping them still looks like
+  a map but cuts multi-tile writing apart).
+- A cell reads past its own diamond into the neighbouring diamond of the page. Bright paint redrawn right up to a
+  tile's edge showed in game as a dotted line on another cell (nowhere near in a render from the file), so the STOP
+  letters keep `ROAD_RIM` from every tile edge.
+- Re-pack an edited block with `lzss.encode(new, like=old_block)`: a fresh pass repacks the whole picture, so the
+  release patch then carries all of it (about 100 KB a map), which `patchaudit.py` cannot see through.
+  Rendering the cells this way shows the whole map: do it when surveying, the tile page alone hides multi-tile writing.
 - **`.TIM`:** the standard console format.
 - `FACE/SEI`, `YUI` and `ZEGU.CHR` are not exported by `gfx.py` (palette before the pixels); they are portraits, no text.
 
@@ -26,6 +36,7 @@ a cold boot: a card, "Next Episode", the title, the staff roll. Not yet: the pre
 
 | Where | Japanese | Notes |
 |---|---|---|
+| `MAP/MAP10.MAP`, `MAP21.MAP` | 止まれ | painted on the road at the gate, across map tiles |
 | `SYS/LOGO.TIM` | 神聖伝メガシード 復活編, サンライズ | title screen |
 | `SYS/LOGO0.TIM` | same, 復活篇 | variant; use unknown |
 | `SYS/LOGO_S.CHR` | same, small | |
@@ -61,8 +72,11 @@ Already English: `OVER.TIM`, `CONT.CHR`, BPMARK, SYSPART1/2, WIN_*.CHR.
 - **Movies:** none has been looked at frame by frame. The only speech is in OPF, which has subtitles ([subtitles.md](subtitles.md)).
 - Which chapter uses each of cards 18-23 (a branch, by the numbering: guess).
 - `FACE/SKYVECTR.CHR`: hand-drawn スカイベクター placeholder; the program never names it (guess: unused).
-- Map tilesets: many hold a hazard-striped marker with a 止-like sign, in a slot that looks unused; MAP06 and MAP07 may
-  hold tiny shop signs. Only palette 0 was rendered, so look at them in the game.
+- Map tilesets: many hold a hazard-striped marker with a 止-like sign, in a slot that looks unused (the map editor's
+  "off limits" tile). All maps were rendered from their layouts in palette 0: the only writing is the road marking
+  止まれ on MAP10 and MAP21, redrawn as STOP.
+- The command-room wall screen (event maps) has a green plate with three smudges a few pixels high: unreadable at any
+  zoom, left as art.
 
 ## Developer's own spellings (preview cards)
 Kreuzfeld, Miksoma, Breth-O, Lakross, Arbo, Hantern, Casanule, Kikan, Min, Ligna, Meysarth. In `glossary.md`.

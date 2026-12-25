@@ -608,7 +608,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": ".{end}",
+   "en": "..{end}",
    "status": "done"
   },
   {
@@ -638,7 +638,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・{end}",
-   "en": ".{end}",
+   "en": "..{end}",
    "status": "done"
   },
   {
@@ -648,7 +648,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "電磁層に{end}",
-   "en": " be in the electromagnetic layer{end}",
+   "en": " hit the electromagnetic layer{end}",
    "status": "done"
   },
   {

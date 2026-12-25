@@ -143,7 +143,7 @@ class Char:
         body = px.astype(np.uint8).tobytes()
         head = bytearray(self.data[:self.at + 8])
         struct.pack_into("<HH", head, 8, self.w, self.h)
-        return bytes(head) + (lzss.encode(body) if self.packed else body + self.rest)
+        return bytes(head) + (lzss.encode(body, like=self.data[self.at + 8:]) if self.packed else body + self.rest)
 
     def image(self):
         table = np.zeros((256, 3), np.uint8)
@@ -258,9 +258,92 @@ def tim_credit(data, style, en):
     return bytes(data[:20]) + np.where(ink[..., 0] > 0, done, px).astype("<u2").tobytes() + bytes(data[20 + 2 * w * h:])
 
 
+# The road marking 止まれ on the two gate maps: paint on the ground, cut into map tiles. A .MAP is u32 8, u32 offset of
+# the picture block; block 1 is the layout (36x36 cells of 4 bytes, byte 0 the tile, then 160 bytes), block 2 is 24
+# palettes and a 256-wide page of 48x23 diamonds, 5 and 4 to a 28-line band.
+ROAD_CELLS = [(25, 12), (26, 12), (26, 13), (26, 14), (27, 12), (27, 13), (27, 14), (28, 13), (28, 14), (29, 14)]
+ROAD_ERASE = {"r": (25.7, 30.9), "c": (13.0, 14.05)}  # the writing's lane: not the stop line, kerb or centre dashes
+ROAD_TEXT = {"r": (26.0, 28.75), "c": (13.0, 14.0)}  # read along rising r, letters' tops towards falling c
+ROAD_RIM = 1  # rows of a tile's edge another tile's cell can read
+ROAD_HALF = lambda y: 2 * min(y + 1 - ROAD_RIM, 23 - y - ROAD_RIM)  # half width of a row inside the rim
+ROAD_LETTERS = {  # 5 x 7, blocky like road paint
+    "S": ("11111", "10000", "10000", "11111", "00001", "00001", "11111"),
+    "T": ("11111", "00100", "00100", "00100", "00100", "00100", "00100"),
+    "O": ("11111", "10001", "10001", "10001", "10001", "10001", "11111"),
+    "P": ("11111", "10001", "10001", "11111", "10000", "10000", "10000"),
+}
+
+
+def tile_origin(n):
+    band, k = divmod(n, 9)
+    return (52 * k, 2 + 28 * band) if k < 5 else (26 + 52 * (k - 5), 16 + 28 * band)
+
+
+def diamond():
+    """A tile's own pixels in its 48x23 box; its corners hold the neighbouring tiles of the page."""
+    mask = np.zeros((23, 48), bool)
+    for y in range(23):
+        half = 2 * min(y + 1, 23 - y)
+        mask[y, 24 - half:24 + half] = True
+    return mask
+
+
+def road_ink(c, r, text):
+    """Whether the ground point (c, r), in cells, is inside a letter of text."""
+    (r0, r1), (c0, c1) = ROAD_TEXT["r"], ROAD_TEXT["c"]
+    if not (r0 <= r < r1 and c0 <= c < c1):
+        return False
+    units = len(text) * 6.5 - 1.5  # 5 wide, 1.5 between
+    x = (r - r0) / (r1 - r0) * units
+    n, x = divmod(x, 6.5)
+    return x < 5 and ROAD_LETTERS[text[int(n)]][int((c - c0) / (c1 - c0) * 7)][int(x)] == "1"
+
+
+def road(data, text):
+    start = struct.unpack_from("<I", data, 4)[0]
+    layout = lzss.decode(data[8:])[0]
+    page = bytearray(lzss.decode(data[start:])[0])
+    cells = layout[-160 - 36 * 36 * 4:-160]
+    colours = gfx.rgb(page[:512]).astype(int)
+    light = colours.sum(1)
+    top = 24 * 512
+    mask = diamond()
+    used = [cells[i * 4] for i in range(36 * 36)]
+    spots = []  # (place in page, c, r)
+    rim = set()  # places near a tile's edge, which other tiles' cells also read: no letter paint there
+    for r, c in ROAD_CELLS:
+        n = cells[(r * 36 + c) * 4]
+        if used.count(n) != 1:
+            raise SystemExit(f"road marking: tile {n} is used elsewhere on the map")
+        x0, y0 = tile_origin(n)
+        for dy, dx in zip(*np.nonzero(mask)):
+            across, down = (dx + 0.5 - 24) / 24, (dy + 0.5) / 12
+            spots.append((top + (y0 + dy) * 256 + x0 + dx, c + (down - across) / 2, r + (down + across) / 2))
+            if not 24 - ROAD_HALF(dy) <= dx < 24 + ROAD_HALF(dy):
+                rim.add(spots[-1][0])
+    seen = np.array([page[p] for p, _, _ in spots])
+    # paint is the light, greyish part; the road under it is the dark part
+    grey = (colours[:, 2] >= colours[:, 0] * 0.66) & (light < 480)
+    top_light = np.percentile(light[seen[grey[seen]]], 97)
+    paint = seen[grey[seen] & (light[seen] >= 0.9 * top_light)]
+    dark = seen[light[seen] <= np.percentile(light[seen], 55)]
+    edge = (np.median(light[dark]) + top_light) / 2  # halfway from road to paint
+    pick = np.random.default_rng(1)
+    worn = (colours[:, 2] >= colours[:, 0] * 0.5) & (light >= 0.75 * edge)  # any of the paint, the warm dithers too
+    for p, c, r in spots:
+        if road_ink(c, r, text) and p not in rim:
+            page[p] = int(pick.choice(paint))
+        elif (ROAD_ERASE["r"][0] <= r < ROAD_ERASE["r"][1] and ROAD_ERASE["c"][0] <= c < ROAD_ERASE["c"][1]
+              and worn[page[p]]):
+            page[p] = int(pick.choice(dark))
+    return data[:start] + lzss.encode(bytes(page), like=data[start:])
+
+
 def change(data, items):
     """The file with its rows drawn in; items = [(part, style, English)]."""
     data = bytearray(data)
+    if items[0][1] == "road":
+        return road(bytes(data), items[0][2])
     if items[0][1] == "roll":
         return roll(bytes(data), {int(p, 16): en for p, _, en in items})
     for part, style, en in items:
@@ -279,9 +362,11 @@ def change(data, items):
         p = raw.find(b"CHAR")
         pic = Char(raw[p:])
         draw(pic, style, en)
-        new = lzss.encode(raw[:p] + pic.pack())
+        new = lzss.encode(raw[:p] + pic.pack(), like=bytes(data[at:at + used]))
         # parts start at 0x24 + a multiple of 0x200: the next one's place is the room this one has
         room = (used + 0x1FF) // 0x200 * 0x200
+        if len(new) > room:  # kept items pack worse than a fresh pass
+            new = lzss.encode(raw[:p] + pic.pack())
         if len(new) > room:
             raise SystemExit(f"{en!r}: {len(new)} bytes, the part has {room}")
         data[at:at + room] = new + bytes(data[at + len(new):at + room] if len(new) >= used else
@@ -323,6 +408,10 @@ def pictures(data):
     """Every picture of a file, for the comparison sheet."""
     if data[:4] == b"\x10\0\0\0":
         return [gfx.tim(data)]
+    if data[:4] == b"\x08\0\0\0":  # a map: its tile page in the first palette
+        page = lzss.decode(data[struct.unpack_from("<I", data, 4)[0]:])[0]
+        tiles = np.frombuffer(page[24 * 512:], np.uint8).reshape(-1, 256)
+        return [Image.fromarray(gfx.rgb(page[:512])[tiles])]
     out, p = [], 0
     spans = list(lzss.blocks(data)) if data[:4] == b"MEGA" else []
     for _, raw, _ in spans:

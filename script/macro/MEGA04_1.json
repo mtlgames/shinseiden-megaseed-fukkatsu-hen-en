@@ -168,7 +168,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}わかった、Ｂ２１ポイントの{br}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}Understood. Issue an evacuation advisory immediately{br}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Understood. Issue an evacuation advisory{br}{end}",
    "status": "done"
   },
   {
@@ -178,7 +178,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "半径１０キロの住民に避難勧告急いで！{pause}{br}{end}",
-   "en": "to all residents within 10 kilometers of Point B21!{pause}{br}{end}",
+   "en": "to all within 10 kilometers of B21! Hurry!{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -188,7 +188,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ジーンメンバーは落下後、現場で待機{page}{end}",
-   "en": "GENE members, stand by at the site after impact.{page}{end}",
+   "en": "GENE members, stand by there after impact.{page}{end}",
    "status": "done"
   },
   {

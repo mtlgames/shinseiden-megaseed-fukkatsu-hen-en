@@ -158,7 +158,7 @@
    "speaker": "セイ",
    "box": "dialogue",
    "jp": "{color:0E}セイ{color:0F}{nl} {indent}今度の敵には通用しないんです{br}{end}",
-   "en": "{color:0E}Sei{color:0F}{nl} {indent}It has no effect on this new enemy.{br}{end}",
+   "en": "{color:0E}Sei{color:0F}{nl} {indent}It is no match for this new enemy.{br}{end}",
    "status": "done"
   },
   {

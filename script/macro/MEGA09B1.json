@@ -198,7 +198,7 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}おい、お前・・・{br}{end}",
-   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Hey, you...{br}{end}",
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}Hey, Sei...{br}{end}",
    "status": "done"
   },
   {
@@ -508,7 +508,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} わたしだけだ{page}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} It was only me.{page}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} No, it was just me.{page}{end}",
    "status": "done"
   },
   {

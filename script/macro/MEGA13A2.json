@@ -238,7 +238,7 @@
    "speaker": "エディ",
    "box": "dialogue",
    "jp": "{color:0E}エディ{color:0F}{nl} {indent}ファル ハ メイザースニ 取リ込マレ{br}{end}",
-   "en": "{color:0E}Eddy{color:0F}{nl} {indent}FAL WAS ABSORBED BY MEYSARTH{br}{end}",
+   "en": "{color:0E}Eddy{color:0F}{nl} {indent}MEYSARTH ABSORBED FAL,{br}{end}",
    "status": "done"
   },
   {
@@ -248,7 +248,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "・・・アルマ ト ナッタ{page}{end}",
-   "en": "...AND BECAME ALMA.{page}{end}",
+   "en": "MAKING HER ALMA.{page}{end}",
    "status": "done"
   },
   {
@@ -288,7 +288,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "まるでユウキとルマちゃんみたいじゃ{page}{end}",
-   "en": "That's just like Yuki and Ruma-chan.{page}{end}",
+   "en": "exactly like Yuki and Ruma-chan...{page}{end}",
    "status": "done"
   },
   {

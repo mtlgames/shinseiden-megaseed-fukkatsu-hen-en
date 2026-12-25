@@ -13,12 +13,19 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue and story | Not started |
-| Menus, items, skills, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
-| Credits | Not started |
+| Dialogue and story | Translated |
+| Menus, items, attacks, system messages | Translated |
+| Chapter cards, previews, level-up tags and other graphics with text | Translated |
+| Opening movie, previews and voiced lines with no text | English subtitles |
+| Staff roll | Translated |
+| Game logo (title screen and movies) | Japanese (it has no official English form) |
+| Developers' hidden debug menus | Japanese |
 
 Known issues: see [Issues](../../issues).
+
+Patch against this disc only: single track, 390,457,872 bytes, CRC32 99C00DB4, MD5
+de4e3e3fb49fa35dc9f7e34bab15a8c7, SHA-1 ef93346cbf85989ed00d63405b2af122421ec6aa. Tested in PCSX-Redux; boot from
+power-on, not from a savestate made on another build.
 
 ## What's here
 
@@ -39,7 +46,7 @@ Known issues: see [Issues](../../issues).
 Needs Python 3.12+ and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/shinseiden-megaseed-fukkatsu-hen-en
+git clone https://github.com/mtlgames/shinseiden-megaseed-fukkatsu-hen-en
 cd shinseiden-megaseed-fukkatsu-hen-en
 # copy your dump to: rom/Shinseiden Megaseed - Fukkatsu-hen (Japan).bin (and its .cue)
 #   (390457872 bytes, SHA-1 ef93346cbf85989ed00d63405b2af122421ec6aa; the build refuses any other dump, see rom.sha1)

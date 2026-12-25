@@ -64,3 +64,15 @@ Minor points of the story reviews: `tools/review.py story` adds them, `tools/rev
 - [x] BTL08A2:0039 | unidiomatic "stand by and be beaten" | but I won't just let myself be beaten!
 - [x] BTL12B1:0011 | Calm question mark flattens countdown panic | Why!? Somebody stop iiiiit!
 - [x] BTL12B2:0006 | Lowercase "god" right before "my God" | Thank God, she's alive...
+- [x] MEGA04_1:0017 | abbreviates "km" (vs. "kilometers" in 0014) and drops "急いで！" | within 10 kilometers of Point B21! Hurry!{pause}
+- [x] MEGA01_1:0057 | "Go ahead" clashes with "Wait" and the soldier's question | Never mind that, finish him off!
+- [x] MEGA12A1:0041 | splits whether-clause into redundant question | Confirm whether it is Bydonor, quickly!
+- [x] MEGA13A2:0028 | drops cut-off realization and repeats "that's" | just like Yuki and Ruma-chan...
+- [x] OPF:07 | uses "living things" instead of glossary term "life-forms" for 生命体 | That all life-forms, we humans among them, are only fleeting creatures...
+- [x] MEGA09B1:0019 | Zeg addresses teammate Sei as "Hey, you..." like a stranger | Hey, Sei...
+- [x] MEGA12A1:0012 | contraction clashes with "They will" in 0013 during Commander-mode Marie | They are desperate without the Three Generals.
+- [x] MEGA04_3:0004 | "Whatever do you mean" sounds indignant rather than deferential to Kikan | What do you mean by that...?
+- [x] MEGA04_4:0015 | "has no effect" fits armor poorly and weakens the link to line 0016 | It is no match for this new enemy.
+- [x] MEGA09B2:0023 | idiom misfits Sei obeying a kill order | Hey, quit messing around!
+- [x] MEGA01_1:0057 | "No," clashes with prior line | Don't bother. Finish him off!
+- [x] MEGA01_1:0152 | angry tone misses sudden shock | T-This guy...!

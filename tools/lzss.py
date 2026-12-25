@@ -61,35 +61,119 @@ def decode(block):
     return bytes(out), p
 
 
-def encode(data, mode=3):
-    """A block that decodes to data. Greedy: the bytes need not equal the original packer's."""
-    items, p, seen = [], 0, {}
+def copy_word(length, dist):
+    if length < 18:
+        return struct.pack("<H", dist << 4 | length - 3)
+    return struct.pack("<HB", dist << 4 | 15, length - 18)
+
+
+def items_of(block):
+    """(place in the unpacked bytes, length, flag, packed bytes, distance) for every item of a packed block."""
+    size = struct.unpack_from("<I", block, 8)[0]
+    p, at, flags, bit = 16, 0, 0, 0
+    while at < size:
+        bit >>= 1
+        if not bit:
+            bit, flags = 0x80, block[p]
+            p += 1
+        start, dist = p, 0
+        if flags & bit:
+            length, p = 1, p + 1
+        else:
+            word = block[p] | block[p + 1] << 8
+            p += 2
+            n, dist = word & 15, word >> 4
+            length = n + (3 if dist else 16)
+            if n == 15:
+                length = block[p] + (18 if dist else 31)
+                p += 1
+            if not dist:
+                p += length
+        yield at, length, 1 if flags & bit else 0, bytes(block[start:p]), dist
+        at += length
+
+
+def still_true(data, at, length, flag, raw, dist):
+    """Whether an item of another block still gives data's bytes at its place."""
+    if flag:
+        return data[at:at + 1] == raw
+    if not dist:
+        return data[at:at + length] == raw[-length:]
+    return dist <= at and all(data[k] == data[k - dist] for k in range(at, at + length))
+
+
+def split_to(span, data, extra):
+    """Add up to `extra` items to span [(flag, raw, place, length, dist)] by taking literals off its copies."""
+    k = 0
+    while extra > 0 and k < len(span):
+        flag, _, at, length, dist = span[k]
+        if not flag and length >= 4:
+            span[k:k + 1] = [(1, data[at:at + 1], at, 1, 0),
+                             (0, copy_word(length - 1, dist), at + 1, length - 1, dist)]
+            extra -= 1
+        elif not flag and length == 3 and extra >= 2:
+            span[k:k + 1] = [(1, data[i:i + 1], i, 1, 0) for i in range(at, at + 3)]
+            extra -= 2
+        k += 1
+
+
+def encode(data, mode=3, like=None):
+    """A block that decodes to data. Greedy: the bytes need not equal the original packer's.
+
+    like: the block data was edited from (same unpacked length). Its items are kept wherever they still hold, in the
+    same place among the groups of eight, so a release patch copies them from the player's disc instead of carrying
+    the original art packed anew."""
+    kept, order = {}, {}
+    if like is not None and struct.unpack_from("<I", like, 8)[0] == len(data) and struct.unpack_from("<I", like, 12)[0] & 7:
+        mode = struct.unpack_from("<I", like, 12)[0]
+        for n, (at, length, flag, raw, dist) in enumerate(items_of(like)):
+            if still_true(data, at, length, flag, raw, dist):
+                kept[at], order[at] = (flag, raw, length), n
+    starts = sorted(kept)
+    items, span, p, seen, after = [], [], 0, {}, 0
+
+    def see(lo, hi):
+        for k in range(lo, hi):
+            seen.setdefault(data[k:k + 3], []).append(k)
+            if len(seen[data[k:k + 3]]) > 64:
+                del seen[data[k:k + 3]][0]
+
     while p < len(data):
+        if p in kept:
+            if span:
+                split_to(span, data, (order[p] - len(items) - len(span)) % 8)
+                items += [(f, raw) for f, raw, *_ in span]
+                span = []
+            flag, raw, length = kept[p]
+            items.append((flag, raw))
+            see(p, p + length)
+            p += length
+            continue
+        while after < len(starts) and starts[after] <= p:
+            after += 1
+        end = starts[after] if after < len(starts) else len(data)
         best, dist = 0, 0
         for q in reversed(seen.get(data[p:p + 3], ())):
-            if p - q > MAX_DIST or p + best >= len(data):
+            if p - q > MAX_DIST or p + best >= end:
                 break
             if data[q + best] != data[p + best]:
                 continue    # can't be longer than the best so far
             n = 3
-            while n < MAX_COPY and p + n < len(data) and data[q + n] == data[p + n]:
+            while n < MAX_COPY and p + n < end and data[q + n] == data[p + n]:
                 n += 1
-            if n > best:
+            if n > best and p + n <= end:
                 best, dist = n, p - q
                 if n == MAX_COPY:
                     break
         step = 1
         if best >= 3:
             step = best
-            items.append((0, struct.pack("<H", dist << 4 | best - 3) if best < 18
-                          else struct.pack("<HB", dist << 4 | 15, best - 18)))
+            span.append((0, copy_word(best, dist), p, best, dist))
         else:
-            items.append((1, data[p:p + 1]))
-        for k in range(p, p + step):
-            seen.setdefault(data[k:k + 3], []).append(k)
-            if len(seen[data[k:k + 3]]) > 64:
-                del seen[data[k:k + 3]][0]
+            span.append((1, data[p:p + 1], p, 1, 0))
+        see(p, p + step)
         p += step
+    items += [(f, raw) for f, raw, *_ in span]
     body = bytearray()
     for k in range(0, len(items), 8):
         group = items[k:k + 8]

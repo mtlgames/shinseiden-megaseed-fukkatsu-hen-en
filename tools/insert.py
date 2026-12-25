@@ -80,6 +80,15 @@ def joined(texts, every):
     return out
 
 
+WIDOW = re.compile(r"([^\s{}]+ [^\s{}]+) ([^\s{}]+)\{br\}([^\s{}]+)(?=\{(?:page|pause|br)\})")
+
+
+def balanced(text):
+    """A wrap that left one word alone at the end of its line takes the word before it along (the line above keeps
+    two words or more; rows and pauses stay as they were)."""
+    return WIDOW.sub(r"\1{br}\2 \3", text)
+
+
 def lay_pages(name, texts):
     """[(string numbers, their texts with line breaks, breaks that needed an added pause)] for each page of a script.
 
@@ -98,7 +107,7 @@ def lay_pages(name, texts):
             laid = [page.add(t) for t in tried]
             if best is None or page.paused < best[1]:
                 best = laid, page.paused
-        out.append((numbers, *best))
+        out.append((numbers, [balanced(t) for t in best[0]], best[1]))
     return out
 
 

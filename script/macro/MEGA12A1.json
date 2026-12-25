@@ -128,7 +128,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}三軍将を倒した今、奴等も必死になって{br}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}With the Three Generals defeated, they are desperate.{br}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}They are desperate without the Three Generals.{br}{end}",
    "status": "done"
   },
   {
@@ -418,7 +418,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}バイドナーか、確認を急げ！{br}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}Is it Bydonor? Confirm it, quickly!{br}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}Check if it's Bydonor, quickly!{br}{end}",
    "status": "done"
   },
   {

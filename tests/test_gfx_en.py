@@ -110,6 +110,33 @@ def test_tags_hold_no_japanese(made):
     assert np.isin(pic.px[17:81, left:], (gfx_en.TAG["ink"],)).sum() < np.isin(was.px[17:81, left:], (15,)).sum()
 
 
+def test_an_edited_block_keeps_the_packed_bytes_it_can():
+    data = bytes(range(256)) * 40
+    block = lzss.encode(data)
+    assert lzss.encode(data, like=block) == block
+    edited = data[:5000] + b"\xEE" * 40 + data[5040:]
+    new = lzss.encode(edited, like=block)
+    assert lzss.decode(new)[0] == edited
+    assert len(new) < len(block) + 100
+
+
+def test_the_road_marking_changes_only_its_tiles(made):
+    for name in ("MAP10", "MAP21"):
+        path = f"DATA/MAP/{name}.MAP"
+        was, now = old(path), made[path]
+        start = struct.unpack_from("<I", was, 4)[0]
+        assert now[:start] == was[:start]
+        a, b = (lzss.decode(d[start:])[0] for d in (was, now))
+        cells = lzss.decode(was[8:])[0][-160 - 36 * 36 * 4:-160]
+        allowed = np.zeros(len(a) - 24 * 512, bool).reshape(-1, 256)
+        for r, c in gfx_en.ROAD_CELLS:
+            x, y = gfx_en.tile_origin(cells[(r * 36 + c) * 4])
+            allowed[y:y + 23, x:x + 48] |= gfx_en.diamond()
+        changed = np.frombuffer(a, np.uint8) != np.frombuffer(b, np.uint8)
+        assert not changed[:24 * 512].any() and changed.any()
+        assert not (changed[24 * 512:].reshape(-1, 256) & ~allowed).any(), path
+
+
 def test_staff_roll_offsets(made):
     data = made["DATA/SYS/ROLL.DAT"]
     first = data.find(b"CHAR")
