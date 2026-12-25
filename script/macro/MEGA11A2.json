@@ -148,7 +148,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} リグナ、てめぇ！{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Ligna, you bastard!{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} Ligna, damn you!{page}{end}",
    "status": "done"
   },
   {
@@ -218,7 +218,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "お前らぁぁぁぁゆるさねぇ！{page}{end}",
-   "en": "You... I'll never forgive youuuuu!{page}{end}",
+   "en": "You baaaaastards! I'll never forgive you!{page}{end}",
    "status": "done"
   },
   {
@@ -478,7 +478,7 @@
    "speaker": "ユウキ",
    "box": "dialogue",
    "jp": "{color:0E}ユウキ{color:0F}{nl} リグナてめぇ！{page}{end}",
-   "en": "{color:0E}Yuki{color:0F}{nl} Ligna, you bastard!{page}{end}",
+   "en": "{color:0E}Yuki{color:0F}{nl} Ligna, damn you!{page}{end}",
    "status": "done"
   },
   {

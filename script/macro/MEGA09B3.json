@@ -108,7 +108,7 @@
    "speaker": "リグナ",
    "box": "dialogue",
    "jp": "{color:0E}リグナ{color:0F}{nl} {indent}余計なことをしゃべるんじゃない{br}{end}",
-   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Do not go blabbing about things you shouldn't.{br}{end}",
+   "en": "{color:0E}Ligna{color:0F}{nl} {indent}Do not blab about things you should not.{br}{end}",
    "status": "done"
   },
   {
@@ -418,7 +418,7 @@
    "speaker": "ユイ",
    "box": "dialogue",
    "jp": "{color:0E}ユイ{color:0F}{nl} あんたは絶対にあたしがぶっ倒す！{page}{end}",
-   "en": "{color:0E}Yui{color:0F}{nl} I'm gonna take you down myself, I swear it!{page}{end}",
+   "en": "{color:0E}Yui{color:0F}{nl} I'm going to take you down myself, I swear it!{page}{end}",
    "status": "done"
   },
   {

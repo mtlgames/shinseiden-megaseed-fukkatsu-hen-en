@@ -1398,7 +1398,7 @@
    "speaker": "マリィ",
    "box": "dialogue",
    "jp": "{color:0E}マリィ{color:0F}{nl} {indent}たった一つだけ・・・存在する{pause}{br}{end}",
-   "en": "{color:0E}Marie{color:0F}{nl} {indent}There is one... just one.{pause}{br}{end}",
+   "en": "{color:0E}Marie{color:0F}{nl} {indent}There is one way... just one.{pause}{br}{end}",
    "status": "done"
   },
   {
@@ -1628,7 +1628,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "あたし達はちゃんとした生き物よっ！！{page}{end}",
-   "en": "We're proper living creatures!!{page}{end}",
+   "en": "We're real living creatures!!{page}{end}",
    "status": "done"
   },
   {

@@ -38,7 +38,7 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 黙れ！機械野郎{page}{end}",
-   "en": "{color:0E}Zeg{color:0F}{nl} Shut up, you damn machine.{page}{end}",
+   "en": "{color:0E}Zeg{color:0F}{nl} Shut up, you damn machine!{page}{end}",
    "status": "done"
   },
   {
@@ -68,7 +68,7 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} 確か・・アルマ・・奴に送ったのかも{page}{end}",
-   "en": "{color:0E}Zeg{color:0F}{nl} If I recall... Alma... It might have sent it to that thing.{page}{end}",
+   "en": "{color:0E}Zeg{color:0F}{nl} Let's see... Alma... Maybe it sent the data to that thing.{page}{end}",
    "status": "done"
   },
   {

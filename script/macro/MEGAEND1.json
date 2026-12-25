@@ -958,7 +958,7 @@
    "speaker": "オペレーター",
    "box": "dialogue",
    "jp": "{color:0E}オペレーター{color:0F}{nl} {indent}セーフティロック解除、リフトオフ{br}{end}",
-   "en": "{color:0E}Operator{color:0F}{nl} {indent}Safety locks released, lift-off.{br}{end}",
+   "en": "{color:0E}Operator{color:0F}{nl} {indent}Safety locks released, lift clear.{br}{end}",
    "status": "done"
   },
   {

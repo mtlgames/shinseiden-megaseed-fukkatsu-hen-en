@@ -1478,7 +1478,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "それに{end}",
-   "en": "And then...{end}",
+   "en": "And...{end}",
    "status": "done"
   },
   {
@@ -1488,7 +1488,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "、それにユイさんだって！{page}{end}",
-   "en": "And then there's Yui-san, too!{page}{end}",
+   "en": " And there's Yui-san, too!{page}{end}",
    "status": "done"
   },
   {
@@ -1938,7 +1938,7 @@
    "speaker": "ミン",
    "box": "dialogue",
    "jp": "{color:0E}ミン{color:0F}{nl} {indent}もう、お前達ジーンが{br}{end}",
-   "en": "{color:0E}Min{color:0F}{nl} {indent}You GENE darlings simply have{br}{end}",
+   "en": "{color:0E}Min{color:0F}{nl} {indent}You people at GENE have{br}{end}",
    "status": "done"
   },
   {

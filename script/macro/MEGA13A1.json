@@ -118,7 +118,7 @@
    "speaker": "リィ",
    "box": "dialogue",
    "jp": "{color:0E}リィ{color:0F}{nl} {indent}いいか、奴が動きだすんだ{br}{end}",
-   "en": "{color:0E}Lee{color:0F}{nl} {indent}Listen. Alma is about to move.{br}{end}",
+   "en": "{color:0E}Lee{color:0F}{nl} {indent}Listen. She is about to move.{br}{end}",
    "status": "done"
   },
   {

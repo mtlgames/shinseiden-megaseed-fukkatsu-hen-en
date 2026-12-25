@@ -478,7 +478,7 @@
    "speaker": "ゼグ",
    "box": "dialogue",
    "jp": "{color:0E}ゼグ{color:0F}{nl} {indent}アルマとかいうモノと{br}{end}",
-   "en": "{color:0E}Zeg{color:0F}{nl} {indent}She's connected with this Alma thing,{br}{end}",
+   "en": "{color:0E}Zeg{color:0F}{nl} {indent}This Alma thing has some connection{br}{end}",
    "status": "done"
   },
   {
@@ -488,7 +488,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "ユウキの妹さんに関連がある以上{br}{end}",
-   "en": "Yuki's sister is,{br}{end}",
+   "en": "to your sister, Yuki,{br}{end}",
    "status": "done"
   },
   {

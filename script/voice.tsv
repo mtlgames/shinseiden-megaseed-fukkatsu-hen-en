@@ -77,8 +77,8 @@ XA/MEGA_Y00.IXA	8	23.20	28.82	なぜ、同じバイオファイターのユウ�
 XA/MEGA_Y00.IXA	8	28.82	33.70	ユウキたちジーンメンバーはセイを倒さなくてはならないのか	Must Yuki and the GENE members defeat Sei?
 XA/MEGA_Y00.IXA	8	33.70	36.60	次回 造られしモノ	Next episode: The Created Ones.
 XA/MEGA_Y00.IXA	8	36.60	40.52	君は運命を超えることができるか	Can you rise above fate?
-XA/MEGA_Y00.IXA	9	0.00	5.26	ついに、三軍将最後の一人、リグナが動き出した。	At last Ligna, the last of the Three Generals, makes his move.
-XA/MEGA_Y00.IXA	9	6.12	13.46	強大な力を解放し、かつて倒したミューソルジャーを蘇らせたリグナは、メガシード抹殺を実行に移す。	Unleashing his great power, he revives Mu-Soldiers they once defeated and sets out to destroy the Megaseed.
+XA/MEGA_Y00.IXA	9	0.00	5.26	ついに、三軍将最後の一人、リグナが動き出した。	At last Ligna, the last of the Three Generals, makes her move.
+XA/MEGA_Y00.IXA	9	6.12	13.46	強大な力を解放し、かつて倒したミューソルジャーを蘇らせたリグナは、メガシード抹殺を実行に移す。	Unleashing her great power, she revives Mu-Soldiers they once defeated and sets out to destroy the Megaseed.
 XA/MEGA_Y00.IXA	9	14.36	18.62	傷つき、倒れるユウキを助け、自らを犠牲にするセイ。	Yuki falls, wounded, and Sei sacrifices himself to save him.
 XA/MEGA_Y00.IXA	9	19.36	24.26	悲しみと絶望の中、ユウキはリグナに戦いを挑む。	In grief and despair, Yuki challenges Ligna.
 XA/MEGA_Y00.IXA	9	25.04	27.18	次回、月の守護者。	Next episode: Guardian of the Moon.
@@ -137,3 +137,24 @@ XA/MEGA_Y01.IXA	6	0.00	4.96	長きにわたる戦いに終止符が打たれる	
 XA/MEGA_Y01.IXA	6	4.96	12.68	メイザースと人類、いや全生命の運命を賭けた戦いが今始まる	The fight that will decide the fate of Meysarth and mankind, no, of all life, begins now.
 XA/MEGA_Y01.IXA	6	12.68	16.42	次回、星が堕ちる時	Next episode: When a Star Falls.
 XA/MEGA_Y01.IXA	6	16.42	20.22	君は星に明日を見る	In the stars, you will see tomorrow.
+# Lines in the XA2 files that no text on screen repeats. Where the game plays each one is still to be found; some may be unused.
+XA2/MEGA_T24.IXA	6	0.00	5.76	もっと強くおなりなさい。そうすればまた会えるわ。	Grow stronger, darling. Then we shall meet again.
+XA2/MEGA_T25.IXA	3	0.00	7.82	本物に負けるだと?何が違うというのだ?	I lose to the real one!? What is so different about him!?
+XA2/MEGA_T25.IXA	6	0.00	7.48	自爆スイッチが入りました。作業員並びに関係者は、直ちに2分以内に脱出してください。	The self-destruct has been activated. All workers and personnel must evacuate within two minutes.
+XA2/MEGA_T25.IXA	7	0.00	7.46	自爆スイッチが入りました。作業員並びに関係者は、直ちに1分以内に脱出してください。	The self-destruct has been activated. All workers and personnel must evacuate within one minute.
+XA2/MEGA_T25.IXA	8	0.00	7.84	自爆スイッチが入りました。作業員並びに関係者は直ちに3分以内に脱出してください。	The self-destruct has been activated. All workers and personnel must evacuate within three minutes.
+XA2/MEGA_T25.IXA	14	0.00	9.16	無駄だ。お前たちに明日はない。最後の審判は下された。	It is useless. There is no tomorrow for you. The Last Judgment has been passed.
+XA2/MEGA_T25.IXA	18	0.00	9.50	私の故郷、地獄で待っていてあげる。	I shall wait for you in hell, my home.
+XA2/MEGA_T25.IXA	22	0.00	10.32	敵侵入、敵侵入、戦闘ベクターは至急敵を排除されたし。繰り返す	Enemy intrusion! Enemy intrusion! Combat Vectors, eliminate the enemy at once! I repeat...
+XA2/MEGA_T26.IXA	1	0.00	11.16	我を阻む者は、すべて消滅すべし。	All who stand in my way must perish.
+XA2/MEGA_T26.IXA	4	0.00	2.86	自爆システム作動カウントダウン	Self-destruct system activated. Beginning countdown.
+XA2/MEGA_T27.IXA	1	0.00	14.00	愚かな貴様たち、未来を捨てるのか。	You fools. Would you throw away the future?
+XA2/MEGA_T28.IXA	0	0.00	6.06	最近多発している連続殺人事件の現場付近で、我々スタッフが撮影した映像です。	Our crew shot this footage near the scene of one of the recent serial murders.
+XA2/MEGA_T28.IXA	0	6.76	13.80	画面に映っているものの正体は何者なのでしょうか。果たして事件との関連があるのでしょうか。	Who or what is the figure on the screen? And is it connected with the murders?
+XA2/MEGA_T28.IXA	0	14.60	19.06	警視庁ではこの問題については見解を発表していません	The Metropolitan Police have not commented on the matter.
+XA2/MEGA_T28.IXA	0	19.06	24.06	今後我々はこの謎の正体について調べていきたいと思います	We will continue to look into the truth behind this mystery.
+XA2/MEGA_T28.IXA	0	24.06	26.00	では次のニュースです	And now, in other news...
+XA2/MEGA_T25.IXA	17	0.00	10.24	リグナ様、今夜は月夜。ここは我々が。リグナ様はお引きを。	Ligna-sama, the moon is out tonight. Leave this to us, and withdraw.
+XA2/MEGA_T28.IXA	1	0.00	23.54	ば、ばかな。まあよい。ふん。見せてもらおう。お前たちが選択した未来をな。	I-Impossible... Very well. Hmph. Show me, then, the future you have chosen.
+XA2/MEGA_T28.IXA	3	0.00	17.00	なぜ、我は、地球の守護、お前たち人類より遥か昔に、	Why...? I am the guardian of the Earth, since long before you humans...
+XA2/MEGA_T28.IXA	3	17.00	32.32	貴様たちは自らの手で滅びの道を選択したのだ	With your own hands, you have chosen the path to ruin.

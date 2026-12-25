@@ -408,7 +408,7 @@
    "speaker": "",
    "box": "dialogue",
    "jp": "トシテ 造ラレタ　ロボット・・・・{page}{end}",
-   "en": "AS ITS CONTAINER. I AM A ROBOT...{page}{end}",
+   "en": " AS ITS CONTAINER. I AM A ROBOT...{page}{end}",
    "status": "done"
   },
   {
