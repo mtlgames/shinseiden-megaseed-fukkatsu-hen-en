@@ -15,5 +15,7 @@ SMOKE = [sys.executable, "-X", "utf8", (Path(SCRIPTS) / "emu.py").as_posix(),
          "--route", "tools/routes/boot.txt", "--smoke"]
 
 if __name__ == "__main__":
+    # stdin=DEVNULL: a harness may start us with an invalid stdin handle, which makes emu.py's Popen fail (WinError 6)
     sys.exit(subprocess.run([sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "doctor.py"), str(ROOT), "--guard",
-                             "--smoke", " ".join(f'"{a}"' for a in SMOKE)], cwd=ROOT).returncode)
+                             "--smoke", " ".join(f'"{a}"' for a in SMOKE)], cwd=ROOT,
+                            stdin=subprocess.DEVNULL).returncode)

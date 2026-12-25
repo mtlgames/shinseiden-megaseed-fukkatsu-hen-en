@@ -30,7 +30,8 @@ def tool(name, *args):
     if not exe.is_file():
         sys.exit(f"missing {exe.relative_to(ROOT)}: restore it with the skill's fetch_emu.py mkpsxiso --version v2.30")
     # Paths stay relative to ROOT: dumpsxiso writes the one it is given into layout.xml.
-    r = subprocess.run([str(exe), *args], cwd=ROOT, capture_output=True, text=True, errors="replace")
+    r = subprocess.run([str(exe), *args], cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True,
+                       errors="replace")
     if r.returncode:
         sys.exit(f"{name} failed ({r.returncode}):\n{r.stdout[-2000:]}{r.stderr[-2000:]}")
 

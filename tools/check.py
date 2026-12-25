@@ -21,7 +21,7 @@ def main():
     failed = []
     for step in steps:
         print(f"== {' '.join(step)}", flush=True)
-        if subprocess.run([sys.executable, "-X", "utf8", *step], cwd=ROOT).returncode:
+        if subprocess.run([sys.executable, "-X", "utf8", *step], cwd=ROOT, stdin=subprocess.DEVNULL).returncode:
             failed.append(" ".join(step))
     print("check: " + (f"FAILED ({'; '.join(failed)})" if failed else "ok"))
     return 1 if failed else 0
