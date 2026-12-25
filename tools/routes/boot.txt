@@ -1,0 +1,6 @@
+# Cold boot to the title, open its menu and move the cursor once: ends on the drawn title menu.
+2000 -
+6 start
+200 -
+6 down
+60 -
