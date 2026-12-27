@@ -15,7 +15,7 @@ Set first:
 - Warp:     `python -X utf8 tools/debug/try_warp.py 100 [--rom build/megaseed_en.cue]` (step list: `tools/debug/scenes.tsv`; never ask the user to play to a scene). Any string: `tools/debug/view.py MEGA05_1:0-9`. Edited save: `tools/debug/save.py`. All of it: `tools/debug/check_debug.py`
 - Human QA: `python -X utf8 "$SKILL/scripts/humanqa.py" serve --orca --rom build/megaseed_en.cue --play-arg=--strings=build/strings.tsv --play-arg=--hook=tools/debug/human_hook.lua --play-arg=--text-convert=tools/debug/human_text.py:convert` (first `tools/qa_cover.py --only-table`, which writes `strings.tsv`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; written in phase 9; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original disc: `rom/Shinseiden Megaseed - Fukkatsu-hen (Japan).cue` + `.bin` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked tree: `work/disc/tree`, layout `work/disc/layout.xml` (`tools/build.py` makes both).
